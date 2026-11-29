@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T04:34:01Z",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T03:30:38Z",
   "mode": "metadata",
   "stats": {
     "discovered": 235,
@@ -11,6 +11,189 @@
   },
   "articles": [
     {
+      "id": "35d9cb5ea0d5c5",
+      "title": "Show HN: Pippin – Message your agents from any device",
+      "titleZh": "Show HN: Pippin – Message your agents from any device",
+      "url": "https://pippin.chat",
+      "author": "cwbuilds",
+      "source": "Hacker News",
+      "publishedAt": "2026-11-28T18:17:58Z",
+      "discoveredAt": "2026-11-29T03:30:30Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "Hi guys, Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet. It's free, no account is needed and it's end-to-end encrypted. Let me know if you have any issues or questions. Thanks, Chris",
+      "keyIdeas": [
+        "核心信号围绕“Show HN: Pippin – Message your agents from any device”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Show HN: Pippin – Message your agents from any d",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.5,
+        "sourceCredibility": 4.5,
+        "novelty": 4.4,
+        "aiProductImpact": 3.9,
+        "personalRelevance": 4.5
+      },
+      "finalScore": 87.2,
+      "preRankingScore": 67.8,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 29,
+        "comments": 19,
+        "hnUrl": "https://news.ycombinator.com/item?id=50680411"
+      },
+      "contentAvailability": "partial",
+      "estimatedReadingMinutes": 1,
+      "duplicateSources": []
+    },
+    {
+      "id": "3c52f927139524",
+      "title": "DeepSeek Harness最夯玩法，让你做DIY Agent达人",
+      "titleZh": "DeepSeek Harness最夯玩法，让你做DIY Agent达人",
+      "url": "https://www.woshipm.com/ai/6502222.html",
+      "author": "鲸选AI",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-11-29T01:29:43Z",
+      "discoveredAt": "2026-11-29T03:30:31Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。DeepSeek Harness采用Cordis内核和Everything is a Plugin设计，能力按需加载。作者实测多智能体群聊薅签到积分、办公工作台出PPT、轻应用联网识图纠正错判。不用开四五个会员，代价是要自己配模型API，门槛略高。 最近都在传DeepSeek App要收费，我们很少使用网页或者App，因为DeepSeek Harness（简称DSH）才是更自由、更强大的AI Agent工具。 相比Workbuddy、Codex等大众熟知的Agent产品，DeepSeek Harness可能存在上手难度略高，需要自己提供模型API等问题，但它的底层采用 Cordis 内核，并遵循“Everything is a Plugin”的设计，所有能力以插件形式提供，按需加载，不必为了一个功能去承担整套系",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "DeepSeek Harness采用Cordis内核和Everything is a Plugin设计，能力按需加载。作者实测多智能体群聊薅签到积分、办公工作台出PPT、轻应用联网识图纠正错判。不用开四五个会员，代价是要自己配模型API，门槛略高。 最近都在传DeepSeek App要收费，我们很少使用网页或者App，因为DeepSeek Harness（简称DSH）才是更自由、更强大的AI Agent工具。 相比Workbuddy、Codex等大众熟知的Agent产品，DeepSeek Harness可能存在上手难度略高，需要自己提供模型API等问题，但它的底层采用 Cordis 内核，并遵循“Everything is a Plugin”的设计，所有能力以插件形式提供，按需加载，不必为了一个功能去承担整套系统。 最重要的是，你不用开四五个软件的订阅会员， 每月付费上班，却存在有些Agent用不上的情况 。 DSH最特色的创造模式，支持面向细分场景定制插件，而且还可以定制生产APP。我们在多智能体协同、工作台自动化与轻应用生成等领域探索，很多有趣玩法，大家也可以复刻。 并且，我们做的所有插件均为打包好的成品版本，下载后交由 DeepSeek 一键安装即可运行。 DSH多智能体协同 最近Grok bot把Codex、gemini、Claude Code等拉进一个群聊中，实现多智能体协同的案例挺火。 其实DSH也非常适合做这一任务，关键你能自己定规矩：群里每个 Bot 都能单独配提示词、开哪些工具、用哪家模型， 边界你说了算 。 数据和执行默认留在你自己可控的环境里，全程能查。再加上 Subagent 那套机制，父 Agent 能把活拆出去、在独立上下文里干完只交结果回来，不把主对话搞乱。以下是我们做的多智能体案例。 1 一键薅“免费积分”羊毛 日常办公中，免费的豆包电脑版与 WorkBuddy 都能承担相当一部分基础工作，唯一需要担心的问题是额度。 每日签到领取额度这件事，时间固定，位置固定，其实是很适合做个插件然后一键收菜，不用手动操作。 我用DSH做的“额度插件”把各平台的签到领取收敛成一次操作： 点一次，十几秒返回结果 ，成功项与异常项分开列出。 「每日一键签到」插件：点一次完成豆包、WorkBuddy、库库AI 三处签到 这类工具的价值不止于省下点击。更实际的用法是让它承担初筛： 先由它们处理基础问题，把需求问清楚，再进入下一层工作。 前置环节被压缩之后，整体效率提升明显 ，模型对需求的理解也更完整，不必反复补充上下文，每天爽用国产Agent工具。 2 把最强Agent拉群 如果只是日常对话、简单收集资料，单个智能体基本没什么问题。 但一旦上升到工作层面，单个智能体的短板就会越来越明显：它擅长的领域有限，别的环节只能勉强应付。 在DSH中做多智能体方",
+      "keyIdeas": [
+        "核心信号围绕“DeepSeek Harness最夯玩法，让你做DIY Agent达人”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "DeepSeek Harness最夯玩法，让你做DIY Agent达人",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 4.3,
+        "argumentDepth": 4.5,
+        "evidenceQuality": 4.2,
+        "nonConsensusValue": 4.4,
+        "transferability": 3.7,
+        "personalRelevance": 4.4
+      },
+      "finalScore": 85.3,
+      "preRankingScore": 74.8,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 4,
+      "duplicateSources": []
+    },
+    {
+      "id": "a47ff2eccf687a",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "titleZh": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "author": "homarp",
+      "source": "Hacker News",
+      "publishedAt": "2026-11-28T11:57:04Z",
+      "discoveredAt": "2026-11-29T03:30:30Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "GGUF LLM Models with Hidden Malware on Hugging F",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 4.5,
+        "novelty": 4.0,
+        "aiProductImpact": 4.5,
+        "personalRelevance": 3.6
+      },
+      "finalScore": 85.0,
+      "preRankingScore": 78.36,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 279,
+        "comments": 89,
+        "hnUrl": "https://news.ycombinator.com/item?id=50676752"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 19,
+      "duplicateSources": []
+    },
+    {
+      "id": "e8e1df333700d5",
+      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+      "titleZh": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+      "url": "https://www.qbitai.com/2026/11/513555.html",
+      "author": "henry",
+      "source": "量子位",
+      "publishedAt": "2026-11-28T14:29:15Z",
+      "discoveredAt": "2026-11-29T03:30:30Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。这两天转投Gemini的有福了！",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "这两天转投Gemini的有福了！",
+      "keyIdeas": [
+        "核心信号围绕“谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 4.3,
+        "novelty": 4.1,
+        "aiProductImpact": 4.5,
+        "personalRelevance": 3.7
+      },
+      "finalScore": 84.8,
+      "preRankingScore": 68.86,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "partial",
+      "estimatedReadingMinutes": 1,
+      "duplicateSources": []
+    },
+    {
       "id": "99b93f3e109849",
       "title": "Clay helps sales teams win with Codex and ChatGPT",
       "titleZh": "Clay helps sales teams win with Codex and ChatGPT",
@@ -18,7 +201,7 @@
       "author": "",
       "source": "OpenAI News",
       "publishedAt": "2026-11-24T00:00:00Z",
-      "discoveredAt": "2026-11-28T04:33:53Z",
+      "discoveredAt": "2026-11-29T03:30:29Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
@@ -49,7 +232,7 @@
         "personalRelevance": 4.0
       },
       "finalScore": 83.8,
-      "preRankingScore": 57.38,
+      "preRankingScore": 55.09,
       "readingTier": "worth-reading",
       "socialSignals": {},
       "contentAvailability": "full",
@@ -57,111 +240,110 @@
       "duplicateSources": []
     },
     {
-      "id": "cf873df82d3046",
-      "title": "OpenAI 和 Anthropic 在招什么样的营销人才？",
-      "titleZh": "OpenAI 和 Anthropic 在招什么样的营销人才？",
-      "url": "https://www.woshipm.com/zhichang/6501777.html",
-      "author": "寻空",
-      "source": "人人都是产品经理",
-      "publishedAt": "2026-11-28T03:11:31Z",
-      "discoveredAt": "2026-11-28T04:33:55Z",
+      "id": "e5fe0a224a123e",
+      "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+      "titleZh": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+      "url": "https://www.qbitai.com/2026/11/513507.html",
+      "author": "听雨",
+      "source": "量子位",
+      "publishedAt": "2026-11-28T12:53:02Z",
+      "discoveredAt": "2026-11-29T03:30:30Z",
       "language": "zh-CN",
-      "category": "product-insight",
-      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。一边是 AI 替代营销人的讨论，一边是 OpenAI 五十个营销岗位、Anthropic 十九个在招，年薪开到 23.9 万至 40 万美元。作者拆完招聘要求，归出五种共同能力，也解释了为何 AI 越强越需要营销。 AI正在取代越来越多的工作，营销是受到冲击最直接的行业之一。我之前也在《大厂减市场预算，加AI预算》这篇文章中谈过这个问题。 但有一个现象挺有意思，当很多企业都在讨论AI如何替代营销人时，AI大模型公司却在大量招聘营销人才。 我看了一下OpenAI、Anthropic和Google DeepMind的招聘信息，发现这些公司对营销人才的需求很强劲。 现在，在OpenAI官网搜索Marketing关键词，显示有50个相关招聘岗位，Anthropic的Marketing & Brand部门有19个开放岗位",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。这还只是热身",
       "translationZh": "",
       "translationStatus": "not-needed",
-      "sourceSnippet": "一边是 AI 替代营销人的讨论，一边是 OpenAI 五十个营销岗位、Anthropic 十九个在招，年薪开到 23.9 万至 40 万美元。作者拆完招聘要求，归出五种共同能力，也解释了为何 AI 越强越需要营销。 AI正在取代越来越多的工作，营销是受到冲击最直接的行业之一。我之前也在《大厂减市场预算，加AI预算》这篇文章中谈过这个问题。 但有一个现象挺有意思，当很多企业都在讨论AI如何替代营销人时，AI大模型公司却在大量招聘营销人才。 我看了一下OpenAI、Anthropic和Google DeepMind的招聘信息，发现这些公司对营销人才的需求很强劲。 现在，在OpenAI官网搜索Marketing关键词，显示有50个相关招聘岗位，Anthropic的Marketing & Brand部门有19个开放岗位，Google DeepMind也在招聘整合营销经理。 OpenAI 给负责 ChatGPT 消费订阅的增长产品营销经理开出 23.9 万至 26.5 万美元的年薪，另有股权。Anthropic 给负责创业公司客户营销的岗位开出的年薪是 32 万至 40 万美元。 AI连营销人自己的工作都能做了，为什么AI公司还要花钱招聘营销人？ 我拆解了三家公司的招聘要求，发现营销人的价值正在发生一次比较明显的变化。 01 三家AI巨头到底在招什么营销人？ 先看OpenAI。 从招聘信息来看，产品营销和增长营销是比较值得关注的两个方向。 比如，有一个岗位叫Product Marketing Lead, API Models & Research，主要负责模型、研究成果和API产品的市场推广。 这个岗位的一个要求是，营销负责人需要深入研究团队，理解模型的能力、评测结果、技术限制和不同模型之间的差异，然后把这些复杂的技术信息转化为用户能够理解的产品价值。 这个岗位还要求营销人员把客户和市场洞察带回研究及产品团队，影响产品决策。也就是说，营销人员需要参与到产品研发和市场定位的过程中。 另一个岗位是Growth Product Marketing Manager，负责ChatGPT付费订阅业务。 这个岗位比较好理解，就是推动用户增长和商业化。它需要研究用户需求，设计不同的订阅套餐和定价策略，通过产品功能、营销活动和用户沟通提高付费转化率，同时关注用户激活、活跃度、留存和套餐升级。 再看Anthropic。 我比较关注它的Product Marketing Manager, Knowledge Work – Enterprise岗位。 这个岗位面对的是企业客户，尤其是企业管理层、IT负责人、安全负责人和系统管理员。 企业采购AI时会考虑很多问题，比如数据安全、隐私保护、权限管理、部署成本、合规要求，以及AI究竟能给企业带来多少实际价值。 Anthropic希望营销人员能够理解",
+      "sourceSnippet": "这还只是热身",
       "keyIdeas": [
-        "核心信号围绕“OpenAI 和 Anthropic 在招什么样的营销人才？”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“xAI联创张国栋戴自航创业，90天搓出互联网时光机”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "OpenAI 和 Anthropic 在招什么样的营销人才？",
-        "product-insight"
+        "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+        "ai-news"
       ],
       "importantTerms": [],
       "scores": {
-        "insightDensity": 4.3,
-        "argumentDepth": 4.5,
-        "evidenceQuality": 3.9,
-        "nonConsensusValue": 4.3,
-        "transferability": 4.3,
-        "personalRelevance": 3.5
+        "eventImpact": 4.5,
+        "sourceCredibility": 4.2,
+        "novelty": 3.9,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 3.8
       },
-      "finalScore": 83.2,
-      "preRankingScore": 74.86,
-      "readingTier": "worth-reading",
+      "finalScore": 84.6,
+      "preRankingScore": 68.6,
+      "readingTier": "signal",
       "socialSignals": {},
       "contentAvailability": "full",
       "estimatedReadingMinutes": 4,
       "duplicateSources": []
     },
     {
-      "id": "005b7c4e65ee53",
-      "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
-      "titleZh": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
-      "url": "https://www.qbitai.com/2026/11/513346.html",
-      "author": "量子位的朋友们",
+      "id": "df37b0d32de3b6",
+      "title": "200亿美元…史上最贵AI自媒体",
+      "titleZh": "200亿美元…史上最贵AI自媒体",
+      "url": "https://www.qbitai.com/2026/11/513577.html",
+      "author": "henry",
       "source": "量子位",
-      "publishedAt": "2026-11-27T11:18:24Z",
-      "discoveredAt": "2026-11-28T04:33:54Z",
+      "publishedAt": "2026-11-28T14:38:56Z",
+      "discoveredAt": "2026-11-29T03:30:30Z",
       "language": "zh-CN",
       "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。这可能是有史以来，ROI（投资回报率）最高的个人博客。",
       "translationZh": "",
       "translationStatus": "not-needed",
-      "sourceSnippet": "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证",
+      "sourceSnippet": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
       "keyIdeas": [
-        "核心信号围绕“全国首批首家！商汤大装置获Token工厂智算能力最高评级”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“200亿美元…史上最贵AI自媒体”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
+        "200亿美元…史上最贵AI自媒体",
         "ai-news"
       ],
       "importantTerms": [],
       "scores": {
         "eventImpact": 4.2,
-        "sourceCredibility": 4.5,
-        "novelty": 4.3,
-        "aiProductImpact": 3.9,
-        "personalRelevance": 3.4
+        "sourceCredibility": 3.4,
+        "novelty": 4.5,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 4.0
       },
-      "finalScore": 82.8,
-      "preRankingScore": 68.74,
-      "readingTier": "worth-reading",
+      "finalScore": 82.4,
+      "preRankingScore": 68.98,
+      "readingTier": "signal",
       "socialSignals": {},
       "contentAvailability": "full",
-      "estimatedReadingMinutes": 3,
+      "estimatedReadingMinutes": 4,
       "duplicateSources": []
     },
     {
-      "id": "f8a4e02f421246",
-      "title": "Connected intelligence for in-house legal",
-      "titleZh": "Connected intelligence for in-house legal",
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "author": "",
-      "source": "OpenAI News",
-      "publishedAt": "2026-11-23T08:00:00Z",
-      "discoveredAt": "2026-11-28T04:33:53Z",
+      "id": "09ca5f9e996097",
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "titleZh": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "url": "https://trost.co/venndetta/",
+      "author": "matthewtoast",
+      "source": "Hacker News",
+      "publishedAt": "2026-11-28T21:47:13Z",
+      "discoveredAt": "2026-11-29T03:30:30Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
       "translationZh": "",
       "translationStatus": "pending",
-      "sourceSnippet": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
+      "sourceSnippet": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out: https://trost.co/venndetta/ Every puzzle comes from a published source (Pew, Gallup, CDC, TRAC, etc.) with the link shown after you answer. The overlaps have to come from real cross-tabs or counts. Scoring is 40 pts for structure (which circles overlap, sit inside each other, or stay apart), 20 for circle sizes and 40 for region sizes. There are 4 new puzzles launched every day, and after the day's set you can play past puzzles in the archive. Progress stays in your browser. Candidate puzzles are researched by Claude agents, then each one is checked against its source by a separate agent. Feedback welcome!",
       "keyIdeas": [
-        "核心信号围绕“Connected intelligence for in-house legal”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“Show HN: Venndetta, daily Venn diagram puzzles about real-world data”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "Connected intelligence for in-house legal",
+        "Show HN: Venndetta, daily Venn diagram puzzles a",
         "ai-news"
       ],
       "importantTerms": [
@@ -172,191 +354,21 @@
       ],
       "scores": {
         "eventImpact": 3.8,
-        "sourceCredibility": 4.2,
-        "novelty": 4.4,
-        "aiProductImpact": 4.3,
-        "personalRelevance": 3.3
+        "sourceCredibility": 4.5,
+        "novelty": 4.0,
+        "aiProductImpact": 3.9,
+        "personalRelevance": 4.3
       },
       "finalScore": 81.0,
-      "preRankingScore": 56.6,
-      "readingTier": "worth-reading",
-      "socialSignals": {},
+      "preRankingScore": 73.16,
+      "readingTier": "signal",
+      "socialSignals": {
+        "points": 37,
+        "comments": 19,
+        "hnUrl": "https://news.ycombinator.com/item?id=50682432"
+      },
       "contentAvailability": "partial",
       "estimatedReadingMinutes": 1,
-      "duplicateSources": []
-    },
-    {
-      "id": "c01600d4160315",
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "titleZh": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "url": "https://huggingface.co/blog/training-swarms",
-      "author": "",
-      "source": "Hugging Face Blog",
-      "publishedAt": "2026-11-26T00:00:00Z",
-      "discoveredAt": "2026-11-28T04:33:53Z",
-      "language": "en",
-      "category": "ai-news",
-      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
-      "translationZh": "",
-      "translationStatus": "pending",
-      "sourceSnippet": "",
-      "keyIdeas": [
-        "核心信号围绕“Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "Swarms, Flocks, Gangs: How to build, train, and ",
-        "ai-news"
-      ],
-      "importantTerms": [
-        {
-          "term": "signal",
-          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
-        }
-      ],
-      "scores": {
-        "eventImpact": 4.4,
-        "sourceCredibility": 3.4,
-        "novelty": 3.9,
-        "aiProductImpact": 4.0,
-        "personalRelevance": 4.4
-      },
-      "finalScore": 80.4,
-      "preRankingScore": 60.74,
-      "readingTier": "worth-reading",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 17,
-      "duplicateSources": []
-    },
-    {
-      "id": "37b5c9ba932667",
-      "title": "Where scientists draw the line on AI agents",
-      "titleZh": "Where scientists draw the line on AI agents",
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "author": "",
-      "source": "Hugging Face Blog",
-      "publishedAt": "2026-11-25T18:52:55Z",
-      "discoveredAt": "2026-11-28T04:33:53Z",
-      "language": "en",
-      "category": "ai-news",
-      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
-      "translationZh": "",
-      "translationStatus": "pending",
-      "sourceSnippet": "",
-      "keyIdeas": [
-        "核心信号围绕“Where scientists draw the line on AI agents”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "Where scientists draw the line on AI agents",
-        "ai-news"
-      ],
-      "importantTerms": [
-        {
-          "term": "signal",
-          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
-        }
-      ],
-      "scores": {
-        "eventImpact": 4.2,
-        "sourceCredibility": 4.3,
-        "novelty": 3.4,
-        "aiProductImpact": 3.9,
-        "personalRelevance": 3.9
-      },
-      "finalScore": 79.4,
-      "preRankingScore": 60.23,
-      "readingTier": "signal",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 13,
-      "duplicateSources": []
-    },
-    {
-      "id": "6aa339a9d53659",
-      "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-      "titleZh": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-      "url": "https://www.qbitai.com/2026/11/513352.html",
-      "author": "田, 晏林",
-      "source": "量子位",
-      "publishedAt": "2026-11-27T14:07:33Z",
-      "discoveredAt": "2026-11-28T04:33:54Z",
-      "language": "zh-CN",
-      "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。",
-      "translationZh": "",
-      "translationStatus": "not-needed",
-      "sourceSnippet": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。",
-      "keyIdeas": [
-        "核心信号围绕“人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-        "ai-news"
-      ],
-      "importantTerms": [],
-      "scores": {
-        "eventImpact": 3.6,
-        "sourceCredibility": 4.1,
-        "novelty": 3.6,
-        "aiProductImpact": 4.5,
-        "personalRelevance": 4.0
-      },
-      "finalScore": 78.4,
-      "preRankingScore": 68.87,
-      "readingTier": "signal",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 4,
-      "duplicateSources": []
-    },
-    {
-      "id": "44a871db658d8e",
-      "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
-      "titleZh": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
-      "url": "https://www.qbitai.com/2026/11/513227.html",
-      "author": "鹭羽",
-      "source": "量子位",
-      "publishedAt": "2026-11-27T07:01:20Z",
-      "discoveredAt": "2026-11-28T04:33:54Z",
-      "language": "zh-CN",
-      "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。地图能随时修，记忆能跨任务用",
-      "translationZh": "",
-      "translationStatus": "not-needed",
-      "sourceSnippet": "地图能随时修，记忆能跨任务用",
-      "keyIdeas": [
-        "核心信号围绕“刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
-        "ai-news"
-      ],
-      "importantTerms": [],
-      "scores": {
-        "eventImpact": 3.9,
-        "sourceCredibility": 3.7,
-        "novelty": 4.2,
-        "aiProductImpact": 3.6,
-        "personalRelevance": 3.5
-      },
-      "finalScore": 76.4,
-      "preRankingScore": 67.99,
-      "readingTier": "signal",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 5,
       "duplicateSources": []
     }
   ],
