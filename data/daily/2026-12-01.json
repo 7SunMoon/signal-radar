@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T11:31:19Z",
+  "mode": "metadata",
+  "stats": {
+    "discovered": 235,
+    "afterDeduplication": 232,
+    "deepReviewed": 40,
+    "recommended": 8
+  },
+  "articles": [
+    {
+      "id": "e6459442774622",
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "titleZh": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "url": "https://www.qbitai.com/2026/12/514133.html",
+      "author": "一水",
+      "source": "量子位",
+      "publishedAt": "2026-12-01T09:25:58Z",
+      "discoveredAt": "2026-12-01T11:31:12Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。梗图、论文、CAD工程图全能重绘，还能拆开改",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+      "keyIdeas": [
+        "核心信号围绕“把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.4,
+        "sourceCredibility": 4.2,
+        "novelty": 4.2,
+        "aiProductImpact": 4.3,
+        "personalRelevance": 3.9
+      },
+      "finalScore": 85.0,
+      "preRankingScore": 70.01,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 4,
+      "duplicateSources": []
+    },
+    {
+      "id": "36a6b59e04e92a",
+      "title": "a16z 合伙人复盘十年投资：因为太担心没壁垒，我们错过了太多好公司",
+      "titleZh": "a16z 合伙人复盘十年投资：因为太担心没壁垒，我们错过了太多好公司",
+      "url": "https://www.woshipm.com/chuangye/6503331.html",
+      "author": "深思圈",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-01T06:36:22Z",
+      "discoveredAt": "2026-12-01T11:31:13Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。a16z 合伙人 Martin Casado 和经济学教授 Andrey Fradkin 聊了五十分钟，把「壁垒」这个词拆开：十年里因为太担心没壁垒，a16z 错过了 CoreWeave 和一批前沿模型公司。 这两年只要在硅谷听融资路演，几乎每一份 BP 里都会出现那几个熟悉的词：网络效应、数据飞轮、长期壁垒。投资人听完故事，最习惯反问的一句也是，如果明天巨头下场抄你，你靠什么守住江山？可你真把这把尺子拿去量 OpenAI、Anthropic 或者 CoreWeave，会发现它们在起步那几年，纸面上几乎全都不及格。模型隔几个月就被对手追平，算力谁有钱都能买，听起来哪一样都不够稳妥。 最近，a16z 普通合伙人 Martin Casado 和波士顿大学商学院教授 Andrey Fradkin 做了一场五十分钟的对",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "a16z 合伙人 Martin Casado 和经济学教授 Andrey Fradkin 聊了五十分钟，把「壁垒」这个词拆开：十年里因为太担心没壁垒，a16z 错过了 CoreWeave 和一批前沿模型公司。 这两年只要在硅谷听融资路演，几乎每一份 BP 里都会出现那几个熟悉的词：网络效应、数据飞轮、长期壁垒。投资人听完故事，最习惯反问的一句也是，如果明天巨头下场抄你，你靠什么守住江山？可你真把这把尺子拿去量 OpenAI、Anthropic 或者 CoreWeave，会发现它们在起步那几年，纸面上几乎全都不及格。模型隔几个月就被对手追平，算力谁有钱都能买，听起来哪一样都不够稳妥。 最近，a16z 普通合伙人 Martin Casado 和波士顿大学商学院教授 Andrey Fradkin 做了一场五十分钟的对谈，把硅谷最爱挂在嘴边的“壁垒”拆了个底朝天。Martin 负责 a16z 的基础设施投资，干了十年、投过几百个项目；Andrey 是斯坦福经济学博士，长期研究 AI 经济学和平台竞争，给 Airbnb、Amazon 和 Meta 都做过研究项目。两个人原本是在 X 上为“什么才算网络效应”吵了起来，干脆坐下来把创业圈的黑话和经济学的逻辑对齐了一遍。 The a16z Show 对谈：a16z 普通合伙人 Martin Casado 与波士顿大学经济学家 Andrey Fradkin，来源：YouTube @a16z 十年投了几百个项目，a16z 合伙人说最贵的一课是别太早算壁垒 谈到 OpenAI 和 Anthropic 为什么能跑到今天这个位置，Martin 罕见地交了一次底。他直接承认，过去十年在 a16z，因为太担心一家公司“没有壁垒”，他们错过了太多后来证明极其优秀的项目，里面包括新一代云服务商、前沿大模型公司，还有各种新一代研究实验室。 最扎心的两个例子就摆在眼前。一个是做 GPU 算力云的 CoreWeave，早期几乎所有投资人看一眼就摇头，觉得买卡出租能有什么防守能力？另一个是两年前，Andrey 有一位做 VC 的朋友非常激动地向他论证，Anthropic 马上就要完蛋了，原话甚至直接说“他们死定了”，理由也是同一个，看不出长期壁垒在哪。 为什么最聪明的一批投资人，反而在这些大机会上频频看走眼？经济学的竞争模型是为成熟市场准备的。一项新技术刚刚出现时，商业模式往往还没长出来，技术本身甚至正在凭空造出一个新市场。就像互联网刚普及那会儿，没人算得出后面能靠搜索广告和电商赚多少钱。在游戏规则还在剧烈变动的时候，硬拿静态模型去给早期公司判死刑，其实是用错了工具。 Martin 把这总结成自己十年投资生涯里犯过最大的错：拿出一套基础框架，就真以为它能预测未来。哪怕十年以后，CoreWeave 这类生意在终局里真的没有传统意义上的壁垒，可从今天到",
+      "keyIdeas": [
+        "核心信号围绕“a16z 合伙人复盘十年投资：因为太担心没壁垒，我们错过了太多好公司”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "a16z 合伙人复盘十年投资：因为太担心没壁垒，我们错过了太多好公司",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 4.5,
+        "argumentDepth": 4.4,
+        "evidenceQuality": 4.5,
+        "nonConsensusValue": 4.0,
+        "transferability": 4.2,
+        "personalRelevance": 3.5
+      },
+      "finalScore": 84.2,
+      "preRankingScore": 74.51,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 7,
+      "duplicateSources": []
+    },
+    {
+      "id": "1ce9d49b2793cc",
+      "title": "A Visual Guide to Agent Harnesses",
+      "titleZh": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "author": "mariuz",
+      "source": "Hacker News",
+      "publishedAt": "2026-11-30T16:45:17Z",
+      "discoveredAt": "2026-12-01T11:31:11Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“A Visual Guide to Agent Harnesses”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "A Visual Guide to Agent Harnesses",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.4,
+        "sourceCredibility": 4.1,
+        "novelty": 4.2,
+        "aiProductImpact": 3.7,
+        "personalRelevance": 4.6
+      },
+      "finalScore": 83.6,
+      "preRankingScore": 78.84,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 317,
+        "comments": 56,
+        "hnUrl": "https://news.ycombinator.com/item?id=50702171"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 22,
+      "duplicateSources": []
+    },
+    {
+      "id": "e1c113cf7eac76",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "titleZh": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "author": "",
+      "source": "OpenAI News",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "discoveredAt": "2026-12-01T11:31:11Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "keyIdeas": [
+        "核心信号围绕“Smart Biz iT builds a cyber coach for small businesses with dots”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Smart Biz iT builds a cyber coach for small busi",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 4.4,
+        "novelty": 3.7,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 3.9
+      },
+      "finalScore": 83.6,
+      "preRankingScore": 63.91,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 4,
+      "duplicateSources": []
+    },
+    {
+      "id": "4dbb5820bd8507",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "titleZh": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "author": "",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-11-30T16:17:39Z",
+      "discoveredAt": "2026-12-01T11:31:11Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Introducing Olmicro: Small, efficient hybrid models built in the open”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Introducing Olmicro: Small, efficient hybrid mod",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 4.3,
+        "novelty": 4.4,
+        "aiProductImpact": 3.5,
+        "personalRelevance": 4.2
+      },
+      "finalScore": 83.0,
+      "preRankingScore": 64.08,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 13,
+      "duplicateSources": []
+    },
+    {
+      "id": "0e3f234f2667dc",
+      "title": "The Exponential Rise of Agent Instruction Files",
+      "titleZh": "The Exponential Rise of Agent Instruction Files",
+      "url": "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html",
+      "author": "reshabh",
+      "source": "Hacker News",
+      "publishedAt": "2026-11-29T14:10:50Z",
+      "discoveredAt": "2026-12-01T11:31:11Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“The Exponential Rise of Agent Instruction Files”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "The Exponential Rise of Agent Instruction Files",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 3.8,
+        "novelty": 4.1,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 4.0
+      },
+      "finalScore": 83.0,
+      "preRankingScore": 58.87,
+      "readingTier": "signal",
+      "socialSignals": {
+        "points": 8,
+        "comments": 0,
+        "hnUrl": "https://news.ycombinator.com/item?id=50688056"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 11,
+      "duplicateSources": []
+    },
+    {
+      "id": "b86ae6eff40ed4",
+      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "titleZh": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "url": "https://www.qbitai.com/2026/12/514127.html",
+      "author": "量子位的朋友们",
+      "source": "量子位",
+      "publishedAt": "2026-12-01T05:02:59Z",
+      "discoveredAt": "2026-12-01T11:31:12Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+      "keyIdeas": [
+        "核心信号围绕“GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.4,
+        "sourceCredibility": 4.3,
+        "novelty": 3.5,
+        "aiProductImpact": 4.3,
+        "personalRelevance": 3.8
+      },
+      "finalScore": 82.4,
+      "preRankingScore": 69.6,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    },
+    {
+      "id": "492bc18c8a326d",
+      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+      "titleZh": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+      "url": "https://www.qbitai.com/2026/12/514193.html",
+      "author": "Jay",
+      "source": "量子位",
+      "publishedAt": "2026-12-01T09:39:13Z",
+      "discoveredAt": "2026-12-01T11:31:12Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。用更少的Token，兑现更强的智能。",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "用更少的Token，兑现更强的智能。",
+      "keyIdeas": [
+        "核心信号围绕“阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 4.5,
+        "novelty": 3.5,
+        "aiProductImpact": 3.9,
+        "personalRelevance": 4.4
+      },
+      "finalScore": 82.2,
+      "preRankingScore": 69.99,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    }
+  ],
+  "errors": []
+}

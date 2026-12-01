@@ -1,189 +1,50 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T03:58:18Z",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T11:31:19Z",
   "mode": "metadata",
   "stats": {
     "discovered": 235,
-    "afterDeduplication": 233,
+    "afterDeduplication": 232,
     "deepReviewed": 40,
     "recommended": 8
   },
   "articles": [
     {
-      "id": "704b96931b44f7",
-      "title": "别浪费谷歌送的免费算力，Google Colab实测",
-      "titleZh": "别浪费谷歌送的免费算力，Google Colab实测",
-      "url": "https://www.woshipm.com/ai/6502535.html",
-      "author": "虾蛄AI",
-      "source": "人人都是产品经理",
-      "publishedAt": "2026-11-30T03:16:58Z",
-      "discoveredAt": "2026-11-30T03:58:08Z",
+      "id": "e6459442774622",
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "titleZh": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "url": "https://www.qbitai.com/2026/12/514133.html",
+      "author": "一水",
+      "source": "量子位",
+      "publishedAt": "2026-12-01T09:25:58Z",
+      "discoveredAt": "2026-12-01T11:31:12Z",
       "language": "zh-CN",
-      "category": "product-insight",
-      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。开了Gemini会员，很多人忘了Pro每月附带200个计算单位。A100申请不到就退到24GB显存的L4，装ComfyUI、跑MiniMax-H3，把部署和任务都甩给Agent，白嫖一次云端创作。 解锁低成本云端AI创作。 谷歌最近算是摆脱北美大豆包这个称号了。 Gemini持续推出新版本，想要体验新模型的用户，也因此多了一项开通会员的理由。 套餐内还整合了Antigravity这类面向编码场景的工具，高频使用的情况下，大家付费的意愿自然更强。 但在翻自己的账号时，还发现一项差点被忘掉的福利，Google Colab的计算额度。会员都开了，这笔额度闲着也是闲着，不如找点东西跑跑。 对本地电脑显卡配置低的，碰到一些想玩的图片和视频模型，有时候光看配置要求就知道会很吃力。 而Colab刚好补了这块缺口，计算交给谷歌",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。梗图、论文、CAD工程图全能重绘，还能拆开改",
       "translationZh": "",
       "translationStatus": "not-needed",
-      "sourceSnippet": "开了Gemini会员，很多人忘了Pro每月附带200个计算单位。A100申请不到就退到24GB显存的L4，装ComfyUI、跑MiniMax-H3，把部署和任务都甩给Agent，白嫖一次云端创作。 解锁低成本云端AI创作。 谷歌最近算是摆脱北美大豆包这个称号了。 Gemini持续推出新版本，想要体验新模型的用户，也因此多了一项开通会员的理由。 套餐内还整合了Antigravity这类面向编码场景的工具，高频使用的情况下，大家付费的意愿自然更强。 但在翻自己的账号时，还发现一项差点被忘掉的福利，Google Colab的计算额度。会员都开了，这笔额度闲着也是闲着，不如找点东西跑跑。 对本地电脑显卡配置低的，碰到一些想玩的图片和视频模型，有时候光看配置要求就知道会很吃力。 而Colab刚好补了这块缺口，计算交给谷歌的电脑，我们只要负责发任务和收结果。 当前Pro每月附带200个计算单位，页面里通常写作CU，它会随着使用消耗，和Gemini、Flow那类AI点数分别计算。 可以先用自己的账号打开Colab，看看权益和余额，试用会员、家庭共享身份、所在地区都会有相应限制。 其中Colab可以简单理解成一台临时借用的云端电脑。你可以让它运行程序，也可以申请带显卡的机器，用来运行相应的模型。 平时用生图网站，是网站提前把工具准备好，你填写文字后等图片生成；这次是我们自己选择模型，装进Colab，再用它生成需要的素材。 不过在申请机器这一步，近期怕是需要碰运气了。 小编在试A100和G4，返回过503，没有成功分到卡，大概率是资源紧张导致申请失败。 社交平台也有人反馈分不到显卡，还有人写了脚本，隔一段时间重试，等有资源再继续。 A100暂时拿不到 ， 这次生成的图片和视频，最终用的是24GB显存的L4。 虽然听着像是又要安装一堆东西，但这部分同样可以交给Agent来帮忙，不管是Workbuddy，还是Codex这种都可以。 Google Colab CLI是一个能让本地程序控制云端机器官方项目，这样就能通过Agent给它提交任务了。 初次登录授权需要自己完成。后续安装模型、运行任务和下载成品，就由Agent协助处理。告诉它本次要做什么，让它先确认已分配的显卡、内存和剩余额度，再部署适合的版本。 本次还用到了ComfyUI，这是一个运行图片和视频模型的图形操作台，准备好后，可以打开页面修改素材和描述，也可以让Agent帮忙提交任务。 刚开始最好先跑一张图或一段短视频，确认结果正常，再继续做后面的素材，出问题也容易定位。 小编先试的是MiniMax-H3-Image和MiniMax-H3，把一组人物图片接成视频，这两款模型在海外开源社区的口碑都不错。 前者在写实生图和多参考图编辑方面表现不俗，后者支持生成带有原生音频的视频，拿来做短剧刚好可以配合使用。 而且MiniMax的社",
+      "sourceSnippet": "梗图、论文、CAD工程图全能重绘，还能拆开改",
       "keyIdeas": [
-        "核心信号围绕“别浪费谷歌送的免费算力，Google Colab实测”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "别浪费谷歌送的免费算力，Google Colab实测",
-        "product-insight"
+        "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+        "ai-news"
       ],
       "importantTerms": [],
       "scores": {
-        "insightDensity": 4.2,
-        "argumentDepth": 4.5,
-        "evidenceQuality": 3.9,
-        "nonConsensusValue": 4.5,
-        "transferability": 4.5,
-        "personalRelevance": 4.1
-      },
-      "finalScore": 85.8,
-      "preRankingScore": 74.93,
-      "readingTier": "worth-reading",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 3,
-      "duplicateSources": []
-    },
-    {
-      "id": "319c1a1713244b",
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "titleZh": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "author": "bloopernova",
-      "source": "Hacker News",
-      "publishedAt": "2026-11-29T10:46:31Z",
-      "discoveredAt": "2026-11-30T03:58:07Z",
-      "language": "en",
-      "category": "ai-news",
-      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
-      "translationZh": "",
-      "translationStatus": "pending",
-      "sourceSnippet": "",
-      "keyIdeas": [
-        "核心信号围绕“Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "Google Antigravity ACP using \"custom-agent\" cons",
-        "ai-news"
-      ],
-      "importantTerms": [
-        {
-          "term": "signal",
-          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
-        }
-      ],
-      "scores": {
-        "eventImpact": 4.1,
-        "sourceCredibility": 4.5,
-        "novelty": 4.2,
-        "aiProductImpact": 4.6,
-        "personalRelevance": 3.8
-      },
-      "finalScore": 85.4,
-      "preRankingScore": 79.28,
-      "readingTier": "worth-reading",
-      "socialSignals": {
-        "points": 618,
-        "comments": 299,
-        "hnUrl": "https://news.ycombinator.com/item?id=50686688"
-      },
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 22,
-      "duplicateSources": []
-    },
-    {
-      "id": "6b820507586dcb",
-      "title": "【万字】半年人工喂出来的AI客服：从0到1打磨生产级RAG系统，越用越聪明",
-      "titleZh": "【万字】半年人工喂出来的AI客服：从0到1打磨生产级RAG系统，越用越聪明",
-      "url": "https://www.woshipm.com/ai/6502473.html",
-      "author": "叶小钗",
-      "source": "人人都是产品经理",
-      "publishedAt": "2026-11-30T03:31:24Z",
-      "discoveredAt": "2026-11-30T03:58:08Z",
-      "language": "zh-CN",
-      "category": "product-insight",
-      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。一篇万字长文复盘半年人工喂出来的 AI 客服：从简单知识库到生产级 RAG，中间补的不是模型，而是数据入库、问题审核、向量检索和效果验证。真正的飞轮，是让每次问答变成下一次更准的语料。 之前我们说过23年是模型初年，主要行业主要着眼于模型，史称 百模大战 ； 然后很快大家发现确实卷不动，于是开始冷静下来，找切实的落地场景，所以24年都在做应用，AI应用三巨头依次是：AIGC（窗口生成文案）、工作流AI、然后就是 AI客服了 。 而后25年在AI视觉这块需求变多、成熟的AI Coding异军突起，但复杂的AI客服依旧有很大的需求， AI客服这个也被认为是RAG类的应用，看上去简单，只不过很多公司却做不好。 所以，我们这里以一个生产案例作为课件，带大家深入浅出的了解一个AI客服是怎么打磨好的： 案例说明 这个AI客",
-      "translationZh": "",
-      "translationStatus": "not-needed",
-      "sourceSnippet": "一篇万字长文复盘半年人工喂出来的 AI 客服：从简单知识库到生产级 RAG，中间补的不是模型，而是数据入库、问题审核、向量检索和效果验证。真正的飞轮，是让每次问答变成下一次更准的语料。 之前我们说过23年是模型初年，主要行业主要着眼于模型，史称 百模大战 ； 然后很快大家发现确实卷不动，于是开始冷静下来，找切实的落地场景，所以24年都在做应用，AI应用三巨头依次是：AIGC（窗口生成文案）、工作流AI、然后就是 AI客服了 。 而后25年在AI视觉这块需求变多、成熟的AI Coding异军突起，但复杂的AI客服依旧有很大的需求， AI客服这个也被认为是RAG类的应用，看上去简单，只不过很多公司却做不好。 所以，我们这里以一个生产案例作为课件，带大家深入浅出的了解一个AI客服是怎么打磨好的： 案例说明 这个AI客服案例来源于我们去年AI 2C的创业项目： 空气小猪 。他是一款基于社交的语言学习App，从上线之后一直是我们自己在做客服工作，每天都会消耗2-3小时的时间，这种状态已经持续了半年多了，占用了大量时间。 这期间，我们也尝试找过兼职客服做过一段时间，发现效果很差。一方面， 兼职人员不太上心 ； 另一方面，由于对产品理念和定位理解不够深入，往往无法准确、有效地回应用户问题，整体服务质量难以保障。 其实用户的问题基本都是重复的，高频问题就那些，每天去人工重复回答这些问题确实挺费时间的，既低效也不具备可持续性。所以关于简单AI客服的系统，我们之前就形成了一套方法论： 简单场景照着做就行（ 虽然最后证明其他同学会在其他地方掉坑里 ）；复杂场景的话又有另外一套方法论，由此我们也几乎可以得出一个结论： 客服工作，无论简单复杂，在未来大概率会被AI替换 在线客服工作本身具有较强的重复性，因此 “降本增效” 始终是客服系统演进的核心目标。基于大模型的AI客服，可同时显著提升产品能力和用户体验，还能大幅降低运维成本。 随着 AI Agent 的成熟应用，AI客服系统在成本、效率和可扩展性方面进一步优化，逐渐会成为最优解。 那么这里又有同学会有疑问：为什么不一开始就上AI客服，还要每天花几小时去自己做？ 答案很简单： 我们也需要积累原始数据啊… 在这半年多的时间里，创始人与用户之间沉淀了大量真实、高质量的对话语料，这为我们提供了宝贵的数据基础。在基础问题开始不断重复的时候：就是构建一套 AI 客服系统的时机了。 这里目标就简单了： 把我们从每天2小时的人工客服时间释放出来！ 这也是整体项目背景了，下面我们将详细的介绍空气小猪AI客服从0到1 的整个实践过程，以及落地的关键步骤。 技术选型 在实现环节我们面临一个选择： 是采用智能体低代码开发平台，还是直接进行工程化代码开发？ 从技术角度来看，这两种方式都可以实现目标，但真的要做 肯定是直接选择工程化代码方案啊 ，好处很多，最",
-      "keyIdeas": [
-        "核心信号围绕“【万字】半年人工喂出来的AI客服：从0到1打磨生产级RAG系统，越用越聪明”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "【万字】半年人工喂出来的AI客服：从0到1打磨生产级RAG系统，越用越聪明",
-        "product-insight"
-      ],
-      "importantTerms": [],
-      "scores": {
-        "insightDensity": 4.2,
-        "argumentDepth": 4.1,
-        "evidenceQuality": 4.2,
-        "nonConsensusValue": 4.1,
-        "transferability": 4.4,
-        "personalRelevance": 3.5
-      },
-      "finalScore": 81.8,
-      "preRankingScore": 74.96,
-      "readingTier": "worth-reading",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 12,
-      "duplicateSources": []
-    },
-    {
-      "id": "99b93f3e109849",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "titleZh": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "author": "",
-      "source": "OpenAI News",
-      "publishedAt": "2026-11-24T00:00:00Z",
-      "discoveredAt": "2026-11-30T03:58:06Z",
-      "language": "en",
-      "category": "ai-news",
-      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
-      "translationZh": "",
-      "translationStatus": "pending",
-      "sourceSnippet": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "keyIdeas": [
-        "核心信号围绕“Clay helps sales teams win with Codex and ChatGPT”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "Clay helps sales teams win with Codex and ChatGP",
-        "ai-news"
-      ],
-      "importantTerms": [
-        {
-          "term": "signal",
-          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
-        }
-      ],
-      "scores": {
-        "eventImpact": 4.2,
+        "eventImpact": 4.4,
         "sourceCredibility": 4.2,
-        "novelty": 4.1,
-        "aiProductImpact": 3.9,
+        "novelty": 4.2,
+        "aiProductImpact": 4.3,
         "personalRelevance": 3.9
       },
-      "finalScore": 81.8,
-      "preRankingScore": 52.64,
+      "finalScore": 85.0,
+      "preRankingScore": 70.01,
       "readingTier": "worth-reading",
       "socialSignals": {},
       "contentAvailability": "full",
@@ -191,64 +52,56 @@
       "duplicateSources": []
     },
     {
-      "id": "f85e2047fdfb6f",
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "titleZh": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-      "author": "bifftastic",
-      "source": "Hacker News",
-      "publishedAt": "2026-11-29T19:54:02Z",
-      "discoveredAt": "2026-11-30T03:58:07Z",
-      "language": "en",
-      "category": "ai-news",
-      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "id": "36a6b59e04e92a",
+      "title": "a16z 合伙人复盘十年投资：因为太担心没壁垒，我们错过了太多好公司",
+      "titleZh": "a16z 合伙人复盘十年投资：因为太担心没壁垒，我们错过了太多好公司",
+      "url": "https://www.woshipm.com/chuangye/6503331.html",
+      "author": "深思圈",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-01T06:36:22Z",
+      "discoveredAt": "2026-12-01T11:31:13Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。a16z 合伙人 Martin Casado 和经济学教授 Andrey Fradkin 聊了五十分钟，把「壁垒」这个词拆开：十年里因为太担心没壁垒，a16z 错过了 CoreWeave 和一批前沿模型公司。 这两年只要在硅谷听融资路演，几乎每一份 BP 里都会出现那几个熟悉的词：网络效应、数据飞轮、长期壁垒。投资人听完故事，最习惯反问的一句也是，如果明天巨头下场抄你，你靠什么守住江山？可你真把这把尺子拿去量 OpenAI、Anthropic 或者 CoreWeave，会发现它们在起步那几年，纸面上几乎全都不及格。模型隔几个月就被对手追平，算力谁有钱都能买，听起来哪一样都不够稳妥。 最近，a16z 普通合伙人 Martin Casado 和波士顿大学商学院教授 Andrey Fradkin 做了一场五十分钟的对",
       "translationZh": "",
-      "translationStatus": "pending",
-      "sourceSnippet": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "a16z 合伙人 Martin Casado 和经济学教授 Andrey Fradkin 聊了五十分钟，把「壁垒」这个词拆开：十年里因为太担心没壁垒，a16z 错过了 CoreWeave 和一批前沿模型公司。 这两年只要在硅谷听融资路演，几乎每一份 BP 里都会出现那几个熟悉的词：网络效应、数据飞轮、长期壁垒。投资人听完故事，最习惯反问的一句也是，如果明天巨头下场抄你，你靠什么守住江山？可你真把这把尺子拿去量 OpenAI、Anthropic 或者 CoreWeave，会发现它们在起步那几年，纸面上几乎全都不及格。模型隔几个月就被对手追平，算力谁有钱都能买，听起来哪一样都不够稳妥。 最近，a16z 普通合伙人 Martin Casado 和波士顿大学商学院教授 Andrey Fradkin 做了一场五十分钟的对谈，把硅谷最爱挂在嘴边的“壁垒”拆了个底朝天。Martin 负责 a16z 的基础设施投资，干了十年、投过几百个项目；Andrey 是斯坦福经济学博士，长期研究 AI 经济学和平台竞争，给 Airbnb、Amazon 和 Meta 都做过研究项目。两个人原本是在 X 上为“什么才算网络效应”吵了起来，干脆坐下来把创业圈的黑话和经济学的逻辑对齐了一遍。 The a16z Show 对谈：a16z 普通合伙人 Martin Casado 与波士顿大学经济学家 Andrey Fradkin，来源：YouTube @a16z 十年投了几百个项目，a16z 合伙人说最贵的一课是别太早算壁垒 谈到 OpenAI 和 Anthropic 为什么能跑到今天这个位置，Martin 罕见地交了一次底。他直接承认，过去十年在 a16z，因为太担心一家公司“没有壁垒”，他们错过了太多后来证明极其优秀的项目，里面包括新一代云服务商、前沿大模型公司，还有各种新一代研究实验室。 最扎心的两个例子就摆在眼前。一个是做 GPU 算力云的 CoreWeave，早期几乎所有投资人看一眼就摇头，觉得买卡出租能有什么防守能力？另一个是两年前，Andrey 有一位做 VC 的朋友非常激动地向他论证，Anthropic 马上就要完蛋了，原话甚至直接说“他们死定了”，理由也是同一个，看不出长期壁垒在哪。 为什么最聪明的一批投资人，反而在这些大机会上频频看走眼？经济学的竞争模型是为成熟市场准备的。一项新技术刚刚出现时，商业模式往往还没长出来，技术本身甚至正在凭空造出一个新市场。就像互联网刚普及那会儿，没人算得出后面能靠搜索广告和电商赚多少钱。在游戏规则还在剧烈变动的时候，硬拿静态模型去给早期公司判死刑，其实是用错了工具。 Martin 把这总结成自己十年投资生涯里犯过最大的错：拿出一套基础框架，就真以为它能预测未来。哪怕十年以后，CoreWeave 这类生意在终局里真的没有传统意义上的壁垒，可从今天到",
       "keyIdeas": [
-        "核心信号围绕“Anthropic has made a major breakthrough in theoretical cryptanalysis”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“a16z 合伙人复盘十年投资：因为太担心没壁垒，我们错过了太多好公司”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "Anthropic has made a major breakthrough in theor",
-        "ai-news"
+        "a16z 合伙人复盘十年投资：因为太担心没壁垒，我们错过了太多好公司",
+        "product-insight"
       ],
-      "importantTerms": [
-        {
-          "term": "signal",
-          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
-        }
-      ],
+      "importantTerms": [],
       "scores": {
-        "eventImpact": 3.6,
-        "sourceCredibility": 4.3,
-        "novelty": 3.9,
-        "aiProductImpact": 4.4,
-        "personalRelevance": 4.3
+        "insightDensity": 4.5,
+        "argumentDepth": 4.4,
+        "evidenceQuality": 4.5,
+        "nonConsensusValue": 4.0,
+        "transferability": 4.2,
+        "personalRelevance": 3.5
       },
-      "finalScore": 80.6,
-      "preRankingScore": 80.19,
+      "finalScore": 84.2,
+      "preRankingScore": 74.51,
       "readingTier": "worth-reading",
-      "socialSignals": {
-        "points": 299,
-        "comments": 246,
-        "hnUrl": "https://news.ycombinator.com/item?id=50691466"
-      },
-      "contentAvailability": "partial",
-      "estimatedReadingMinutes": null,
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 7,
       "duplicateSources": []
     },
     {
-      "id": "c01600d4160315",
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "titleZh": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "url": "https://huggingface.co/blog/training-swarms",
-      "author": "",
-      "source": "Hugging Face Blog",
-      "publishedAt": "2026-11-26T00:00:00Z",
-      "discoveredAt": "2026-11-30T03:58:06Z",
+      "id": "1ce9d49b2793cc",
+      "title": "A Visual Guide to Agent Harnesses",
+      "titleZh": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "author": "mariuz",
+      "source": "Hacker News",
+      "publishedAt": "2026-11-30T16:45:17Z",
+      "discoveredAt": "2026-12-01T11:31:11Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
@@ -256,13 +109,13 @@
       "translationStatus": "pending",
       "sourceSnippet": "",
       "keyIdeas": [
-        "核心信号围绕“Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“A Visual Guide to Agent Harnesses”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "Swarms, Flocks, Gangs: How to build, train, and ",
+        "A Visual Guide to Agent Harnesses",
         "ai-news"
       ],
       "importantTerms": [
@@ -273,95 +126,241 @@
       ],
       "scores": {
         "eventImpact": 4.4,
-        "sourceCredibility": 3.4,
-        "novelty": 3.9,
-        "aiProductImpact": 4.0,
-        "personalRelevance": 4.4
+        "sourceCredibility": 4.1,
+        "novelty": 4.2,
+        "aiProductImpact": 3.7,
+        "personalRelevance": 4.6
       },
-      "finalScore": 80.4,
-      "preRankingScore": 56.0,
-      "readingTier": "signal",
-      "socialSignals": {},
+      "finalScore": 83.6,
+      "preRankingScore": 78.84,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 317,
+        "comments": 56,
+        "hnUrl": "https://news.ycombinator.com/item?id=50702171"
+      },
       "contentAvailability": "full",
-      "estimatedReadingMinutes": 17,
+      "estimatedReadingMinutes": 22,
       "duplicateSources": []
     },
     {
-      "id": "e661e4b18ac36e",
-      "title": "3年20倍，自动驾驶卡车开始收「复利」",
-      "titleZh": "3年20倍，自动驾驶卡车开始收「复利」",
-      "url": "https://www.qbitai.com/2026/11/513789.html",
-      "author": "贾浩楠",
-      "source": "量子位",
-      "publishedAt": "2026-11-30T00:41:41Z",
-      "discoveredAt": "2026-11-30T03:58:08Z",
-      "language": "zh-CN",
+      "id": "e1c113cf7eac76",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "titleZh": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "author": "",
+      "source": "OpenAI News",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "discoveredAt": "2026-12-01T11:31:11Z",
+      "language": "en",
       "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。原生货运物理AI",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
       "translationZh": "",
-      "translationStatus": "not-needed",
-      "sourceSnippet": "原生货运物理AI",
+      "translationStatus": "pending",
+      "sourceSnippet": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
       "keyIdeas": [
-        "核心信号围绕“3年20倍，自动驾驶卡车开始收「复利」”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“Smart Biz iT builds a cyber coach for small businesses with dots”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "3年20倍，自动驾驶卡车开始收「复利」",
+        "Smart Biz iT builds a cyber coach for small busi",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 4.4,
+        "novelty": 3.7,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 3.9
+      },
+      "finalScore": 83.6,
+      "preRankingScore": 63.91,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 4,
+      "duplicateSources": []
+    },
+    {
+      "id": "4dbb5820bd8507",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "titleZh": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "author": "",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-11-30T16:17:39Z",
+      "discoveredAt": "2026-12-01T11:31:11Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Introducing Olmicro: Small, efficient hybrid models built in the open”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Introducing Olmicro: Small, efficient hybrid mod",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 4.3,
+        "novelty": 4.4,
+        "aiProductImpact": 3.5,
+        "personalRelevance": 4.2
+      },
+      "finalScore": 83.0,
+      "preRankingScore": 64.08,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 13,
+      "duplicateSources": []
+    },
+    {
+      "id": "0e3f234f2667dc",
+      "title": "The Exponential Rise of Agent Instruction Files",
+      "titleZh": "The Exponential Rise of Agent Instruction Files",
+      "url": "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html",
+      "author": "reshabh",
+      "source": "Hacker News",
+      "publishedAt": "2026-11-29T14:10:50Z",
+      "discoveredAt": "2026-12-01T11:31:11Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“The Exponential Rise of Agent Instruction Files”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "The Exponential Rise of Agent Instruction Files",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 3.8,
+        "novelty": 4.1,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 4.0
+      },
+      "finalScore": 83.0,
+      "preRankingScore": 58.87,
+      "readingTier": "signal",
+      "socialSignals": {
+        "points": 8,
+        "comments": 0,
+        "hnUrl": "https://news.ycombinator.com/item?id=50688056"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 11,
+      "duplicateSources": []
+    },
+    {
+      "id": "b86ae6eff40ed4",
+      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "titleZh": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "url": "https://www.qbitai.com/2026/12/514127.html",
+      "author": "量子位的朋友们",
+      "source": "量子位",
+      "publishedAt": "2026-12-01T05:02:59Z",
+      "discoveredAt": "2026-12-01T11:31:12Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+      "keyIdeas": [
+        "核心信号围绕“GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
         "ai-news"
       ],
       "importantTerms": [],
       "scores": {
-        "eventImpact": 4.1,
-        "sourceCredibility": 3.8,
-        "novelty": 3.6,
-        "aiProductImpact": 4.5,
-        "personalRelevance": 3.5
+        "eventImpact": 4.4,
+        "sourceCredibility": 4.3,
+        "novelty": 3.5,
+        "aiProductImpact": 4.3,
+        "personalRelevance": 3.8
       },
-      "finalScore": 79.2,
-      "preRankingScore": 69.75,
+      "finalScore": 82.4,
+      "preRankingScore": 69.6,
       "readingTier": "signal",
       "socialSignals": {},
       "contentAvailability": "full",
-      "estimatedReadingMinutes": 7,
+      "estimatedReadingMinutes": 2,
       "duplicateSources": []
     },
     {
-      "id": "b533416a01051d",
-      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
-      "titleZh": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
-      "url": "https://www.qbitai.com/2026/11/513767.html",
+      "id": "492bc18c8a326d",
+      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+      "titleZh": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+      "url": "https://www.qbitai.com/2026/12/514193.html",
       "author": "Jay",
       "source": "量子位",
-      "publishedAt": "2026-11-29T14:27:27Z",
-      "discoveredAt": "2026-11-30T03:58:08Z",
+      "publishedAt": "2026-12-01T09:39:13Z",
+      "discoveredAt": "2026-12-01T11:31:12Z",
       "language": "zh-CN",
       "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。辍学并加入AI实验室",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。用更少的Token，兑现更强的智能。",
       "translationZh": "",
       "translationStatus": "not-needed",
-      "sourceSnippet": "辍学并加入AI实验室",
+      "sourceSnippet": "用更少的Token，兑现更强的智能。",
       "keyIdeas": [
-        "核心信号围绕“o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！””展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+        "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
         "ai-news"
       ],
       "importantTerms": [],
       "scores": {
         "eventImpact": 4.3,
-        "sourceCredibility": 4.0,
-        "novelty": 3.6,
-        "aiProductImpact": 3.5,
-        "personalRelevance": 4.3
+        "sourceCredibility": 4.5,
+        "novelty": 3.5,
+        "aiProductImpact": 3.9,
+        "personalRelevance": 4.4
       },
-      "finalScore": 78.8,
-      "preRankingScore": 68.75,
+      "finalScore": 82.2,
+      "preRankingScore": 69.99,
       "readingTier": "signal",
       "socialSignals": {},
       "contentAvailability": "full",
