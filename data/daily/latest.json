@@ -1,107 +1,24 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T11:31:19Z",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T18:00:48Z",
   "mode": "metadata",
   "stats": {
-    "discovered": 235,
-    "afterDeduplication": 232,
+    "discovered": 234,
+    "afterDeduplication": 230,
     "deepReviewed": 40,
     "recommended": 8
   },
   "articles": [
     {
-      "id": "e6459442774622",
-      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
-      "titleZh": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
-      "url": "https://www.qbitai.com/2026/12/514133.html",
-      "author": "一水",
-      "source": "量子位",
-      "publishedAt": "2026-12-01T09:25:58Z",
-      "discoveredAt": "2026-12-01T11:31:12Z",
-      "language": "zh-CN",
-      "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。梗图、论文、CAD工程图全能重绘，还能拆开改",
-      "translationZh": "",
-      "translationStatus": "not-needed",
-      "sourceSnippet": "梗图、论文、CAD工程图全能重绘，还能拆开改",
-      "keyIdeas": [
-        "核心信号围绕“把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
-        "ai-news"
-      ],
-      "importantTerms": [],
-      "scores": {
-        "eventImpact": 4.4,
-        "sourceCredibility": 4.2,
-        "novelty": 4.2,
-        "aiProductImpact": 4.3,
-        "personalRelevance": 3.9
-      },
-      "finalScore": 85.0,
-      "preRankingScore": 70.01,
-      "readingTier": "worth-reading",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 4,
-      "duplicateSources": []
-    },
-    {
-      "id": "36a6b59e04e92a",
-      "title": "a16z 合伙人复盘十年投资：因为太担心没壁垒，我们错过了太多好公司",
-      "titleZh": "a16z 合伙人复盘十年投资：因为太担心没壁垒，我们错过了太多好公司",
-      "url": "https://www.woshipm.com/chuangye/6503331.html",
-      "author": "深思圈",
-      "source": "人人都是产品经理",
-      "publishedAt": "2026-12-01T06:36:22Z",
-      "discoveredAt": "2026-12-01T11:31:13Z",
-      "language": "zh-CN",
-      "category": "product-insight",
-      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。a16z 合伙人 Martin Casado 和经济学教授 Andrey Fradkin 聊了五十分钟，把「壁垒」这个词拆开：十年里因为太担心没壁垒，a16z 错过了 CoreWeave 和一批前沿模型公司。 这两年只要在硅谷听融资路演，几乎每一份 BP 里都会出现那几个熟悉的词：网络效应、数据飞轮、长期壁垒。投资人听完故事，最习惯反问的一句也是，如果明天巨头下场抄你，你靠什么守住江山？可你真把这把尺子拿去量 OpenAI、Anthropic 或者 CoreWeave，会发现它们在起步那几年，纸面上几乎全都不及格。模型隔几个月就被对手追平，算力谁有钱都能买，听起来哪一样都不够稳妥。 最近，a16z 普通合伙人 Martin Casado 和波士顿大学商学院教授 Andrey Fradkin 做了一场五十分钟的对",
-      "translationZh": "",
-      "translationStatus": "not-needed",
-      "sourceSnippet": "a16z 合伙人 Martin Casado 和经济学教授 Andrey Fradkin 聊了五十分钟，把「壁垒」这个词拆开：十年里因为太担心没壁垒，a16z 错过了 CoreWeave 和一批前沿模型公司。 这两年只要在硅谷听融资路演，几乎每一份 BP 里都会出现那几个熟悉的词：网络效应、数据飞轮、长期壁垒。投资人听完故事，最习惯反问的一句也是，如果明天巨头下场抄你，你靠什么守住江山？可你真把这把尺子拿去量 OpenAI、Anthropic 或者 CoreWeave，会发现它们在起步那几年，纸面上几乎全都不及格。模型隔几个月就被对手追平，算力谁有钱都能买，听起来哪一样都不够稳妥。 最近，a16z 普通合伙人 Martin Casado 和波士顿大学商学院教授 Andrey Fradkin 做了一场五十分钟的对谈，把硅谷最爱挂在嘴边的“壁垒”拆了个底朝天。Martin 负责 a16z 的基础设施投资，干了十年、投过几百个项目；Andrey 是斯坦福经济学博士，长期研究 AI 经济学和平台竞争，给 Airbnb、Amazon 和 Meta 都做过研究项目。两个人原本是在 X 上为“什么才算网络效应”吵了起来，干脆坐下来把创业圈的黑话和经济学的逻辑对齐了一遍。 The a16z Show 对谈：a16z 普通合伙人 Martin Casado 与波士顿大学经济学家 Andrey Fradkin，来源：YouTube @a16z 十年投了几百个项目，a16z 合伙人说最贵的一课是别太早算壁垒 谈到 OpenAI 和 Anthropic 为什么能跑到今天这个位置，Martin 罕见地交了一次底。他直接承认，过去十年在 a16z，因为太担心一家公司“没有壁垒”，他们错过了太多后来证明极其优秀的项目，里面包括新一代云服务商、前沿大模型公司，还有各种新一代研究实验室。 最扎心的两个例子就摆在眼前。一个是做 GPU 算力云的 CoreWeave，早期几乎所有投资人看一眼就摇头，觉得买卡出租能有什么防守能力？另一个是两年前，Andrey 有一位做 VC 的朋友非常激动地向他论证，Anthropic 马上就要完蛋了，原话甚至直接说“他们死定了”，理由也是同一个，看不出长期壁垒在哪。 为什么最聪明的一批投资人，反而在这些大机会上频频看走眼？经济学的竞争模型是为成熟市场准备的。一项新技术刚刚出现时，商业模式往往还没长出来，技术本身甚至正在凭空造出一个新市场。就像互联网刚普及那会儿，没人算得出后面能靠搜索广告和电商赚多少钱。在游戏规则还在剧烈变动的时候，硬拿静态模型去给早期公司判死刑，其实是用错了工具。 Martin 把这总结成自己十年投资生涯里犯过最大的错：拿出一套基础框架，就真以为它能预测未来。哪怕十年以后，CoreWeave 这类生意在终局里真的没有传统意义上的壁垒，可从今天到",
-      "keyIdeas": [
-        "核心信号围绕“a16z 合伙人复盘十年投资：因为太担心没壁垒，我们错过了太多好公司”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "a16z 合伙人复盘十年投资：因为太担心没壁垒，我们错过了太多好公司",
-        "product-insight"
-      ],
-      "importantTerms": [],
-      "scores": {
-        "insightDensity": 4.5,
-        "argumentDepth": 4.4,
-        "evidenceQuality": 4.5,
-        "nonConsensusValue": 4.0,
-        "transferability": 4.2,
-        "personalRelevance": 3.5
-      },
-      "finalScore": 84.2,
-      "preRankingScore": 74.51,
-      "readingTier": "worth-reading",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 7,
-      "duplicateSources": []
-    },
-    {
-      "id": "1ce9d49b2793cc",
-      "title": "A Visual Guide to Agent Harnesses",
-      "titleZh": "A Visual Guide to Agent Harnesses",
-      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
-      "author": "mariuz",
+      "id": "71c7aad5f1d4ce",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "titleZh": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "author": "gmays",
       "source": "Hacker News",
-      "publishedAt": "2026-11-30T16:45:17Z",
-      "discoveredAt": "2026-12-01T11:31:11Z",
+      "publishedAt": "2026-12-02T01:56:11Z",
+      "discoveredAt": "2026-12-02T18:00:36Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
@@ -109,13 +26,13 @@
       "translationStatus": "pending",
       "sourceSnippet": "",
       "keyIdeas": [
-        "核心信号围绕“A Visual Guide to Agent Harnesses”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“Code-driven AI illustrations are more useful than images from image models”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "A Visual Guide to Agent Harnesses",
+        "Code-driven AI illustrations are more useful tha",
         "ai-news"
       ],
       "importantTerms": [
@@ -125,22 +42,106 @@
         }
       ],
       "scores": {
-        "eventImpact": 4.4,
-        "sourceCredibility": 4.1,
-        "novelty": 4.2,
-        "aiProductImpact": 3.7,
-        "personalRelevance": 4.6
+        "eventImpact": 4.6,
+        "sourceCredibility": 4.6,
+        "novelty": 4.4,
+        "aiProductImpact": 3.8,
+        "personalRelevance": 3.8
       },
-      "finalScore": 83.6,
-      "preRankingScore": 78.84,
+      "finalScore": 86.4,
+      "preRankingScore": 79.39,
       "readingTier": "worth-reading",
       "socialSignals": {
-        "points": 317,
-        "comments": 56,
-        "hnUrl": "https://news.ycombinator.com/item?id=50702171"
+        "points": 417,
+        "comments": 187,
+        "hnUrl": "https://news.ycombinator.com/item?id=50724017"
       },
       "contentAvailability": "full",
-      "estimatedReadingMinutes": 22,
+      "estimatedReadingMinutes": 6,
+      "duplicateSources": []
+    },
+    {
+      "id": "206cf6d12b1711",
+      "title": "Kimi 卖断货、元宝被削、OpenAI 撤了收银台：AI 变现卡在哪一层",
+      "titleZh": "Kimi 卖断货、元宝被削、OpenAI 撤了收银台：AI 变现卡在哪一层",
+      "url": "https://www.woshipm.com/ai/6504182.html",
+      "author": "颗粒度财经1",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-02T08:21:42Z",
+      "discoveredAt": "2026-12-02T18:00:36Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。AI 商业化没有现成答案，广告、订阅、API、硬件四条路各有天花板。豆包与千问做站内闭环，元宝与 OpenAI 做导购跳转，分野不在 AI 能力，而在交易基础设施的禀赋。本文以豆包为切口，拆解中国 AI 应用在变现与交易层的真实进展。 互联网时代，商业模式摸着石头过河是常态。 门户、搜索、电商、本地生活、SaaS，海外跑通一个，国内都会长出对应的玩家，竞争的核心是执行效率而非模式原创。 AI时代，这个便利消失了。 OpenAI曾携手Stripe推出“即时结账”功能，接入Etsy与Shopify，想做“AI对话式购物”的闭环，上线不到六个月就关了。广告被奥特曼称为“最后的选择”却在2026年2月正式上线。 连先行者都没有统一答案。 在这个节点上，豆包的动作值得作为观察切口：个人助理“小豆”开启邀请制公测，上线独立",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "AI 商业化没有现成答案，广告、订阅、API、硬件四条路各有天花板。豆包与千问做站内闭环，元宝与 OpenAI 做导购跳转，分野不在 AI 能力，而在交易基础设施的禀赋。本文以豆包为切口，拆解中国 AI 应用在变现与交易层的真实进展。 互联网时代，商业模式摸着石头过河是常态。 门户、搜索、电商、本地生活、SaaS，海外跑通一个，国内都会长出对应的玩家，竞争的核心是执行效率而非模式原创。 AI时代，这个便利消失了。 OpenAI曾携手Stripe推出“即时结账”功能，接入Etsy与Shopify，想做“AI对话式购物”的闭环，上线不到六个月就关了。广告被奥特曼称为“最后的选择”却在2026年2月正式上线。 连先行者都没有统一答案。 在这个节点上，豆包的动作值得作为观察切口：个人助理“小豆”开启邀请制公测，上线独立APP；豆包APP内开始灰度测试“豆包购物”。 在这条没有石头可摸的河里，中国AI应用走到哪一步了？ 一、试“收钱的方式”：广告、订阅、API、硬件 AI变现的第一阶段，是所有人都在试“怎么向用户收钱”。广告、订阅、API、硬件，每一条路都有人走，但每一条路都在某个结构性的约束面前停住了。 1. 广告：最先跑通，也最先装到天花板 广告是一条不用重新发明的路。 搜索靠它赚了二十多年的钱。AI承接了搜索流量，理论上应该直接继承这台印钞机。 海外已经跑出规模。据OpenAI披露，ChatGPT Ads上线不到200天，年化收入就达到10亿美元，覆盖40多个国家和地区。广告面向免费用户和 Go 订阅用户，这两类构成其 10 亿周活的绝大多数。 但是，承接了搜索需求，并不等于承接搜索广告。 搜索给的是“链接”，用户预期是“在信息中筛选”，十条结果里插三条广告，用户知道那是广告，会自己往下翻。广告不破坏搜索这个产品，它本来就是产品的一部分。 而用户向AI助手提问时，预期是“得到一个答案”。一个答案里插三条广告，答案本身就不可信了。 所以 广告的伤害不在一次点击，在整个产品的信任地基。 国内公司的选择很能说明问题。 DeepSeek保持免费且无广告；元宝的策略是“克制化广告变现”，广告与自然结果物理分区，用户可一键收起。 蚂蚁阿福走得更彻底，2025年12月29日它发过一份声明：问答结果中没有任何广告推荐、不存在商业排名、不受任何商业因素干扰。 2. 订阅：从卖模型，到卖额度 订阅是中国大模型最早的商业化尝试，但时机不对。 2023年11月文心一言推出专业版，59.9元/月，成为国内首个面向C端收费的大模型产品。但不到一年半，2025年4月宣布全面免费，并向已付费用户退款。 文心一言在免费替代最多的时候收费，等于逆水行舟。 真正跑出来的样本是Kimi。四档会员，49到699元。K2.5发布后近20天收入超过2025年全年总收入。到6月，ARR突破3亿美元。 但付费来",
+      "keyIdeas": [
+        "核心信号围绕“Kimi 卖断货、元宝被削、OpenAI 撤了收银台：AI 变现卡在哪一层”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Kimi 卖断货、元宝被削、OpenAI 撤了收银台：AI 变现卡在哪一层",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 4.2,
+        "argumentDepth": 4.0,
+        "evidenceQuality": 4.2,
+        "nonConsensusValue": 4.5,
+        "transferability": 4.4,
+        "personalRelevance": 4.5
+      },
+      "finalScore": 85.6,
+      "preRankingScore": 74.03,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 4,
+      "duplicateSources": []
+    },
+    {
+      "id": "ed3ff63b2d0a2c",
+      "title": "第三方Claude模型哪家最划算？评测：Kiro、Devin、Factory",
+      "titleZh": "第三方Claude模型哪家最划算？评测：Kiro、Devin、Factory",
+      "url": "https://www.woshipm.com/ai/6504207.html",
+      "author": "MindCode",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-02T09:50:13Z",
+      "discoveredAt": "2026-12-02T18:00:36Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。第三方平台转卖 Anthropic 算力，支付简单、封号风险低得多。把 Kiro、Factory、Devin 三家的套餐额度换算成 API 价值，分别是月费的 10 倍、10 倍和 3.3 倍，但限额墙各不相同。 之前写过一篇文章，免被封+被封也能实现Claude自由的方法。里面提到，一个方法是适当使用第三方平台的Claude模型，而不是Anthropic官方的。 这些第三方其实也是转卖Anthropic的算力，但“难能可贵”的是，支付简单，封号风险更低——低很多，尽管不是完全没有。 文章发出后，随之而来不少人在问：第三方选哪家好？ 目前看最适合考虑的是Kiro、Factory和Devin这三家，都是大牌厂商且都有相比API价格的大幅折扣。为此，我做了一个评测，但就不搞评测文章，不整那么复杂，下面给结论，你直接",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "第三方平台转卖 Anthropic 算力，支付简单、封号风险低得多。把 Kiro、Factory、Devin 三家的套餐额度换算成 API 价值，分别是月费的 10 倍、10 倍和 3.3 倍，但限额墙各不相同。 之前写过一篇文章，免被封+被封也能实现Claude自由的方法。里面提到，一个方法是适当使用第三方平台的Claude模型，而不是Anthropic官方的。 这些第三方其实也是转卖Anthropic的算力，但“难能可贵”的是，支付简单，封号风险更低——低很多，尽管不是完全没有。 文章发出后，随之而来不少人在问：第三方选哪家好？ 目前看最适合考虑的是Kiro、Factory和Devin这三家，都是大牌厂商且都有相比API价格的大幅折扣。为此，我做了一个评测，但就不搞评测文章，不整那么复杂，下面给结论，你直接参考就行。对了，这几家都支持国内卡。 Kiro： 价值：各档套餐额度换算成API价值，是包月费用的10倍。 优势： 没有5h限额和周限额，敞开了用，用完拉倒。 劣势： 没有Fable可用，只能用Opus，只支持5分钟缓存。 其他： Kiro读新内容的成本低，比API便宜15-19倍，但是读缓存的成本很高，只比API便宜2.8倍，前述10倍的包月价值是两项抵消后的结果。 Factory： 价值：各档套餐额度换算成API价值，是包月费用的10倍。 优势： 可用Fable。默认5分钟缓存，且支持设置为1h缓存。 劣势： 有5h限额、周限额、月限额。三套枷锁一卡，即便是Max套餐，由于用Claude贵，因此很容易用着用着就撞5小时的墙。 其他： Factory的网址就是factory.ai，它的Agent不叫Factory，叫Droid。另外，它的套餐有两份额度，GPT、Claude、Gemini、Grok主流大模型共享一个额度，Kimi、GLM等共享另一个额度，所以如果把另一个额度加起来，Factory的套餐会更划算。 Devin： 价值：各档套餐额度换算成API价值，是包月费用的3.3倍。 优势： 可以用Fable，Max版套餐只有周限额，没有其他限额墙。 劣势： 套餐包含的额度是三家里最少的，据说上个月都还比现在多；只支持5分钟缓存，不支持1小时；Pro套餐有每天和每周两道额度墙，用起来不像Max那么爽快。 其他： Devin只有两档套餐，Pro20美金，Max200美金，选起来有点纠结，不像另外两家，有3档乃至4档，丰俭由人。Devin在主流模型之外，还可以免费使用它自己的coding模型SWE-2.1，不消耗额度，不过我没用过，毕竟这不是我们使用它的目的。 毫无疑问，尽管相比API便宜了3-10倍，但上述第三方的套餐都还是不如官方自己的包月套餐划算，其中Factory和Kiro约相当于官方套餐价值的1/6，Devin相当于官方套餐价值的1/18。 怎",
+      "keyIdeas": [
+        "核心信号围绕“第三方Claude模型哪家最划算？评测：Kiro、Devin、Factory”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "第三方Claude模型哪家最划算？评测：Kiro、Devin、Factory",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 4.1,
+        "argumentDepth": 4.5,
+        "evidenceQuality": 4.0,
+        "nonConsensusValue": 4.1,
+        "transferability": 3.9,
+        "personalRelevance": 4.5
+      },
+      "finalScore": 83.9,
+      "preRankingScore": 74.18,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
       "duplicateSources": []
     },
     {
@@ -151,7 +152,7 @@
       "author": "",
       "source": "OpenAI News",
       "publishedAt": "2026-11-30T00:00:00Z",
-      "discoveredAt": "2026-12-01T11:31:11Z",
+      "discoveredAt": "2026-12-02T18:00:35Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
@@ -182,7 +183,7 @@
         "personalRelevance": 3.9
       },
       "finalScore": 83.6,
-      "preRankingScore": 63.91,
+      "preRankingScore": 60.86,
       "readingTier": "worth-reading",
       "socialSignals": {},
       "contentAvailability": "full",
@@ -190,14 +191,14 @@
       "duplicateSources": []
     },
     {
-      "id": "4dbb5820bd8507",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "titleZh": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "id": "622a06fa28d809",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "titleZh": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
       "author": "",
       "source": "Hugging Face Blog",
-      "publishedAt": "2026-11-30T16:17:39Z",
-      "discoveredAt": "2026-12-01T11:31:11Z",
+      "publishedAt": "2026-12-02T15:59:23Z",
+      "discoveredAt": "2026-12-02T18:00:35Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
@@ -205,13 +206,13 @@
       "translationStatus": "pending",
       "sourceSnippet": "",
       "keyIdeas": [
-        "核心信号围绕“Introducing Olmicro: Small, efficient hybrid models built in the open”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "Introducing Olmicro: Small, efficient hybrid mod",
+        "Introducing MolmoWeb 2: Advancing open visual we",
         "ai-news"
       ],
       "importantTerms": [
@@ -221,150 +222,150 @@
         }
       ],
       "scores": {
-        "eventImpact": 4.3,
-        "sourceCredibility": 4.3,
-        "novelty": 4.4,
-        "aiProductImpact": 3.5,
-        "personalRelevance": 4.2
+        "eventImpact": 4.2,
+        "sourceCredibility": 4.1,
+        "novelty": 4.0,
+        "aiProductImpact": 3.9,
+        "personalRelevance": 3.6
       },
-      "finalScore": 83.0,
-      "preRankingScore": 64.08,
+      "finalScore": 80.4,
+      "preRankingScore": 65.8,
       "readingTier": "worth-reading",
       "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 13,
-      "duplicateSources": []
-    },
-    {
-      "id": "0e3f234f2667dc",
-      "title": "The Exponential Rise of Agent Instruction Files",
-      "titleZh": "The Exponential Rise of Agent Instruction Files",
-      "url": "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html",
-      "author": "reshabh",
-      "source": "Hacker News",
-      "publishedAt": "2026-11-29T14:10:50Z",
-      "discoveredAt": "2026-12-01T11:31:11Z",
-      "language": "en",
-      "category": "ai-news",
-      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
-      "translationZh": "",
-      "translationStatus": "pending",
-      "sourceSnippet": "",
-      "keyIdeas": [
-        "核心信号围绕“The Exponential Rise of Agent Instruction Files”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "The Exponential Rise of Agent Instruction Files",
-        "ai-news"
-      ],
-      "importantTerms": [
-        {
-          "term": "signal",
-          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
-        }
-      ],
-      "scores": {
-        "eventImpact": 4.3,
-        "sourceCredibility": 3.8,
-        "novelty": 4.1,
-        "aiProductImpact": 4.4,
-        "personalRelevance": 4.0
-      },
-      "finalScore": 83.0,
-      "preRankingScore": 58.87,
-      "readingTier": "signal",
-      "socialSignals": {
-        "points": 8,
-        "comments": 0,
-        "hnUrl": "https://news.ycombinator.com/item?id=50688056"
-      },
       "contentAvailability": "full",
       "estimatedReadingMinutes": 11,
       "duplicateSources": []
     },
     {
-      "id": "b86ae6eff40ed4",
-      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
-      "titleZh": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
-      "url": "https://www.qbitai.com/2026/12/514127.html",
-      "author": "量子位的朋友们",
+      "id": "45c1bbf9abb462",
+      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+      "titleZh": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+      "url": "https://www.qbitai.com/2026/12/514331.html",
+      "author": "衡宇",
       "source": "量子位",
-      "publishedAt": "2026-12-01T05:02:59Z",
-      "discoveredAt": "2026-12-01T11:31:12Z",
+      "publishedAt": "2026-12-02T00:05:16Z",
+      "discoveredAt": "2026-12-02T18:00:36Z",
       "language": "zh-CN",
       "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。明年要把72颗Rubin送进太空",
       "translationZh": "",
       "translationStatus": "not-needed",
-      "sourceSnippet": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+      "sourceSnippet": "明年要把72颗Rubin送进太空",
       "keyIdeas": [
-        "核心信号围绕“GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+        "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
         "ai-news"
       ],
       "importantTerms": [],
       "scores": {
-        "eventImpact": 4.4,
-        "sourceCredibility": 4.3,
-        "novelty": 3.5,
-        "aiProductImpact": 4.3,
-        "personalRelevance": 3.8
+        "eventImpact": 3.5,
+        "sourceCredibility": 4.4,
+        "novelty": 4.4,
+        "aiProductImpact": 4.1,
+        "personalRelevance": 4.1
       },
-      "finalScore": 82.4,
-      "preRankingScore": 69.6,
+      "finalScore": 80.8,
+      "preRankingScore": 68.37,
       "readingTier": "signal",
       "socialSignals": {},
       "contentAvailability": "full",
-      "estimatedReadingMinutes": 2,
+      "estimatedReadingMinutes": 4,
       "duplicateSources": []
     },
     {
-      "id": "492bc18c8a326d",
-      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
-      "titleZh": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
-      "url": "https://www.qbitai.com/2026/12/514193.html",
-      "author": "Jay",
+      "id": "0276b35e009c10",
+      "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
+      "titleZh": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
+      "url": "https://www.qbitai.com/2026/12/514369.html",
+      "author": "杰西卡",
       "source": "量子位",
-      "publishedAt": "2026-12-01T09:39:13Z",
-      "discoveredAt": "2026-12-01T11:31:12Z",
+      "publishedAt": "2026-12-02T02:10:47Z",
+      "discoveredAt": "2026-12-02T18:00:36Z",
       "language": "zh-CN",
       "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。用更少的Token，兑现更强的智能。",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。李斌：蔚来在国内还有翻倍空间",
       "translationZh": "",
       "translationStatus": "not-needed",
-      "sourceSnippet": "用更少的Token，兑现更强的智能。",
+      "sourceSnippet": "李斌：蔚来在国内还有翻倍空间",
       "keyIdeas": [
-        "核心信号围绕“阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+        "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
         "ai-news"
       ],
       "importantTerms": [],
       "scores": {
-        "eventImpact": 4.3,
-        "sourceCredibility": 4.5,
-        "novelty": 3.5,
-        "aiProductImpact": 3.9,
-        "personalRelevance": 4.4
+        "eventImpact": 3.8,
+        "sourceCredibility": 3.6,
+        "novelty": 4.5,
+        "aiProductImpact": 4.2,
+        "personalRelevance": 4.1
       },
-      "finalScore": 82.2,
-      "preRankingScore": 69.99,
+      "finalScore": 80.2,
+      "preRankingScore": 68.56,
       "readingTier": "signal",
       "socialSignals": {},
       "contentAvailability": "full",
-      "estimatedReadingMinutes": 3,
+      "estimatedReadingMinutes": 5,
+      "duplicateSources": []
+    },
+    {
+      "id": "982c31265ae300",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "titleZh": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "author": "mtw14",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-01T17:52:30Z",
+      "discoveredAt": "2026-12-02T18:00:36Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-... https://huggingface.co/Amazon-FMR/Ergo , https://huggingface.co/collections/Amazon-FMR/amazon-ergo",
+      "keyIdeas": [
+        "核心信号围绕“Amazon Ergo: A fast, cost-effective open-weights model”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Amazon Ergo: A fast, cost-effective open-weights",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.5,
+        "sourceCredibility": 4.0,
+        "novelty": 3.5,
+        "aiProductImpact": 3.7,
+        "personalRelevance": 4.2
+      },
+      "finalScore": 80.2,
+      "preRankingScore": 80.21,
+      "readingTier": "signal",
+      "socialSignals": {
+        "points": 1725,
+        "comments": 668,
+        "hnUrl": "https://news.ycombinator.com/item?id=50718402"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 6,
       "duplicateSources": []
     }
   ],
