@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-03T21:59:26Z",
+  "mode": "metadata",
+  "stats": {
+    "discovered": 234,
+    "afterDeduplication": 232,
+    "deepReviewed": 40,
+    "recommended": 8
+  },
+  "articles": [
+    {
+      "id": "4edb720a3243b5",
+      "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
+      "titleZh": "上海创智学院：一群学生，从零训出千亿级开源基模",
+      "url": "https://www.qbitai.com/2026/12/514531.html",
+      "author": "思邈",
+      "source": "量子位",
+      "publishedAt": "2026-12-03T04:59:37Z",
+      "discoveredAt": "2026-12-03T21:59:19Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。跻身300B量级第一梯队",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "跻身300B量级第一梯队",
+      "keyIdeas": [
+        "核心信号围绕“上海创智学院：一群学生，从零训出千亿级开源基模”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "上海创智学院：一群学生，从零训出千亿级开源基模",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.5,
+        "sourceCredibility": 4.1,
+        "novelty": 4.4,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 3.7
+      },
+      "finalScore": 86.0,
+      "preRankingScore": 68.42,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 5,
+      "duplicateSources": []
+    },
+    {
+      "id": "27013ee30fa14f",
+      "title": "Prelude 9B open European model",
+      "titleZh": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "author": "magru",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-03T17:32:51Z",
+      "discoveredAt": "2026-12-03T21:59:18Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Prelude 9B open European model”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Prelude 9B open European model",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.1,
+        "sourceCredibility": 4.6,
+        "novelty": 4.6,
+        "aiProductImpact": 3.9,
+        "personalRelevance": 4.5
+      },
+      "finalScore": 86.0,
+      "preRankingScore": 80.56,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 595,
+        "comments": 144,
+        "hnUrl": "https://news.ycombinator.com/item?id=50749376"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
+      "id": "db89d1917fc9fa",
+      "title": "阿里 Qoder 正式推出 QBot，限时免费，附入门教程",
+      "titleZh": "阿里 Qoder 正式推出 QBot，限时免费，附入门教程",
+      "url": "https://www.woshipm.com/ai/6504779.html",
+      "author": "Ai学习的老章",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-03T08:45:25Z",
+      "discoveredAt": "2026-12-03T21:59:19Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。阿里云「码上 2027」大会上，Qoder 产品线总裁丁宇发布 QBot：一个跑在云电脑里、7×24 在线的 Agent，能装 Skills 也能跑定时任务。作者内测几天，把原先挂在 Grok Bot 上的活全搬了过来，顺手整理成一份入门教程。 昨天，阿里云“码上 2027” 大会上，Qoder 产品线总裁丁宇正式发布 QBot 其实我内测了几天，体验不错，也把 Grok Bot 的很多任务迁移到了 QBot 很多文章都有实测，但我感觉介绍的都不够详细，大家看过之后不一定可以实现类似效果 本文老章就来个更基础的教程，带你彻底玩转 QBot，大家跟着我的操作，最终也能获得一只武装到牙齿的 Q 达鸭 01 认识 Bot 我觉得 Bot 与之前盛行过的虾没有本质区别，只是现在它被封装在云电脑里，不需要自己折腾部署和升",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "阿里云「码上 2027」大会上，Qoder 产品线总裁丁宇发布 QBot：一个跑在云电脑里、7×24 在线的 Agent，能装 Skills 也能跑定时任务。作者内测几天，把原先挂在 Grok Bot 上的活全搬了过来，顺手整理成一份入门教程。 昨天，阿里云“码上 2027” 大会上，Qoder 产品线总裁丁宇正式发布 QBot 其实我内测了几天，体验不错，也把 Grok Bot 的很多任务迁移到了 QBot 很多文章都有实测，但我感觉介绍的都不够详细，大家看过之后不一定可以实现类似效果 本文老章就来个更基础的教程，带你彻底玩转 QBot，大家跟着我的操作，最终也能获得一只武装到牙齿的 Q 达鸭 01 认识 Bot 我觉得 Bot 与之前盛行过的虾没有本质区别，只是现在它被封装在云电脑里，不需要自己折腾部署和升级，开箱即用。外面热门的 Muse、Grok Bot、GPT dots 都是如此，后两者我都用过，最无奈还是他们的价格，额度缩水，还有网络不畅，日常任务最后还是放在 QBot 上吧 Qoder QBot 的介绍，看下这张图就足够了 02 创建第一个 Bot 创建 bot ，完全可以跟着指引一步一步来做 也可以先随便聊聊，这里最核心的还是要把目标讲清楚，不需要告诉它具体步骤，人类设想的实现步骤，很可能是很愚笨的，不如交给 AI，发挥它的想象力，人只做选择 如果你连目标也不太能描述清楚，那就让 QBot 来采访你，这其实都是土豆姐的经验——“反客为主”Prompt 我想让你帮我负责一个业务目标，但我现在不知道怎么精准描述它。 你能作为一名资深业务分析师，向我提一些问题并采访我吗？直到我们共同梳理出一个我满意的清晰目标为止。 创建 Bot 尽量要各司其职，不要让一个 Bot 大包大揽，否则很可能会出现错乱 Bot 太多时，可以创建一个总调度 Bot 来管理他们 嗯，这是马斯克的经验 比如我创建的第一个 Bot 是「管理员」，主要作用是帮我运维这台云电脑，包括管理环境、配置 CLI 等任务 QBot 在云电脑运行，阿里提供了 4 核、8G 内存、30G 系统盘的 Ubuntu 虚拟机 更贴心的是，它已经配置好了很多常用环境，比如 Python、Node、git、npm 等等 我会用相对大的篇幅来介绍配置这台云电脑 03 云电脑配置 点击 Bot 头像，侧边栏就可以看到，它运行中的云电脑 点进去之后，你可以接管它，这台极简 Ubuntu 电脑用文件系统、浏览器、Terminal。浏览器可以正常浏览网页 而 Terminal 呢，你可以通过它安装自己喜欢的工具，比如 Qoder CLI（用 QBot 对话框方式也行，还更方便） 如果你想想妙招，甚至可以让 Gemini 给 QBot 打工，在对话框正常调用 Gemini 4 Neon 这就看各位大显神通了，不便多讲",
+      "keyIdeas": [
+        "核心信号围绕“阿里 Qoder 正式推出 QBot，限时免费，附入门教程”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "阿里 Qoder 正式推出 QBot，限时免费，附入门教程",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 4.1,
+        "argumentDepth": 4.4,
+        "evidenceQuality": 4.0,
+        "nonConsensusValue": 4.1,
+        "transferability": 4.5,
+        "personalRelevance": 4.2
+      },
+      "finalScore": 84.4,
+      "preRankingScore": 73.68,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    },
+    {
+      "id": "cf4c73d79350a6",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "titleZh": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "author": "",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-03T14:00:00Z",
+      "discoveredAt": "2026-12-03T21:59:17Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "keyIdeas": [
+        "核心信号围绕“Intuit and OpenAI build NightFalcon to secure complex workflows”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Intuit and OpenAI build NightFalcon to secure co",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.1,
+        "sourceCredibility": 3.9,
+        "novelty": 4.1,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 4.5
+      },
+      "finalScore": 83.2,
+      "preRankingScore": 66.49,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 6,
+      "duplicateSources": []
+    },
+    {
+      "id": "386f9e1a00807a",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+      "titleZh": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "author": "cmrdporcupine",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-03T15:52:34Z",
+      "discoveredAt": "2026-12-03T21:59:18Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "MiniMax-M4, an open-weight, natively multimodal ",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.1,
+        "sourceCredibility": 4.6,
+        "novelty": 3.9,
+        "aiProductImpact": 4.1,
+        "personalRelevance": 3.5
+      },
+      "finalScore": 82.0,
+      "preRankingScore": 80.39,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 349,
+        "comments": 119,
+        "hnUrl": "https://news.ycombinator.com/item?id=50747624"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    },
+    {
+      "id": "b017f4cf0e8b1c",
+      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+      "titleZh": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+      "url": "https://www.qbitai.com/2026/12/514522.html",
+      "author": "henry",
+      "source": "量子位",
+      "publishedAt": "2026-12-02T13:14:04Z",
+      "discoveredAt": "2026-12-03T21:59:19Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。人类不在，AI先替老马小播（ber）一会儿～",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "人类不在，AI先替老马小播（ber）一会儿～",
+      "keyIdeas": [
+        "核心信号围绕“刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.1,
+        "sourceCredibility": 3.7,
+        "novelty": 4.5,
+        "aiProductImpact": 3.8,
+        "personalRelevance": 4.4
+      },
+      "finalScore": 81.4,
+      "preRankingScore": 66.94,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
+      "id": "69a7a6e56b2521",
+      "title": "Agent harnesses need their eBPF",
+      "titleZh": "Agent harnesses need their eBPF",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "author": "ronyw7",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-03T03:55:54Z",
+      "discoveredAt": "2026-12-03T21:59:18Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Agent harnesses need their eBPF”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Agent harnesses need their eBPF",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.0,
+        "sourceCredibility": 4.2,
+        "novelty": 3.8,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 3.5
+      },
+      "finalScore": 80.6,
+      "preRankingScore": 77.76,
+      "readingTier": "signal",
+      "socialSignals": {
+        "points": 278,
+        "comments": 80,
+        "hnUrl": "https://news.ycombinator.com/item?id=50740535"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 22,
+      "duplicateSources": []
+    },
+    {
+      "id": "5a42bf573ffe3c",
+      "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
+      "titleZh": "太初元碁与北航杭研院共建异构智能计算联合实验室",
+      "url": "https://www.qbitai.com/2026/12/514527.html",
+      "author": "量子位的朋友们",
+      "source": "量子位",
+      "publishedAt": "2026-12-03T02:25:05Z",
+      "discoveredAt": "2026-12-03T21:59:19Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。异构智能计算联合实验室在浙江杭州正式揭牌",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "异构智能计算联合实验室在浙江杭州正式揭牌",
+      "keyIdeas": [
+        "核心信号围绕“太初元碁与北航杭研院共建异构智能计算联合实验室”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "太初元碁与北航杭研院共建异构智能计算联合实验室",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 3.8,
+        "sourceCredibility": 4.1,
+        "novelty": 4.2,
+        "aiProductImpact": 4.2,
+        "personalRelevance": 3.5
+      },
+      "finalScore": 79.8,
+      "preRankingScore": 68.24,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 1,
+      "duplicateSources": []
+    }
+  ],
+  "errors": []
+}
