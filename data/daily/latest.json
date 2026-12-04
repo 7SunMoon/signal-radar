@@ -1,50 +1,51 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-04",
-  "generatedAt": "2026-12-03T21:59:26Z",
+  "generatedAt": "2026-12-04T11:27:01Z",
   "mode": "metadata",
   "stats": {
-    "discovered": 234,
-    "afterDeduplication": 232,
+    "discovered": 235,
+    "afterDeduplication": 233,
     "deepReviewed": 40,
     "recommended": 8
   },
   "articles": [
     {
-      "id": "4edb720a3243b5",
-      "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
-      "titleZh": "上海创智学院：一群学生，从零训出千亿级开源基模",
-      "url": "https://www.qbitai.com/2026/12/514531.html",
-      "author": "思邈",
-      "source": "量子位",
-      "publishedAt": "2026-12-03T04:59:37Z",
-      "discoveredAt": "2026-12-03T21:59:19Z",
+      "id": "887f9d39decc5a",
+      "title": "一个非程序员做了款免费的 AI 生图工具，上线一个月，月活用户突破100万",
+      "titleZh": "一个非程序员做了款免费的 AI 生图工具，上线一个月，月活用户突破100万",
+      "url": "https://www.woshipm.com/chuangye/6505484.html",
+      "author": "张艾拉",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-04T07:59:14Z",
+      "discoveredAt": "2026-12-04T11:26:55Z",
       "language": "zh-CN",
-      "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。跻身300B量级第一梯队",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。2025 年 1 月 16 日，刘小排把 Raphael AI 发在 V2EX 上：免费、不注册、不限次数。第二个月月活就破 100 万，靠几块闲置的 A100 起家，两年后他还在靠免费生图这门生意养活一支小团队。 2025年1月16日，刘小排在国内开发者社区 V2EX 上发布了自己的新产品 Raphael AI（https://raphael.app/）。 这是一个 AI 生图网站，使用当时效果相当不错的 FLUX.1-Dev 模型。用户不用注册，也不用付钱，打开网页就可以生成图片，而且没有生成次数限制。 很快就有人问他，AI 生图的算力成本这么高，你打算怎么赚钱？ 刘小排的回答很有意思：“说实话，还没想好。” 当时，他手上刚好有几块闲置了近一年的英伟达 A100 显卡，与其放着吃灰，不如先做个产品让大家用，",
       "translationZh": "",
       "translationStatus": "not-needed",
-      "sourceSnippet": "跻身300B量级第一梯队",
+      "sourceSnippet": "2025 年 1 月 16 日，刘小排把 Raphael AI 发在 V2EX 上：免费、不注册、不限次数。第二个月月活就破 100 万，靠几块闲置的 A100 起家，两年后他还在靠免费生图这门生意养活一支小团队。 2025年1月16日，刘小排在国内开发者社区 V2EX 上发布了自己的新产品 Raphael AI（https://raphael.app/）。 这是一个 AI 生图网站，使用当时效果相当不错的 FLUX.1-Dev 模型。用户不用注册，也不用付钱，打开网页就可以生成图片，而且没有生成次数限制。 很快就有人问他，AI 生图的算力成本这么高，你打算怎么赚钱？ 刘小排的回答很有意思：“说实话，还没想好。” 当时，他手上刚好有几块闲置了近一年的英伟达 A100 显卡，与其放着吃灰，不如先做个产品让大家用，等有了用户再考虑商业化。 这款产品是他从猎豹移动离职后，用 Cursor 花了一周时间做出来的。 第二个月，Raphael AI 的月活用户就突破了100万。 将近两年后的今天，这个网站依然活得不错。 根据第三方流量分析平台的数据，今年10月，Raphael AI 的全球访问量约为 179万至 209万次。 刘小排也从最初的个人创业，发展成了一个拥有多款 AI 出海产品的小团队。去年9月接受媒体采访时表示，他的公司只有六七个人，没有接受外部融资，也没有融资计划。 01 在猎豹做了十年产品经理，离职第一周就上线了一个产品 刘小排 1987年出生于重庆，2009年毕业于重庆大学， 2014年底加入猎豹移动，后来担任产品总监。 虽然不是程序员出身，但他从高中就开始接触网站制作，也积累了多年互联网产品、AI 应用和海外市场运营经验。 2021年，他加入了创业者社区「生财有术」。 在那里，他接触到了一些与大厂工作完全不同的商业项目，比如无人直播、外卖红包推广，甚至发传单。他出于好奇挨个尝试，据他自己介绍，这些项目累计给他带来了接近 100万元的收益。 这段经历让他开始重新认识互联网生意。 在大公司里，产品经理往往需要协调研发、设计、运营和市场等多个团队，而有些看起来很小的需求，只要能够找到客户，几个人甚至一个人就可以做成一门生意。 他在2022年就开始尝试通过 AI 产品获得收入。 到了2024年第四季度，随着 Cursor 等 AI 编程工具逐渐成熟，他发现自己已经可以相对独立地完成过去需要程序员参与的大量工作。 2024年12月31日，恰好在猎豹工作满十年的那一天，他正式离职创业。 Raphael AI 是他离职后的第一款公开产品。 选择 AI 生图这个赛道，其实并不是因为市场上缺少类似产品。彼时 Midjourney、Stable Diffusion、Leonardo AI 等产品已经拥有大量用户，竞争相当激烈。 但刘小排发现了一个具体的需求：普通人想偶尔",
       "keyIdeas": [
-        "核心信号围绕“上海创智学院：一群学生，从零训出千亿级开源基模”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“一个非程序员做了款免费的 AI 生图工具，上线一个月，月活用户突破100万”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "上海创智学院：一群学生，从零训出千亿级开源基模",
-        "ai-news"
+        "一个非程序员做了款免费的 AI 生图工具，上线一个月，月活用户突破100万",
+        "product-insight"
       ],
       "importantTerms": [],
       "scores": {
-        "eventImpact": 4.5,
-        "sourceCredibility": 4.1,
-        "novelty": 4.4,
-        "aiProductImpact": 4.4,
-        "personalRelevance": 3.7
+        "insightDensity": 4.5,
+        "argumentDepth": 4.3,
+        "evidenceQuality": 4.4,
+        "nonConsensusValue": 3.8,
+        "transferability": 4.5,
+        "personalRelevance": 4.4
       },
-      "finalScore": 86.0,
-      "preRankingScore": 68.42,
+      "finalScore": 86.5,
+      "preRankingScore": 74.65,
       "readingTier": "worth-reading",
       "socialSignals": {},
       "contentAvailability": "full",
@@ -59,7 +60,7 @@
       "author": "magru",
       "source": "Hacker News",
       "publishedAt": "2026-12-03T17:32:51Z",
-      "discoveredAt": "2026-12-03T21:59:18Z",
+      "discoveredAt": "2026-12-04T11:26:54Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
@@ -90,57 +91,15 @@
         "personalRelevance": 4.5
       },
       "finalScore": 86.0,
-      "preRankingScore": 80.56,
+      "preRankingScore": 79.21,
       "readingTier": "worth-reading",
       "socialSignals": {
-        "points": 595,
-        "comments": 144,
+        "points": 908,
+        "comments": 233,
         "hnUrl": "https://news.ycombinator.com/item?id=50749376"
       },
       "contentAvailability": "full",
       "estimatedReadingMinutes": 3,
-      "duplicateSources": []
-    },
-    {
-      "id": "db89d1917fc9fa",
-      "title": "阿里 Qoder 正式推出 QBot，限时免费，附入门教程",
-      "titleZh": "阿里 Qoder 正式推出 QBot，限时免费，附入门教程",
-      "url": "https://www.woshipm.com/ai/6504779.html",
-      "author": "Ai学习的老章",
-      "source": "人人都是产品经理",
-      "publishedAt": "2026-12-03T08:45:25Z",
-      "discoveredAt": "2026-12-03T21:59:19Z",
-      "language": "zh-CN",
-      "category": "product-insight",
-      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。阿里云「码上 2027」大会上，Qoder 产品线总裁丁宇发布 QBot：一个跑在云电脑里、7×24 在线的 Agent，能装 Skills 也能跑定时任务。作者内测几天，把原先挂在 Grok Bot 上的活全搬了过来，顺手整理成一份入门教程。 昨天，阿里云“码上 2027” 大会上，Qoder 产品线总裁丁宇正式发布 QBot 其实我内测了几天，体验不错，也把 Grok Bot 的很多任务迁移到了 QBot 很多文章都有实测，但我感觉介绍的都不够详细，大家看过之后不一定可以实现类似效果 本文老章就来个更基础的教程，带你彻底玩转 QBot，大家跟着我的操作，最终也能获得一只武装到牙齿的 Q 达鸭 01 认识 Bot 我觉得 Bot 与之前盛行过的虾没有本质区别，只是现在它被封装在云电脑里，不需要自己折腾部署和升",
-      "translationZh": "",
-      "translationStatus": "not-needed",
-      "sourceSnippet": "阿里云「码上 2027」大会上，Qoder 产品线总裁丁宇发布 QBot：一个跑在云电脑里、7×24 在线的 Agent，能装 Skills 也能跑定时任务。作者内测几天，把原先挂在 Grok Bot 上的活全搬了过来，顺手整理成一份入门教程。 昨天，阿里云“码上 2027” 大会上，Qoder 产品线总裁丁宇正式发布 QBot 其实我内测了几天，体验不错，也把 Grok Bot 的很多任务迁移到了 QBot 很多文章都有实测，但我感觉介绍的都不够详细，大家看过之后不一定可以实现类似效果 本文老章就来个更基础的教程，带你彻底玩转 QBot，大家跟着我的操作，最终也能获得一只武装到牙齿的 Q 达鸭 01 认识 Bot 我觉得 Bot 与之前盛行过的虾没有本质区别，只是现在它被封装在云电脑里，不需要自己折腾部署和升级，开箱即用。外面热门的 Muse、Grok Bot、GPT dots 都是如此，后两者我都用过，最无奈还是他们的价格，额度缩水，还有网络不畅，日常任务最后还是放在 QBot 上吧 Qoder QBot 的介绍，看下这张图就足够了 02 创建第一个 Bot 创建 bot ，完全可以跟着指引一步一步来做 也可以先随便聊聊，这里最核心的还是要把目标讲清楚，不需要告诉它具体步骤，人类设想的实现步骤，很可能是很愚笨的，不如交给 AI，发挥它的想象力，人只做选择 如果你连目标也不太能描述清楚，那就让 QBot 来采访你，这其实都是土豆姐的经验——“反客为主”Prompt 我想让你帮我负责一个业务目标，但我现在不知道怎么精准描述它。 你能作为一名资深业务分析师，向我提一些问题并采访我吗？直到我们共同梳理出一个我满意的清晰目标为止。 创建 Bot 尽量要各司其职，不要让一个 Bot 大包大揽，否则很可能会出现错乱 Bot 太多时，可以创建一个总调度 Bot 来管理他们 嗯，这是马斯克的经验 比如我创建的第一个 Bot 是「管理员」，主要作用是帮我运维这台云电脑，包括管理环境、配置 CLI 等任务 QBot 在云电脑运行，阿里提供了 4 核、8G 内存、30G 系统盘的 Ubuntu 虚拟机 更贴心的是，它已经配置好了很多常用环境，比如 Python、Node、git、npm 等等 我会用相对大的篇幅来介绍配置这台云电脑 03 云电脑配置 点击 Bot 头像，侧边栏就可以看到，它运行中的云电脑 点进去之后，你可以接管它，这台极简 Ubuntu 电脑用文件系统、浏览器、Terminal。浏览器可以正常浏览网页 而 Terminal 呢，你可以通过它安装自己喜欢的工具，比如 Qoder CLI（用 QBot 对话框方式也行，还更方便） 如果你想想妙招，甚至可以让 Gemini 给 QBot 打工，在对话框正常调用 Gemini 4 Neon 这就看各位大显神通了，不便多讲",
-      "keyIdeas": [
-        "核心信号围绕“阿里 Qoder 正式推出 QBot，限时免费，附入门教程”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "阿里 Qoder 正式推出 QBot，限时免费，附入门教程",
-        "product-insight"
-      ],
-      "importantTerms": [],
-      "scores": {
-        "insightDensity": 4.1,
-        "argumentDepth": 4.4,
-        "evidenceQuality": 4.0,
-        "nonConsensusValue": 4.1,
-        "transferability": 4.5,
-        "personalRelevance": 4.2
-      },
-      "finalScore": 84.4,
-      "preRankingScore": 73.68,
-      "readingTier": "worth-reading",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 2,
       "duplicateSources": []
     },
     {
@@ -151,7 +110,7 @@
       "author": "",
       "source": "OpenAI News",
       "publishedAt": "2026-12-03T14:00:00Z",
-      "discoveredAt": "2026-12-03T21:59:17Z",
+      "discoveredAt": "2026-12-04T11:26:53Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
@@ -182,7 +141,7 @@
         "personalRelevance": 4.5
       },
       "finalScore": 83.2,
-      "preRankingScore": 66.49,
+      "preRankingScore": 65.15,
       "readingTier": "worth-reading",
       "socialSignals": {},
       "contentAvailability": "full",
@@ -190,14 +149,56 @@
       "duplicateSources": []
     },
     {
+      "id": "ab87d2f0512a67",
+      "title": "AI密码学突破引发硅谷巨头紧急行动，微信支付宝还安全吗？",
+      "titleZh": "AI密码学突破引发硅谷巨头紧急行动，微信支付宝还安全吗？",
+      "url": "https://www.woshipm.com/ai/6505463.html",
+      "author": "新商业派",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-04T07:55:34Z",
+      "discoveredAt": "2026-12-04T11:26:55Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。2026 年 11 月 30 日，Anthropic 悄无声息地发布了四篇密码学论文，三天后八家科技巨头联合发紧急声明，比特币一度跌破 5.5 万美元。微信、支付宝还安不安全，答案要分短期和长期两层来看。 2026 年 11 月 30 日，Anthropic 公司悄无声息地发布了四篇密码学论文。 这四篇由尚未公开的 Claude 内部模型参与发现的研究成果，像一颗投入平静海面的天外陨石，在短短三天内激起了席卷全球科技界的滔天巨浪。 12月3日，Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI与Oracle八家科技巨头，罕见联合白宫国家网络总监办公室、NSA（美国国家安全局）、CISA（网络安全和基础设施安全局）发布紧急声明。声明指出，最新一代前沿",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "2026 年 11 月 30 日，Anthropic 悄无声息地发布了四篇密码学论文，三天后八家科技巨头联合发紧急声明，比特币一度跌破 5.5 万美元。微信、支付宝还安不安全，答案要分短期和长期两层来看。 2026 年 11 月 30 日，Anthropic 公司悄无声息地发布了四篇密码学论文。 这四篇由尚未公开的 Claude 内部模型参与发现的研究成果，像一颗投入平静海面的天外陨石，在短短三天内激起了席卷全球科技界的滔天巨浪。 12月3日，Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI与Oracle八家科技巨头，罕见联合白宫国家网络总监办公室、NSA（美国国家安全局）、CISA（网络安全和基础设施安全局）发布紧急声明。声明指出，最新一代前沿超级智能模型已具备解决极度复杂且此前未解数学难题的能力，将导致目前部分在用加密技术的安全性受到动摇，强烈敦促全球各类组织“尽快加快迁移进程”。 Cloudflare CEO马修·普林斯在X上表示：“不要忽视这件事，也不要低估它。”有网友追问：是不是RSA-2048被破解了？他回复，“还有比这更糟的事。” 马斯克也在社交平台上直言：“升级密码系统非常重要。旧协议已不再安全。” 此外，美国国家安全局发布公告，建议立即转向后量子密码学技术。美国政府人士甚至表示，目前已经构成“国家紧急状态”。 此外，建立在密码学最基础上的比特币等加密货币多币种大跌，比特币价格跌破5.5万美元，创2024年10月以来新低，近24小时全市场超15万人爆仓。 对于普通人来说，目前也有很多人担忧，我们每天使用的微信、支付宝、网上银行，会不会一夜之间变得“裸奔”？ 01、AI到底“突破”了什么？ 要理解恐慌的来源，先看Anthropic在11月30日放出的那四篇论文。 这些论文合计541页，附带Lean 4形式化证明库，核心第一篇叫《Galactic quasi-polynomial quantum algorithms for integral and module lattices》（整数格与模格的银河级准多项式量子算法）。研究由尚未发布的Claude模型辅助完成，给出了一个求解“结构化格问题”的渐近更快的量子算法。 由21位顶尖密码学家组成的审查小组审查之后表示，新算法目前还无法攻击。 因为真正要使用它攻击必须依托大规模容错量子计算机，但现在还没有这种计算机。而如果用现在的超级计算机去跑这套新算法，破解效率还不如已有的传统攻击方法，攻击成本是 “银河级” 的天文数字 既然如此，那大家急什么？ 核心原因有几条： 第一，AI可以自己提出攻击思路了，而且速度远超人类。 Claude 参与写出了 541 页的格密码论文，就找到一条求解结构化格问题的新路径。过去这种跨领域突破，可能有多学者",
+      "keyIdeas": [
+        "核心信号围绕“AI密码学突破引发硅谷巨头紧急行动，微信支付宝还安全吗？”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "AI密码学突破引发硅谷巨头紧急行动，微信支付宝还安全吗？",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 4.2,
+        "argumentDepth": 4.2,
+        "evidenceQuality": 3.9,
+        "nonConsensusValue": 4.1,
+        "transferability": 4.3,
+        "personalRelevance": 4.2
+      },
+      "finalScore": 83.1,
+      "preRankingScore": 74.65,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
       "id": "386f9e1a00807a",
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
-      "titleZh": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "titleZh": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
       "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "author": "cmrdporcupine",
       "source": "Hacker News",
       "publishedAt": "2026-12-03T15:52:34Z",
-      "discoveredAt": "2026-12-03T21:59:18Z",
+      "discoveredAt": "2026-12-04T11:26:54Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
@@ -205,7 +206,7 @@
       "translationStatus": "pending",
       "sourceSnippet": "",
       "keyIdeas": [
-        "核心信号围绕“MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
@@ -228,11 +229,11 @@
         "personalRelevance": 3.5
       },
       "finalScore": 82.0,
-      "preRankingScore": 80.39,
+      "preRankingScore": 79.04,
       "readingTier": "worth-reading",
       "socialSignals": {
-        "points": 349,
-        "comments": 119,
+        "points": 513,
+        "comments": 172,
         "hnUrl": "https://news.ycombinator.com/item?id=50747624"
       },
       "contentAvailability": "full",
@@ -240,55 +241,14 @@
       "duplicateSources": []
     },
     {
-      "id": "b017f4cf0e8b1c",
-      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
-      "titleZh": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
-      "url": "https://www.qbitai.com/2026/12/514522.html",
-      "author": "henry",
-      "source": "量子位",
-      "publishedAt": "2026-12-02T13:14:04Z",
-      "discoveredAt": "2026-12-03T21:59:19Z",
-      "language": "zh-CN",
-      "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。人类不在，AI先替老马小播（ber）一会儿～",
-      "translationZh": "",
-      "translationStatus": "not-needed",
-      "sourceSnippet": "人类不在，AI先替老马小播（ber）一会儿～",
-      "keyIdeas": [
-        "核心信号围绕“刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
-        "ai-news"
-      ],
-      "importantTerms": [],
-      "scores": {
-        "eventImpact": 4.1,
-        "sourceCredibility": 3.7,
-        "novelty": 4.5,
-        "aiProductImpact": 3.8,
-        "personalRelevance": 4.4
-      },
-      "finalScore": 81.4,
-      "preRankingScore": 66.94,
-      "readingTier": "signal",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 3,
-      "duplicateSources": []
-    },
-    {
-      "id": "69a7a6e56b2521",
-      "title": "Agent harnesses need their eBPF",
-      "titleZh": "Agent harnesses need their eBPF",
-      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-      "author": "ronyw7",
+      "id": "9804100d2542d7",
+      "title": "An OS with no threads: The Actor Model",
+      "titleZh": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "author": "ingve",
       "source": "Hacker News",
-      "publishedAt": "2026-12-03T03:55:54Z",
-      "discoveredAt": "2026-12-03T21:59:18Z",
+      "publishedAt": "2026-12-04T09:34:13Z",
+      "discoveredAt": "2026-12-04T11:26:54Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
@@ -296,13 +256,13 @@
       "translationStatus": "pending",
       "sourceSnippet": "",
       "keyIdeas": [
-        "核心信号围绕“Agent harnesses need their eBPF”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“An OS with no threads: The Actor Model”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "Agent harnesses need their eBPF",
+        "An OS with no threads: The Actor Model",
         "ai-news"
       ],
       "importantTerms": [
@@ -312,63 +272,104 @@
         }
       ],
       "scores": {
-        "eventImpact": 4.0,
+        "eventImpact": 3.8,
         "sourceCredibility": 4.2,
-        "novelty": 3.8,
+        "novelty": 4.1,
         "aiProductImpact": 4.4,
-        "personalRelevance": 3.5
+        "personalRelevance": 4.2
       },
-      "finalScore": 80.6,
-      "preRankingScore": 77.76,
+      "finalScore": 82.0,
+      "preRankingScore": 65.28,
       "readingTier": "signal",
       "socialSignals": {
-        "points": 278,
-        "comments": 80,
-        "hnUrl": "https://news.ycombinator.com/item?id=50740535"
+        "points": 42,
+        "comments": 11,
+        "hnUrl": "https://news.ycombinator.com/item?id=50758542"
       },
       "contentAvailability": "full",
-      "estimatedReadingMinutes": 22,
+      "estimatedReadingMinutes": 17,
       "duplicateSources": []
     },
     {
-      "id": "5a42bf573ffe3c",
-      "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
-      "titleZh": "太初元碁与北航杭研院共建异构智能计算联合实验室",
-      "url": "https://www.qbitai.com/2026/12/514527.html",
+      "id": "def8fc7d9be785",
+      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+      "titleZh": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+      "url": "https://www.qbitai.com/2026/12/514926.html",
       "author": "量子位的朋友们",
       "source": "量子位",
-      "publishedAt": "2026-12-03T02:25:05Z",
-      "discoveredAt": "2026-12-03T21:59:19Z",
+      "publishedAt": "2026-12-04T03:57:24Z",
+      "discoveredAt": "2026-12-04T11:26:54Z",
       "language": "zh-CN",
       "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。异构智能计算联合实验室在浙江杭州正式揭牌",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
       "translationZh": "",
       "translationStatus": "not-needed",
-      "sourceSnippet": "异构智能计算联合实验室在浙江杭州正式揭牌",
+      "sourceSnippet": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
       "keyIdeas": [
-        "核心信号围绕“太初元碁与北航杭研院共建异构智能计算联合实验室”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "太初元碁与北航杭研院共建异构智能计算联合实验室",
+        "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 A",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 4.2,
+        "novelty": 4.0,
+        "aiProductImpact": 3.6,
+        "personalRelevance": 3.9
+      },
+      "finalScore": 80.8,
+      "preRankingScore": 69.64,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
+      "id": "50d431bdee0ec0",
+      "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
+      "titleZh": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
+      "url": "https://www.qbitai.com/2026/12/514970.html",
+      "author": "量子位的朋友们",
+      "source": "量子位",
+      "publishedAt": "2026-12-04T06:29:50Z",
+      "discoveredAt": "2026-12-04T11:26:54Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行",
+      "keyIdeas": [
+        "核心信号围绕“SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
         "ai-news"
       ],
       "importantTerms": [],
       "scores": {
         "eventImpact": 3.8,
-        "sourceCredibility": 4.1,
-        "novelty": 4.2,
-        "aiProductImpact": 4.2,
-        "personalRelevance": 3.5
+        "sourceCredibility": 3.8,
+        "novelty": 4.5,
+        "aiProductImpact": 4.0,
+        "personalRelevance": 3.9
       },
       "finalScore": 79.8,
-      "preRankingScore": 68.24,
+      "preRankingScore": 69.99,
       "readingTier": "signal",
       "socialSignals": {},
       "contentAvailability": "full",
-      "estimatedReadingMinutes": 1,
+      "estimatedReadingMinutes": 3,
       "duplicateSources": []
     }
   ],
