@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T11:27:01Z",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T04:05:56Z",
   "mode": "metadata",
   "stats": {
     "discovered": 235,
@@ -11,6 +11,56 @@
   },
   "articles": [
     {
+      "id": "2ced144ca3035b",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "titleZh": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "author": "maplet",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-05T00:32:42Z",
+      "discoveredAt": "2026-12-05T04:05:47Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“My OpenAI Dot made a discovery without me asking”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "My OpenAI Dot made a discovery without me asking",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.6,
+        "sourceCredibility": 4.4,
+        "novelty": 4.5,
+        "aiProductImpact": 3.8,
+        "personalRelevance": 4.6
+      },
+      "finalScore": 87.6,
+      "preRankingScore": 80.64,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 300,
+        "comments": 128,
+        "hnUrl": "https://news.ycombinator.com/item?id=50768834"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
       "id": "887f9d39decc5a",
       "title": "一个非程序员做了款免费的 AI 生图工具，上线一个月，月活用户突破100万",
       "titleZh": "一个非程序员做了款免费的 AI 生图工具，上线一个月，月活用户突破100万",
@@ -18,7 +68,7 @@
       "author": "张艾拉",
       "source": "人人都是产品经理",
       "publishedAt": "2026-12-04T07:59:14Z",
-      "discoveredAt": "2026-12-04T11:26:55Z",
+      "discoveredAt": "2026-12-05T04:05:47Z",
       "language": "zh-CN",
       "category": "product-insight",
       "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。2025 年 1 月 16 日，刘小排把 Raphael AI 发在 V2EX 上：免费、不注册、不限次数。第二个月月活就破 100 万，靠几块闲置的 A100 起家，两年后他还在靠免费生图这门生意养活一支小团队。 2025年1月16日，刘小排在国内开发者社区 V2EX 上发布了自己的新产品 Raphael AI（https://raphael.app/）。 这是一个 AI 生图网站，使用当时效果相当不错的 FLUX.1-Dev 模型。用户不用注册，也不用付钱，打开网页就可以生成图片，而且没有生成次数限制。 很快就有人问他，AI 生图的算力成本这么高，你打算怎么赚钱？ 刘小排的回答很有意思：“说实话，还没想好。” 当时，他手上刚好有几块闲置了近一年的英伟达 A100 显卡，与其放着吃灰，不如先做个产品让大家用，",
@@ -45,7 +95,7 @@
         "personalRelevance": 4.4
       },
       "finalScore": 86.5,
-      "preRankingScore": 74.65,
+      "preRankingScore": 72.99,
       "readingTier": "worth-reading",
       "socialSignals": {},
       "contentAvailability": "full",
@@ -53,14 +103,60 @@
       "duplicateSources": []
     },
     {
-      "id": "27013ee30fa14f",
-      "title": "Prelude 9B open European model",
-      "titleZh": "Prelude 9B open European model",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "author": "magru",
+      "id": "9d208886566157",
+      "title": "Expanding AI access for California’s public servants",
+      "titleZh": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "author": "",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "discoveredAt": "2026-12-05T04:05:46Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "keyIdeas": [
+        "核心信号围绕“Expanding AI access for California’s public servants”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Expanding AI access for California’s public serv",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.0,
+        "sourceCredibility": 4.5,
+        "novelty": 4.4,
+        "aiProductImpact": 4.5,
+        "personalRelevance": 3.4
+      },
+      "finalScore": 84.4,
+      "preRankingScore": 66.37,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
+      "id": "9804100d2542d7",
+      "title": "An OS with no threads: The Actor Model",
+      "titleZh": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "author": "ingve",
       "source": "Hacker News",
-      "publishedAt": "2026-12-03T17:32:51Z",
-      "discoveredAt": "2026-12-04T11:26:54Z",
+      "publishedAt": "2026-12-04T09:34:13Z",
+      "discoveredAt": "2026-12-05T04:05:47Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
@@ -68,13 +164,13 @@
       "translationStatus": "pending",
       "sourceSnippet": "",
       "keyIdeas": [
-        "核心信号围绕“Prelude 9B open European model”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“An OS with no threads: The Actor Model”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "Prelude 9B open European model",
+        "An OS with no threads: The Actor Model",
         "ai-news"
       ],
       "importantTerms": [
@@ -84,68 +180,22 @@
         }
       ],
       "scores": {
-        "eventImpact": 4.1,
-        "sourceCredibility": 4.6,
-        "novelty": 4.6,
-        "aiProductImpact": 3.9,
-        "personalRelevance": 4.5
+        "eventImpact": 3.9,
+        "sourceCredibility": 4.3,
+        "novelty": 4.2,
+        "aiProductImpact": 4.5,
+        "personalRelevance": 4.3
       },
-      "finalScore": 86.0,
-      "preRankingScore": 79.21,
+      "finalScore": 84.0,
+      "preRankingScore": 79.15,
       "readingTier": "worth-reading",
       "socialSignals": {
-        "points": 908,
-        "comments": 233,
-        "hnUrl": "https://news.ycombinator.com/item?id=50749376"
+        "points": 310,
+        "comments": 141,
+        "hnUrl": "https://news.ycombinator.com/item?id=50758542"
       },
       "contentAvailability": "full",
-      "estimatedReadingMinutes": 3,
-      "duplicateSources": []
-    },
-    {
-      "id": "cf4c73d79350a6",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "titleZh": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "author": "",
-      "source": "OpenAI News",
-      "publishedAt": "2026-12-03T14:00:00Z",
-      "discoveredAt": "2026-12-04T11:26:53Z",
-      "language": "en",
-      "category": "ai-news",
-      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
-      "translationZh": "",
-      "translationStatus": "pending",
-      "sourceSnippet": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "keyIdeas": [
-        "核心信号围绕“Intuit and OpenAI build NightFalcon to secure complex workflows”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "Intuit and OpenAI build NightFalcon to secure co",
-        "ai-news"
-      ],
-      "importantTerms": [
-        {
-          "term": "signal",
-          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
-        }
-      ],
-      "scores": {
-        "eventImpact": 4.1,
-        "sourceCredibility": 3.9,
-        "novelty": 4.1,
-        "aiProductImpact": 4.4,
-        "personalRelevance": 4.5
-      },
-      "finalScore": 83.2,
-      "preRankingScore": 65.15,
-      "readingTier": "worth-reading",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 6,
+      "estimatedReadingMinutes": 17,
       "duplicateSources": []
     },
     {
@@ -156,7 +206,7 @@
       "author": "新商业派",
       "source": "人人都是产品经理",
       "publishedAt": "2026-12-04T07:55:34Z",
-      "discoveredAt": "2026-12-04T11:26:55Z",
+      "discoveredAt": "2026-12-05T04:05:47Z",
       "language": "zh-CN",
       "category": "product-insight",
       "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。2026 年 11 月 30 日，Anthropic 悄无声息地发布了四篇密码学论文，三天后八家科技巨头联合发紧急声明，比特币一度跌破 5.5 万美元。微信、支付宝还安不安全，答案要分短期和长期两层来看。 2026 年 11 月 30 日，Anthropic 公司悄无声息地发布了四篇密码学论文。 这四篇由尚未公开的 Claude 内部模型参与发现的研究成果，像一颗投入平静海面的天外陨石，在短短三天内激起了席卷全球科技界的滔天巨浪。 12月3日，Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI与Oracle八家科技巨头，罕见联合白宫国家网络总监办公室、NSA（美国国家安全局）、CISA（网络安全和基础设施安全局）发布紧急声明。声明指出，最新一代前沿",
@@ -183,7 +233,7 @@
         "personalRelevance": 4.2
       },
       "finalScore": 83.1,
-      "preRankingScore": 74.65,
+      "preRankingScore": 72.98,
       "readingTier": "worth-reading",
       "socialSignals": {},
       "contentAvailability": "full",
@@ -191,14 +241,14 @@
       "duplicateSources": []
     },
     {
-      "id": "386f9e1a00807a",
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "titleZh": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "author": "cmrdporcupine",
+      "id": "4087016f96fa38",
+      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+      "titleZh": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "author": "acossta",
       "source": "Hacker News",
-      "publishedAt": "2026-12-03T15:52:34Z",
-      "discoveredAt": "2026-12-04T11:26:54Z",
+      "publishedAt": "2026-12-05T01:08:51Z",
+      "discoveredAt": "2026-12-05T04:05:47Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
@@ -206,13 +256,13 @@
       "translationStatus": "pending",
       "sourceSnippet": "",
       "keyIdeas": [
-        "核心信号围绕“MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "MiniMax-M4, an open-weight, natively multimodal ",
+        "OpenAI math papers: exotic four-spheres, smooth ",
         "ai-news"
       ],
       "importantTerms": [
@@ -222,72 +272,22 @@
         }
       ],
       "scores": {
-        "eventImpact": 4.1,
-        "sourceCredibility": 4.6,
-        "novelty": 3.9,
-        "aiProductImpact": 4.1,
-        "personalRelevance": 3.5
+        "eventImpact": 4.5,
+        "sourceCredibility": 3.6,
+        "novelty": 3.8,
+        "aiProductImpact": 4.3,
+        "personalRelevance": 4.4
       },
-      "finalScore": 82.0,
-      "preRankingScore": 79.04,
-      "readingTier": "worth-reading",
-      "socialSignals": {
-        "points": 513,
-        "comments": 172,
-        "hnUrl": "https://news.ycombinator.com/item?id=50747624"
-      },
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 2,
-      "duplicateSources": []
-    },
-    {
-      "id": "9804100d2542d7",
-      "title": "An OS with no threads: The Actor Model",
-      "titleZh": "An OS with no threads: The Actor Model",
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "author": "ingve",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-04T09:34:13Z",
-      "discoveredAt": "2026-12-04T11:26:54Z",
-      "language": "en",
-      "category": "ai-news",
-      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
-      "translationZh": "",
-      "translationStatus": "pending",
-      "sourceSnippet": "",
-      "keyIdeas": [
-        "核心信号围绕“An OS with no threads: The Actor Model”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "An OS with no threads: The Actor Model",
-        "ai-news"
-      ],
-      "importantTerms": [
-        {
-          "term": "signal",
-          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
-        }
-      ],
-      "scores": {
-        "eventImpact": 3.8,
-        "sourceCredibility": 4.2,
-        "novelty": 4.1,
-        "aiProductImpact": 4.4,
-        "personalRelevance": 4.2
-      },
-      "finalScore": 82.0,
-      "preRankingScore": 65.28,
+      "finalScore": 82.6,
+      "preRankingScore": 68.19,
       "readingTier": "signal",
       "socialSignals": {
-        "points": 42,
-        "comments": 11,
-        "hnUrl": "https://news.ycombinator.com/item?id=50758542"
+        "points": 95,
+        "comments": 22,
+        "hnUrl": "https://news.ycombinator.com/item?id=50769076"
       },
       "contentAvailability": "full",
-      "estimatedReadingMinutes": 17,
+      "estimatedReadingMinutes": 1,
       "duplicateSources": []
     },
     {
@@ -298,7 +298,7 @@
       "author": "量子位的朋友们",
       "source": "量子位",
       "publishedAt": "2026-12-04T03:57:24Z",
-      "discoveredAt": "2026-12-04T11:26:54Z",
+      "discoveredAt": "2026-12-05T04:05:47Z",
       "language": "zh-CN",
       "category": "ai-news",
       "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
@@ -324,7 +324,7 @@
         "personalRelevance": 3.9
       },
       "finalScore": 80.8,
-      "preRankingScore": 69.64,
+      "preRankingScore": 67.98,
       "readingTier": "signal",
       "socialSignals": {},
       "contentAvailability": "full",
@@ -339,7 +339,7 @@
       "author": "量子位的朋友们",
       "source": "量子位",
       "publishedAt": "2026-12-04T06:29:50Z",
-      "discoveredAt": "2026-12-04T11:26:54Z",
+      "discoveredAt": "2026-12-05T04:05:47Z",
       "language": "zh-CN",
       "category": "ai-news",
       "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行",
@@ -365,7 +365,7 @@
         "personalRelevance": 3.9
       },
       "finalScore": 79.8,
-      "preRankingScore": 69.99,
+      "preRankingScore": 68.33,
       "readingTier": "signal",
       "socialSignals": {},
       "contentAvailability": "full",
