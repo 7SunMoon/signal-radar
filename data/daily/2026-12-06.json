@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T03:42:27Z",
+  "mode": "metadata",
+  "stats": {
+    "discovered": 235,
+    "afterDeduplication": 232,
+    "deepReviewed": 40,
+    "recommended": 8
+  },
+  "articles": [
+    {
+      "id": "3c713c86950fb8",
+      "title": "真正的 AI 原生组织，需要重新设计管理体系",
+      "titleZh": "真正的 AI 原生组织，需要重新设计管理体系",
+      "url": "https://www.woshipm.com/ai/6505894.html",
+      "author": "叶小钗",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-05T09:31:06Z",
+      "discoveredAt": "2026-12-06T03:42:21Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。《智能组织》系列第四篇提出：AI 并没有改变管理的本质，也没有创造出第三种治理方式，它真正改变的是人治与法治之间的平衡，把已知问题交给 AI 去执行，人的精力留给未知。 管理的诀窍其实是一种平衡 ，因为问题是难以全部杀死的，所以我们才需要引入 AI 的能力，这里先看一张大图： 如果加入 AI 的话，整个问题都变了： 人治与法治的平衡 这里继续往下推衍，管理的目标是追求人效最高，也就是让正确的人、事拿到相关的资源，所以第三节才会强调两个排序的重要性。 至此，管理的本质也就浮出水面： 最大化资源利用 ，说白了还是回到这句话： 用3个人的成本，让2个人干4个人的活。 可以看出，管理其实是一个数字游戏： 资源使用的数字游戏 ，即：将这笔资源给谁去做什么事？ 在管理上一定会发生的事至少有两件： 用 人治的策略 制造更多的",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "《智能组织》系列第四篇提出：AI 并没有改变管理的本质，也没有创造出第三种治理方式，它真正改变的是人治与法治之间的平衡，把已知问题交给 AI 去执行，人的精力留给未知。 管理的诀窍其实是一种平衡 ，因为问题是难以全部杀死的，所以我们才需要引入 AI 的能力，这里先看一张大图： 如果加入 AI 的话，整个问题都变了： 人治与法治的平衡 这里继续往下推衍，管理的目标是追求人效最高，也就是让正确的人、事拿到相关的资源，所以第三节才会强调两个排序的重要性。 至此，管理的本质也就浮出水面： 最大化资源利用 ，说白了还是回到这句话： 用3个人的成本，让2个人干4个人的活。 可以看出，管理其实是一个数字游戏： 资源使用的数字游戏 ，即：将这笔资源给谁去做什么事？ 在管理上一定会发生的事至少有两件： 用 人治的策略 制造更多的英雄，体现出来的就是升职加薪、文化建设； 用 法治的策略 追求效率更高的信息传递以及公平评价，体现出来的就是机制流程建设。 其中，人治是性价比极高的策略，很多公司都会乐此不疲。但过分滥用，一方面会提前消耗公司的潜力，另一方面也容易导致尾大不掉、阶级固化的风险。 法治虽然能根治一些问题，但成本巨高，还很可能执行变形。并且它难以覆盖所有的场景，如果处理不当，又会引起流程固化，其结果依旧是效率低下。 所以，人治与法治是管理的一体两面，我们既要用人治去打破公司的上限，又要用法治兜住团队的下限。 而 AI 的加入，首先改变的就是这个数字游戏中的一个重要参数： 法治的 ROI。 企业的结构设计 如前所述，法治与人治对于公司都是不可或缺的，但公司有明确的层级设计，它对不同的人有不同的诉求，如图所示： 公司人治的重点为基层管理与一线员工，其中尤以基层管理为重，公司会要求一线 Leader 有极强的责任心以及丰富的应变能力。 原因也很简单： 基层管理是带员工做项目的主体力量，公司所有的不合理，包括项目优先级混乱、资源配置浪费、流程不合理等问题，全部会在一线经理做项目过程中集中爆发。 而这些点状问题具有突发性、局部性、高重复性以及低透明性的特点。 只要根源问题没有得到缓解，点状问题就会不断发生，如果不处理，要么是项目出问题，要么是员工负能量爆棚，时间长了就会变成 英雄送葬场 。 但是基层管理由于能力、权限以及工作职责所限，很难彻底解决这些问题，于是公司又引入了中层干部以及高管。 不同层级的核心职责为： 层级 核心职责 治理重点 基层管理 项目管理、人员评价、任务评价 处理点状问题 中层管理 上传下达、机制协助、梯队建设、兜底 机制推行 高管 顶层设计、核心项目、创新 全局建设 三层管理架构是较为常见的组织结构，它是法治与人治具象化的结果。 但是这里有个问题值得各位思考： 公司里面有多少管理岗位、多少管理任务，是因为信息失真与评价失效才产生的？ 如果 AI 能够缓解这两个根",
+      "keyIdeas": [
+        "核心信号围绕“真正的 AI 原生组织，需要重新设计管理体系”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "真正的 AI 原生组织，需要重新设计管理体系",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 4.5,
+        "argumentDepth": 4.4,
+        "evidenceQuality": 4.3,
+        "nonConsensusValue": 4.5,
+        "transferability": 3.7,
+        "personalRelevance": 4.2
+      },
+      "finalScore": 85.7,
+      "preRankingScore": 73.18,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 4,
+      "duplicateSources": []
+    },
+    {
+      "id": "5e637bc432df04",
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "titleZh": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "url": "https://www.qbitai.com/2026/12/515539.html",
+      "author": "梦瑶",
+      "source": "量子位",
+      "publishedAt": "2026-12-05T09:19:34Z",
+      "discoveredAt": "2026-12-06T03:42:21Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。Anthropic公开历代Claude训练底牌",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "Anthropic公开历代Claude训练底牌",
+      "keyIdeas": [
+        "核心信号围绕“Claude预训练loss曲线公开！烧掉的算力远低预期”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Claude预训练loss曲线公开！烧掉的算力远低预期",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.1,
+        "sourceCredibility": 4.1,
+        "novelty": 4.5,
+        "aiProductImpact": 4.3,
+        "personalRelevance": 4.3
+      },
+      "finalScore": 84.8,
+      "preRankingScore": 68.39,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 4,
+      "duplicateSources": []
+    },
+    {
+      "id": "9c5bc6e0071676",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "titleZh": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "author": "flawn",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-06T00:06:27Z",
+      "discoveredAt": "2026-12-06T03:42:20Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Claude Coke: Would Al agents buy cocaine from the dark web?”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Claude Coke: Would Al agents buy cocaine from th",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 4.4,
+        "novelty": 4.4,
+        "aiProductImpact": 4.3,
+        "personalRelevance": 3.3
+      },
+      "finalScore": 84.8,
+      "preRankingScore": 64.07,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 20,
+        "comments": 13,
+        "hnUrl": "https://news.ycombinator.com/item?id=50779417"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 22,
+      "duplicateSources": []
+    },
+    {
+      "id": "819f28e69b8a52",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "titleZh": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "author": "",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-05T09:00:00Z",
+      "discoveredAt": "2026-12-06T03:42:19Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "keyIdeas": [
+        "核心信号围绕“Joint statement from OpenAI and Anthropic on recent advances in cryptography”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Joint statement from OpenAI and Anthropic on rec",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.5,
+        "sourceCredibility": 3.5,
+        "novelty": 4.1,
+        "aiProductImpact": 4.5,
+        "personalRelevance": 3.9
+      },
+      "finalScore": 83.2,
+      "preRankingScore": 65.68,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "fde640dfb22ccd",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "titleZh": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "author": "tosh",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-05T13:06:08Z",
+      "discoveredAt": "2026-12-06T03:42:20Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“OpenAI mcpfs: MCP Filesystem Tools”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "OpenAI mcpfs: MCP Filesystem Tools",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 3.9,
+        "sourceCredibility": 4.3,
+        "novelty": 4.2,
+        "aiProductImpact": 4.1,
+        "personalRelevance": 4.3
+      },
+      "finalScore": 82.4,
+      "preRankingScore": 69.47,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 120,
+        "comments": 58,
+        "hnUrl": "https://news.ycombinator.com/item?id=50773105"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 14,
+      "duplicateSources": []
+    },
+    {
+      "id": "9d208886566157",
+      "title": "Expanding AI access for California’s public servants",
+      "titleZh": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "author": "",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "discoveredAt": "2026-12-06T03:42:19Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "keyIdeas": [
+        "核心信号围绕“Expanding AI access for California’s public servants”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Expanding AI access for California’s public serv",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 3.9,
+        "sourceCredibility": 4.4,
+        "novelty": 4.3,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 3.3
+      },
+      "finalScore": 82.4,
+      "preRankingScore": 64.01,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
+      "id": "a3523a556e6891",
+      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+      "titleZh": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+      "url": "https://www.qbitai.com/2026/12/515507.html",
+      "author": "梦瑶",
+      "source": "量子位",
+      "publishedAt": "2026-12-05T09:05:18Z",
+      "discoveredAt": "2026-12-06T03:42:21Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。两条技术路线，寻找四维空间的反例",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "两条技术路线，寻找四维空间的反例",
+      "keyIdeas": [
+        "核心信号围绕“刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 3.8,
+        "sourceCredibility": 4.3,
+        "novelty": 4.4,
+        "aiProductImpact": 3.8,
+        "personalRelevance": 4.2
+      },
+      "finalScore": 81.2,
+      "preRankingScore": 68.3,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
+      "id": "978c38b9bdf2f1",
+      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "titleZh": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "url": "https://www.qbitai.com/2026/12/515519.html",
+      "author": "梦瑶",
+      "source": "量子位",
+      "publishedAt": "2026-12-05T09:13:19Z",
+      "discoveredAt": "2026-12-06T03:42:21Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。1999年，Agent就得有记忆了",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "1999年，Agent就得有记忆了",
+      "keyIdeas": [
+        "核心信号围绕“上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.4,
+        "sourceCredibility": 4.2,
+        "novelty": 3.7,
+        "aiProductImpact": 3.7,
+        "personalRelevance": 3.5
+      },
+      "finalScore": 79.8,
+      "preRankingScore": 68.32,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    }
+  ],
+  "errors": []
+}
