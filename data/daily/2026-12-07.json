@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T04:01:51Z",
+  "mode": "metadata",
+  "stats": {
+    "discovered": 234,
+    "afterDeduplication": 232,
+    "deepReviewed": 40,
+    "recommended": 8
+  },
+  "articles": [
+    {
+      "id": "5e637bc432df04",
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "titleZh": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "url": "https://www.qbitai.com/2026/12/515539.html",
+      "author": "梦瑶",
+      "source": "量子位",
+      "publishedAt": "2026-12-05T09:19:34Z",
+      "discoveredAt": "2026-12-07T04:01:42Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。Anthropic公开历代Claude训练底牌",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "Anthropic公开历代Claude训练底牌",
+      "keyIdeas": [
+        "核心信号围绕“Claude预训练loss曲线公开！烧掉的算力远低预期”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Claude预训练loss曲线公开！烧掉的算力远低预期",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.1,
+        "sourceCredibility": 4.1,
+        "novelty": 4.5,
+        "aiProductImpact": 4.3,
+        "personalRelevance": 4.3
+      },
+      "finalScore": 84.8,
+      "preRankingScore": 65.96,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 4,
+      "duplicateSources": []
+    },
+    {
+      "id": "4b3fac51bd36ec",
+      "title": "Learnings from running an LLM honeypot network",
+      "titleZh": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "author": "konnora",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-06T20:02:17Z",
+      "discoveredAt": "2026-12-07T04:01:41Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Learnings from running an LLM honeypot network”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Learnings from running an LLM honeypot network",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.0,
+        "sourceCredibility": 4.1,
+        "novelty": 4.2,
+        "aiProductImpact": 4.5,
+        "personalRelevance": 4.3
+      },
+      "finalScore": 83.8,
+      "preRankingScore": 66.87,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 84,
+        "comments": 14,
+        "hnUrl": "https://news.ycombinator.com/item?id=50787125"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 4,
+      "duplicateSources": []
+    },
+    {
+      "id": "05fac3a7a7d5f2",
+      "title": "Kimi Work 产品分析：桌面 Agent 赛道的模型公司样本",
+      "titleZh": "Kimi Work 产品分析：桌面 Agent 赛道的模型公司样本",
+      "url": "https://www.woshipm.com/evaluating/6506255.html",
+      "author": "拆个产品",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-07T03:27:12Z",
+      "discoveredAt": "2026-12-07T04:01:42Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。Kimi Work 在办公 Agent 赛道中展现出「能力前置」的鲜明特征：SuperCLUE-Office 测评中数据分析与材料撰写分项第一，但月活仅 50 万，与豆包工作、WorkBuddy 相差两个数量级。本文从能力、分发、商业化三条线索出发，深度拆解其结构性缺口与战略出路，并给出「研究型知识工作工作站」的收敛判断。 分析对象：Kimi Work 对比竞品：豆包工作、WorkBuddy、千问办公 核心结论 以下五点结论围绕能力、分发、商业化三条线索展开。 Kimi Work 属于「能力前置」型的桌面 Agent。它以 Kimi Code 为内核、K3 系列为底座，把长程自主与多 Agent 并行做成产品主轴。SuperCLUE-Office 2026 年 10 月总榜上，它以 84.57 分排在第二；分项",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "Kimi Work 在办公 Agent 赛道中展现出「能力前置」的鲜明特征：SuperCLUE-Office 测评中数据分析与材料撰写分项第一，但月活仅 50 万，与豆包工作、WorkBuddy 相差两个数量级。本文从能力、分发、商业化三条线索出发，深度拆解其结构性缺口与战略出路，并给出「研究型知识工作工作站」的收敛判断。 分析对象：Kimi Work 对比竞品：豆包工作、WorkBuddy、千问办公 核心结论 以下五点结论围绕能力、分发、商业化三条线索展开。 Kimi Work 属于「能力前置」型的桌面 Agent。它以 Kimi Code 为内核、K3 系列为底座，把长程自主与多 Agent 并行做成产品主轴。SuperCLUE-Office 2026 年 10 月总榜上，它以 84.57 分排在第二；分项里数据分析 88.00、材料撰写 88.33，都是参测产品第一；与榜首豆包工作的分差只有 0.76。[14][15] 交付质量与用户规模严重背离。2026 年 10 月，Kimi Work 月活约 50 万、提及度 8.7%，在 21 款办公 Agent 中综合排名第八；同期豆包工作月活 5512 万，WorkBuddy 4672 万。差距不在模型，在承接结构。[19] 结构性缺口有三处：没有 IM 与文档协同底座，获客和上下文都得靠用户手工挂载；没有组织级权限与审计闭环，企业 SSO 到 11 月中旬才补齐；没有独立的企业化定价与交付，Work 只是会员体系里的一项权益。而这三处，正好是三家竞品最厚的地方。[1][3][4][17][18] 商业化上，Kimi Work 更像 K3 的能力样板间，不是常规收入来源。月之暗面 ARR 约 3 亿美元，API 占七成以上；7 月 19 日因算力紧张，公司暂停了 C 端新用户订阅。桌面端的战略价值在于验证长程任务和专业数据场景，再向 API 与托管智能体导流。[9][11] 判断：Kimi Work 不适合在通用办公入口上正面竞争，应收敛为「研究型知识工作工作站」。纵深放在数据分析、行业研究、定时监测，组织侧用企业 SSO、托管智能体与开放插件补齐，把桌面端做成可被企业系统调用的能力前端。窗口期有多长，取决于大厂追深度研究类任务的速度。[6][14][36] 一、行业分析：办公 Agent 从「生成」走向「交付」 2026 年的 AI 办公赛道，竞争焦点已经从「能不能写出一段文字」变成「能不能交出一份可以验收的成果」。三件事叠加造成了这次转向：通用型 Agent 退潮之后，办公成了少数还带高频刚需的落点；大厂在半年内把散落的智能体收拢成统一入口；模型的长程执行能力越过可用门槛，「一句话到一份 PPT」第一次有了交付意义。Kimi Work 落在这个拐点上，它的强项和短板，都由拐点的性质决定。[16][17]",
+      "keyIdeas": [
+        "核心信号围绕“Kimi Work 产品分析：桌面 Agent 赛道的模型公司样本”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Kimi Work 产品分析：桌面 Agent 赛道的模型公司样本",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 3.9,
+        "argumentDepth": 4.1,
+        "evidenceQuality": 4.5,
+        "nonConsensusValue": 4.1,
+        "transferability": 4.3,
+        "personalRelevance": 4.2
+      },
+      "finalScore": 83.3,
+      "preRankingScore": 74.94,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 22,
+      "duplicateSources": []
+    },
+    {
+      "id": "9d208886566157",
+      "title": "Expanding AI access for California’s public servants",
+      "titleZh": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "author": "",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "discoveredAt": "2026-12-07T04:01:41Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "keyIdeas": [
+        "核心信号围绕“Expanding AI access for California’s public servants”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Expanding AI access for California’s public serv",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 3.9,
+        "sourceCredibility": 4.4,
+        "novelty": 4.3,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 3.3
+      },
+      "finalScore": 82.4,
+      "preRankingScore": 61.58,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
+      "id": "ee15c5b8f713bd",
+      "title": "LLM UI smells and how to avoid them",
+      "titleZh": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "author": "supermatt",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-06T13:36:11Z",
+      "discoveredAt": "2026-12-07T04:01:41Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“LLM UI smells and how to avoid them”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "LLM UI smells and how to avoid them",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.5,
+        "sourceCredibility": 3.7,
+        "novelty": 3.5,
+        "aiProductImpact": 4.2,
+        "personalRelevance": 4.6
+      },
+      "finalScore": 81.8,
+      "preRankingScore": 79.56,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 823,
+        "comments": 290,
+        "hnUrl": "https://news.ycombinator.com/item?id=50783703"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 11,
+      "duplicateSources": []
+    },
+    {
+      "id": "819f28e69b8a52",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "titleZh": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "author": "",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-05T09:00:00Z",
+      "discoveredAt": "2026-12-07T04:01:41Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "keyIdeas": [
+        "核心信号围绕“Joint statement from OpenAI and Anthropic on recent advances in cryptography”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Joint statement from OpenAI and Anthropic on rec",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.4,
+        "sourceCredibility": 3.4,
+        "novelty": 4.0,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 3.8
+      },
+      "finalScore": 81.2,
+      "preRankingScore": 63.25,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    },
+    {
+      "id": "978c38b9bdf2f1",
+      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "titleZh": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "url": "https://www.qbitai.com/2026/12/515519.html",
+      "author": "梦瑶",
+      "source": "量子位",
+      "publishedAt": "2026-12-05T09:13:19Z",
+      "discoveredAt": "2026-12-07T04:01:42Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。1999年，Agent就得有记忆了",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "1999年，Agent就得有记忆了",
+      "keyIdeas": [
+        "核心信号围绕“上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.4,
+        "sourceCredibility": 4.2,
+        "novelty": 3.7,
+        "aiProductImpact": 3.7,
+        "personalRelevance": 3.5
+      },
+      "finalScore": 79.8,
+      "preRankingScore": 65.89,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    },
+    {
+      "id": "d2969712c86955",
+      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "titleZh": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "url": "https://www.qbitai.com/2026/12/515599.html",
+      "author": "henry",
+      "source": "量子位",
+      "publishedAt": "2026-12-06T04:13:24Z",
+      "discoveredAt": "2026-12-07T04:01:42Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。Agent框架也有苦涩的教训",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "Agent框架也有苦涩的教训",
+      "keyIdeas": [
+        "核心信号围绕“MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.5,
+        "sourceCredibility": 3.7,
+        "novelty": 3.4,
+        "aiProductImpact": 3.8,
+        "personalRelevance": 3.6
+      },
+      "finalScore": 77.8,
+      "preRankingScore": 67.76,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 4,
+      "duplicateSources": []
+    }
+  ],
+  "errors": []
+}
