@@ -1,0 +1,368 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T08:01:40Z",
+  "mode": "metadata",
+  "stats": {
+    "discovered": 234,
+    "afterDeduplication": 232,
+    "deepReviewed": 40,
+    "recommended": 8
+  },
+  "articles": [
+    {
+      "id": "c52c54c43db966",
+      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+      "titleZh": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+      "url": "https://www.qbitai.com/2026/12/515936.html",
+      "author": "量子位的朋友们",
+      "source": "量子位",
+      "publishedAt": "2026-12-08T02:58:28Z",
+      "discoveredAt": "2026-12-08T08:01:31Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。光合智能物理 AI 引擎，重构算力基础设施“确定性”",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
+      "keyIdeas": [
+        "核心信号围绕“当算力狂奔，谁来调度数据中心的”算电热冷”？”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.2,
+        "sourceCredibility": 4.1,
+        "novelty": 4.0,
+        "aiProductImpact": 4.5,
+        "personalRelevance": 3.9
+      },
+      "finalScore": 83.4,
+      "preRankingScore": 69.75,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
+      "id": "9d208886566157",
+      "title": "Expanding AI access for California’s public servants",
+      "titleZh": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "author": "",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "discoveredAt": "2026-12-08T08:01:29Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "keyIdeas": [
+        "核心信号围绕“Expanding AI access for California’s public servants”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Expanding AI access for California’s public serv",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 3.9,
+        "sourceCredibility": 4.4,
+        "novelty": 4.3,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 3.3
+      },
+      "finalScore": 82.4,
+      "preRankingScore": 58.78,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
+      "id": "2b945cf552147c",
+      "title": "大周期向上，小周期出清：具身智能进入“分化元年”",
+      "titleZh": "大周期向上，小周期出清：具身智能进入“分化元年”",
+      "url": "https://www.woshipm.com/embodied/6506969.html",
+      "author": "互联网江湖",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-08T07:32:52Z",
+      "discoveredAt": "2026-12-08T08:01:31Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。具身智能行业正经历冰火两重天：一边是融资收紧、多家明星公司破产解散，一边是智元创新等头部玩家狂揽数十亿融资。本文深度剖析行业从「投资驱动」转向「订单驱动」的新叙事逻辑，揭示资本退潮后谁在裸泳，以及头部企业如何抢占工业制造、高危作业等刚需场景。 最近一段时间，具身智能行业，反差感越来越强，颇有点冰火两重天的意思。 一边是行业融资变难了。 据不完全统计，从2025年到现在，行业多家公司走向破产、解散或停止运营。名单里不全是无名之辈：比如，累计融资超50亿元的达闼机器人，再比如成立不到一年估值5亿美元的盈合机器人。 变化的背后，投资人的态度也明显更谨慎，具身智能讲故事抢融资的阶段，似乎要结束了。 可行业另一边，头部玩家还在如火如荼地拿钱。 比如，最近智元创新拿到新一轮融资。天眼查APP信息显示，智元创新刚刚拿到一轮产",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "具身智能行业正经历冰火两重天：一边是融资收紧、多家明星公司破产解散，一边是智元创新等头部玩家狂揽数十亿融资。本文深度剖析行业从「投资驱动」转向「订单驱动」的新叙事逻辑，揭示资本退潮后谁在裸泳，以及头部企业如何抢占工业制造、高危作业等刚需场景。 最近一段时间，具身智能行业，反差感越来越强，颇有点冰火两重天的意思。 一边是行业融资变难了。 据不完全统计，从2025年到现在，行业多家公司走向破产、解散或停止运营。名单里不全是无名之辈：比如，累计融资超50亿元的达闼机器人，再比如成立不到一年估值5亿美元的盈合机器人。 变化的背后，投资人的态度也明显更谨慎，具身智能讲故事抢融资的阶段，似乎要结束了。 可行业另一边，头部玩家还在如火如荼地拿钱。 比如，最近智元创新拿到新一轮融资。天眼查APP信息显示，智元创新刚刚拿到一轮产业资本融资，融资规模达数十亿人民币。 相关数据显示，2026年1月至9月，具身智能相关融资事件中，融资额最高的20家企业合计拿走了明确披露金额的近七成。 头部的具身智能玩家，似乎依然是资本市场眼里的“香饽饽”。 此外，头部企业对具身行业未来的判断并没有变，宇树科技创始人王兴兴认为，‌5到10年内中国机器人产量有望超过汽车‌，年产量突破2000万台。 那么问题来了，为何行业，市场呈现出两种截然不同的水温？ 具身智能，进入波动调整的“新常态” 先说一个判断：具身智能融资不是不行了，而是正在进入一个“调整期”。 为什么会有这轮调整？ 有几个客观原因。 首先，外部环境上，市场流动性收缩的影响。 2026年是美股超级IPO集中兑现的一年。SpaceX和Anthropic的IPO规模前所未有，OpenAI虽然推迟了上市，但其一级市场融资也在持续吸纳巨额资本。仅这三家，合计募资规模就可能超过2000亿美元。 当美联储加息预期升温、10年期美债收益率上行时，市场流动性收缩是大概率事件。具身智能行业还是一个依赖市场融资的行业，所以，流动性收缩带来的影响不能忽视。 说白了，水没那么大了，只够灌溉主线，已经很难覆盖到支流。 其次，行业发展的客观规律。 经过行业融资的狂热之后，一 级市场转向理性判断是必然。 很多行业都上演过类似的戏码。行业兴起，资本一拥而上，然后转入调整阶段。 典型的比如当年的O2O行业，网约车行业。很多早期获得融资的企业最终都没活下来，但最后还是有玩家跑出来了，甚至跑出来美团、滴滴这样的巨头。 具身智能也不例外。 这几年，只要是AI、具身智能创业，想融资拿简直太容易了。 比如，在AI行业，你的团队背景够亮、Demo够炸、叙事够“通用”，就能在还没跑通任何一个闭环场景之前，获得融资。 “只要有技术天才科学家的标签，再加上有丰富行业经验的大厂高管，只要宣布独立创业，就一定能拿一笔钱”。有投行朋友对互联网江湖表示。 客观来看，在融资驱动型产业孵化阶段 ， 热钱多",
+      "keyIdeas": [
+        "核心信号围绕“大周期向上，小周期出清：具身智能进入“分化元年””展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "大周期向上，小周期出清：具身智能进入“分化元年”",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 3.8,
+        "argumentDepth": 4.3,
+        "evidenceQuality": 4.0,
+        "nonConsensusValue": 4.1,
+        "transferability": 4.2,
+        "personalRelevance": 4.3
+      },
+      "finalScore": 82.2,
+      "preRankingScore": 74.95,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 4,
+      "duplicateSources": []
+    },
+    {
+      "id": "73ed329b3fd361",
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "titleZh": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "author": "Skyfall106",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-07T23:38:36Z",
+      "discoveredAt": "2026-12-08T08:01:30Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "Hi HN! I'm Thomas. I've been triyng to build and plan apps since I was 13 (I'm 22 now). I've tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So, for the last 12 months I've been building Frostbyte to solve my own problem. Most of my code now is written by Claude or Codex. Last year, I kept my plan/vision in local markdown files that were stored in the repo. This worked for a while, but it got confusing for me rather quickly. I couldn't easily corrolate my plan to any product feedback, and I needed something more visual that would update as I worked (I need to review whatever the agent is doing). Frostbyte is a leaner take on Linear and Jira, where your agent works from and manages the product plan alongisde you and anyone else in your team. It connects via MCP, with plugins for Claude Code, Codex, Cursor and other agents. At the start of a session the agent reads any active task, the active release currently in development and any decisions it's made along the way, and update's them as it goes. The biggest improvment I've found over the other platforms is the less complicated approach. I never us",
+      "keyIdeas": [
+        "核心信号围绕“Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Show HN: Frostbyte – A lightweight Linear altern",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.5,
+        "sourceCredibility": 3.9,
+        "novelty": 4.0,
+        "aiProductImpact": 4.1,
+        "personalRelevance": 3.5
+      },
+      "finalScore": 82.0,
+      "preRankingScore": 76.4,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 30,
+        "comments": 22,
+        "hnUrl": "https://news.ycombinator.com/item?id=50802246"
+      },
+      "contentAvailability": "partial",
+      "estimatedReadingMinutes": 1,
+      "duplicateSources": []
+    },
+    {
+      "id": "819f28e69b8a52",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "titleZh": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "author": "",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-05T09:00:00Z",
+      "discoveredAt": "2026-12-08T08:01:29Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "keyIdeas": [
+        "核心信号围绕“Joint statement from OpenAI and Anthropic on recent advances in cryptography”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Joint statement from OpenAI and Anthropic on rec",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.4,
+        "sourceCredibility": 3.4,
+        "novelty": 4.0,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 3.8
+      },
+      "finalScore": 81.2,
+      "preRankingScore": 60.45,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    },
+    {
+      "id": "cf4c73d79350a6",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "titleZh": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "author": "",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-03T14:00:00Z",
+      "discoveredAt": "2026-12-08T08:01:29Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "keyIdeas": [
+        "核心信号围绕“Intuit and OpenAI build NightFalcon to secure complex workflows”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Intuit and OpenAI build NightFalcon to secure co",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.0,
+        "sourceCredibility": 3.8,
+        "novelty": 4.0,
+        "aiProductImpact": 4.3,
+        "personalRelevance": 4.4
+      },
+      "finalScore": 81.2,
+      "preRankingScore": 55.89,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 6,
+      "duplicateSources": []
+    },
+    {
+      "id": "e0a193af4ecbb5",
+      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+      "titleZh": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+      "url": "https://www.qbitai.com/2026/12/515914.html",
+      "author": "量子位的朋友们",
+      "source": "量子位",
+      "publishedAt": "2026-12-08T02:50:12Z",
+      "discoveredAt": "2026-12-08T08:01:31Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+      "keyIdeas": [
+        "核心信号围绕“OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 3.6,
+        "sourceCredibility": 4.3,
+        "novelty": 3.7,
+        "aiProductImpact": 4.5,
+        "personalRelevance": 4.3
+      },
+      "finalScore": 80.2,
+      "preRankingScore": 69.81,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    },
+    {
+      "id": "31783ca20e946a",
+      "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+      "titleZh": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+      "url": "https://www.qbitai.com/2026/12/515904.html",
+      "author": "量子位的朋友们",
+      "source": "量子位",
+      "publishedAt": "2026-12-08T02:39:47Z",
+      "discoveredAt": "2026-12-08T08:01:31Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
+      "keyIdeas": [
+        "核心信号围绕“比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 3.9,
+        "sourceCredibility": 4.1,
+        "novelty": 4.4,
+        "aiProductImpact": 3.7,
+        "personalRelevance": 4.0
+      },
+      "finalScore": 80.2,
+      "preRankingScore": 69.76,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 1,
+      "duplicateSources": []
+    }
+  ],
+  "errors": []
+}
