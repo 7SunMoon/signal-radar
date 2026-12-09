@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T08:01:40Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T07:30:06Z",
   "mode": "metadata",
   "stats": {
     "discovered": 234,
@@ -11,44 +11,133 @@
   },
   "articles": [
     {
-      "id": "c52c54c43db966",
-      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
-      "titleZh": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
-      "url": "https://www.qbitai.com/2026/12/515936.html",
-      "author": "量子位的朋友们",
-      "source": "量子位",
-      "publishedAt": "2026-12-08T02:58:28Z",
-      "discoveredAt": "2026-12-08T08:01:31Z",
+      "id": "771fbf3e9cbe6a",
+      "title": "WorkBuddy上线「截图提问」，好用到起飞",
+      "titleZh": "WorkBuddy上线「截图提问」，好用到起飞",
+      "url": "https://www.woshipm.com/ai/6507526.html",
+      "author": "产品笔记",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-09T07:05:20Z",
+      "discoveredAt": "2026-12-09T07:29:58Z",
       "language": "zh-CN",
-      "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。光合智能物理 AI 引擎，重构算力基础设施“确定性”",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。WorkBuddy 5.12.3 上线「截图提问」：框选报错、圈出问题，截图直接丢给 Agent 求解，省掉复述上下文的功夫。实测这套截图加标注的交互，到底能省多少来回。 WorkBuddy 又更新了， 发布了 5.12.3 最新版。 更新后，发现对话框中， 增加了一个叫做「截图提问」的功能。 截图提问，顾名思义，就是把有疑问、有报错、有问题的地方。 截张图，丢给 Agent，让它帮你解答或解决这个问题。 用完后，我只能说，这功能，早该上线了。 点击「截图提问」，需要先获得电脑的录制屏幕权限。 因为截图功能，需要录制屏幕权限。 点击「立即前往设置」，打开录制屏幕权限下 WorkBuddy 开关。 这个授权，需要重启 WorkBuddy 后，才生效。 退出并重新打开WorkBuddy 后，就可以使用「截图提问」了",
       "translationZh": "",
       "translationStatus": "not-needed",
-      "sourceSnippet": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
+      "sourceSnippet": "WorkBuddy 5.12.3 上线「截图提问」：框选报错、圈出问题，截图直接丢给 Agent 求解，省掉复述上下文的功夫。实测这套截图加标注的交互，到底能省多少来回。 WorkBuddy 又更新了， 发布了 5.12.3 最新版。 更新后，发现对话框中， 增加了一个叫做「截图提问」的功能。 截图提问，顾名思义，就是把有疑问、有报错、有问题的地方。 截张图，丢给 Agent，让它帮你解答或解决这个问题。 用完后，我只能说，这功能，早该上线了。 点击「截图提问」，需要先获得电脑的录制屏幕权限。 因为截图功能，需要录制屏幕权限。 点击「立即前往设置」，打开录制屏幕权限下 WorkBuddy 开关。 这个授权，需要重启 WorkBuddy 后，才生效。 退出并重新打开WorkBuddy 后，就可以使用「截图提问」了。 点击WorkBuddy 对话框菜单中的「截图提问」，或者通过快捷键「⌥ + ⌘ + A」 ，来启动截图。 可以看到，WorkBuddy 截图工具提供了： 圈选、箭头、画笔、打码、文字输入、标注颜色选择、撤回、取消、确定等操作。 和一般的截图工具类似，比如微信截图。 点击确认后，就会在 WorkBuddy 输入框中，自动带入该截图附件。 截图附件的命名，会以「WorkBuddy-Screenshot」开头，并带上精确的日期、时间。 鼠标悬停，截图附件，可预览图片。 比如，我直接截图 WorkBuddy 这个新功能，问 WorkBuddy： 解释下这个功能如何用？什么场景下用？ WorkBuddy 会结合图片和指令，给你解答。 它告诉我，使用这个「截图提问」功能，只要四小步。 附件进入输入框后，不自动发送，等你补充文字后再发。 主要有以下使用场景。 这个功能的，应用场景也太常见了。 接下来，具体操作下。 唤起 WorkBuddy 的截图工具，有两种方式。 1 菜单唤起方式 在 WorkBuddy 中，需要截取 WorkBuddy 中的图片。 可点击输入框中「+」号下「截图提问」菜单。 比如我想把WorkBuddy 产出物中的这个图，换成红色调的。 左侧输入框中，点击「截图提问」，完成截图和标注。 然后输入框中输入指令。 或者截图上有文字标注，输入框中都不用输入指令，直接发送。 没多久，WorkBuddy 就完成了图片理解、指令理解、网页修改的任务。 WorkBuddy 读屏幕、读图能力还是比较准确的。 2 快捷键唤起方式 快捷键唤起截图，比菜单唤起更方便。 不但可以在WorkBuddy 中使用，也可在任何应用中截图使用。 比如填写问卷时，有个具体场景要描述。 我不想写，让 WorkBuddy 代劳。 直接按快捷键 ⌥ + ⌘ + A，启动 WorkBuddy 截图，拖拽截图区域。 然后点「确定」，会自动跳转到 WorkBuddy。 输入框中说一嘴： 帮",
       "keyIdeas": [
-        "核心信号围绕“当算力狂奔，谁来调度数据中心的”算电热冷”？”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“WorkBuddy上线「截图提问」，好用到起飞”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "当算力狂奔，谁来调度数据中心的”算电热冷”？",
-        "ai-news"
+        "WorkBuddy上线「截图提问」，好用到起飞",
+        "product-insight"
       ],
       "importantTerms": [],
       "scores": {
-        "eventImpact": 4.2,
-        "sourceCredibility": 4.1,
-        "novelty": 4.0,
-        "aiProductImpact": 4.5,
-        "personalRelevance": 3.9
+        "insightDensity": 3.9,
+        "argumentDepth": 4.5,
+        "evidenceQuality": 4.1,
+        "nonConsensusValue": 4.4,
+        "transferability": 4.4,
+        "personalRelevance": 3.8
       },
-      "finalScore": 83.4,
-      "preRankingScore": 69.75,
+      "finalScore": 83.7,
+      "preRankingScore": 74.96,
       "readingTier": "worth-reading",
       "socialSignals": {},
       "contentAvailability": "full",
-      "estimatedReadingMinutes": 3,
+      "estimatedReadingMinutes": 1,
+      "duplicateSources": []
+    },
+    {
+      "id": "32a73805d66207",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "titleZh": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "author": "",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-08T18:00:00Z",
+      "discoveredAt": "2026-12-09T07:29:56Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "keyIdeas": [
+        "核心信号围绕“Scaling a coordinated response to critical vulnerabilities”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Scaling a coordinated response to critical vulne",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.5,
+        "sourceCredibility": 3.9,
+        "novelty": 4.4,
+        "aiProductImpact": 3.9,
+        "personalRelevance": 3.9
+      },
+      "finalScore": 83.6,
+      "preRankingScore": 66.17,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 6,
+      "duplicateSources": []
+    },
+    {
+      "id": "8352549563669a",
+      "title": "市场调研之父盖洛普：16条关于“人们对广告没兴趣”的广告起效法则",
+      "titleZh": "市场调研之父盖洛普：16条关于“人们对广告没兴趣”的广告起效法则",
+      "url": "https://www.woshipm.com/share/6507562.html",
+      "author": "品牌猿",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-09T07:09:35Z",
+      "discoveredAt": "2026-12-09T07:29:58Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。盖洛普 1932 年进扬罗必凯广告公司，创建文案研究部，用抽样调查证明人对广告天然没兴趣、偏好却可以被测量。16 条起效法则，从找到让人停下来的理由，到广告如何影响记忆与购买。 乔治·霍勒斯·盖洛普（George Horace Gallup，1901—1984），美国传播学、市场调研、广告研究先驱，调查方法与现代民意测验的奠基人，G&R盖洛普公司创始人， 这是全球第一家广告调研公司。 盖洛普在1932年加入扬罗必凯（Y&R）广告公司，创建并领导文案研究部16年，将科学调查系统地引入广告效果与消费者态度测量。在广告人依靠直觉和天赋判断消费者想要什么，盖洛普用抽样调查证明： 人们的行为和偏好，是可以被系统地、科学地测量的 。 一、广告起效三法则：兴趣、敬畏和态度。 1、人们对你投的广告， 天然 没有兴趣。 这是盖洛",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "盖洛普 1932 年进扬罗必凯广告公司，创建文案研究部，用抽样调查证明人对广告天然没兴趣、偏好却可以被测量。16 条起效法则，从找到让人停下来的理由，到广告如何影响记忆与购买。 乔治·霍勒斯·盖洛普（George Horace Gallup，1901—1984），美国传播学、市场调研、广告研究先驱，调查方法与现代民意测验的奠基人，G&R盖洛普公司创始人， 这是全球第一家广告调研公司。 盖洛普在1932年加入扬罗必凯（Y&R）广告公司，创建并领导文案研究部16年，将科学调查系统地引入广告效果与消费者态度测量。在广告人依靠直觉和天赋判断消费者想要什么，盖洛普用抽样调查证明： 人们的行为和偏好，是可以被系统地、科学地测量的 。 一、广告起效三法则：兴趣、敬畏和态度。 1、人们对你投的广告， 天然 没有兴趣。 这是盖洛普对 每一个试图“教育”消费者品牌 最有价值的一句话。他认为，用户不会坐在那里等待你的信息，他们有自己的生活、自己的关注、自己的阅读习惯。 因此，广告要生效，第一件事不是“说得多好”，而是 找到那个“让人愿意停下来听的理由” 。他开发的一切技术——读者兴趣测量、广告回忆度测试、文案 appeal 评级——都服务于同一个目标：弄清楚 什么信息是消费者真正有兴趣听的 ，而不是广告人自以为有趣的。 2、消费者并不像广告商想象的那么愚蠢 1964年，盖洛普在领取广告界金质奖章时发言说：普通的美国人“ 并不像广告商想象的那么愚蠢 ”，广告应当“ 把受众当作有智力的人来对待 ”。 如果你在设计调查时预设消费者说不出所以然，你就只能得到肤浅的答案；如果你在写文案时预设消费者好糊弄，你写出的东西就只能打动你自己。 3、消费者态度研究必须先于创意工作。 在他之前，广告创意往往是“先做出来，再看看效果”；他坚持的次序恰好相反： 先弄清楚消费者想要什么、对什么感兴趣、会被什么说服，然后才开始创作 。 广告不是自我表达的终点，是回应已知需求的起点。 4 怀疑一切，质疑一切，要激进！（盖洛普信条） 二、广告和调研 1、 广告调研的目的， 是发现人们真实的想法， 而不是我们所期待的想法。 2、广告的目标是影响记忆，最终服务购买决策 曝光不等于有效传播；广告要在受众心里留下可回想的信息，曝光和购买之间存在记忆衰减，调研必须考虑时间差，而不是只看当场有没有看见广告Cambridge …。 3、定义决定答案。 鸡蛋的定义是‘鸡下的蛋’，所以必然是‘先有鸡’；或者，鸡的定义是‘从鸡蛋里孵出来的’，所以必然是‘先有蛋’。定义决定答案。 4、有代表性的小样本，永远优于有偏差的大样本。 不需要几百万份问卷，有代表性的小样本，远比海量但有偏差的调查更可靠；这个理念同时支撑民意测验和广告预测试。 5、最好的和最差的广告主，每美元效果相差20倍。 即使简单的方法也能显示，在每个产品领域，最好的广告主",
+      "keyIdeas": [
+        "核心信号围绕“市场调研之父盖洛普：16条关于“人们对广告没兴趣”的广告起效法则”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "市场调研之父盖洛普：16条关于“人们对广告没兴趣”的广告起效法则",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 4.3,
+        "argumentDepth": 4.1,
+        "evidenceQuality": 4.5,
+        "nonConsensusValue": 4.2,
+        "transferability": 4.2,
+        "personalRelevance": 3.4
+      },
+      "finalScore": 82.5,
+      "preRankingScore": 74.97,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 1,
       "duplicateSources": []
     },
     {
@@ -59,7 +148,7 @@
       "author": "",
       "source": "OpenAI News",
       "publishedAt": "2026-12-04T16:00:00Z",
-      "discoveredAt": "2026-12-08T08:01:29Z",
+      "discoveredAt": "2026-12-09T07:29:56Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
@@ -90,7 +179,7 @@
         "personalRelevance": 3.3
       },
       "finalScore": 82.4,
-      "preRankingScore": 58.78,
+      "preRankingScore": 56.43,
       "readingTier": "worth-reading",
       "socialSignals": {},
       "contentAvailability": "full",
@@ -98,183 +187,136 @@
       "duplicateSources": []
     },
     {
-      "id": "2b945cf552147c",
-      "title": "大周期向上，小周期出清：具身智能进入“分化元年”",
-      "titleZh": "大周期向上，小周期出清：具身智能进入“分化元年”",
-      "url": "https://www.woshipm.com/embodied/6506969.html",
-      "author": "互联网江湖",
-      "source": "人人都是产品经理",
-      "publishedAt": "2026-12-08T07:32:52Z",
-      "discoveredAt": "2026-12-08T08:01:31Z",
-      "language": "zh-CN",
-      "category": "product-insight",
-      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。具身智能行业正经历冰火两重天：一边是融资收紧、多家明星公司破产解散，一边是智元创新等头部玩家狂揽数十亿融资。本文深度剖析行业从「投资驱动」转向「订单驱动」的新叙事逻辑，揭示资本退潮后谁在裸泳，以及头部企业如何抢占工业制造、高危作业等刚需场景。 最近一段时间，具身智能行业，反差感越来越强，颇有点冰火两重天的意思。 一边是行业融资变难了。 据不完全统计，从2025年到现在，行业多家公司走向破产、解散或停止运营。名单里不全是无名之辈：比如，累计融资超50亿元的达闼机器人，再比如成立不到一年估值5亿美元的盈合机器人。 变化的背后，投资人的态度也明显更谨慎，具身智能讲故事抢融资的阶段，似乎要结束了。 可行业另一边，头部玩家还在如火如荼地拿钱。 比如，最近智元创新拿到新一轮融资。天眼查APP信息显示，智元创新刚刚拿到一轮产",
+      "id": "97a7e015766c19",
+      "title": "Show HN: Agora – The Project Explorer (2.5D/3D Civ style)",
+      "titleZh": "Show HN: Agora – The Project Explorer (2.5D/3D Civ style)",
+      "url": "https://news.ycombinator.com/item?id=50779728",
+      "author": "bullbash",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-06T00:54:13Z",
+      "discoveredAt": "2026-12-09T07:29:57Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
       "translationZh": "",
-      "translationStatus": "not-needed",
-      "sourceSnippet": "具身智能行业正经历冰火两重天：一边是融资收紧、多家明星公司破产解散，一边是智元创新等头部玩家狂揽数十亿融资。本文深度剖析行业从「投资驱动」转向「订单驱动」的新叙事逻辑，揭示资本退潮后谁在裸泳，以及头部企业如何抢占工业制造、高危作业等刚需场景。 最近一段时间，具身智能行业，反差感越来越强，颇有点冰火两重天的意思。 一边是行业融资变难了。 据不完全统计，从2025年到现在，行业多家公司走向破产、解散或停止运营。名单里不全是无名之辈：比如，累计融资超50亿元的达闼机器人，再比如成立不到一年估值5亿美元的盈合机器人。 变化的背后，投资人的态度也明显更谨慎，具身智能讲故事抢融资的阶段，似乎要结束了。 可行业另一边，头部玩家还在如火如荼地拿钱。 比如，最近智元创新拿到新一轮融资。天眼查APP信息显示，智元创新刚刚拿到一轮产业资本融资，融资规模达数十亿人民币。 相关数据显示，2026年1月至9月，具身智能相关融资事件中，融资额最高的20家企业合计拿走了明确披露金额的近七成。 头部的具身智能玩家，似乎依然是资本市场眼里的“香饽饽”。 此外，头部企业对具身行业未来的判断并没有变，宇树科技创始人王兴兴认为，‌5到10年内中国机器人产量有望超过汽车‌，年产量突破2000万台。 那么问题来了，为何行业，市场呈现出两种截然不同的水温？ 具身智能，进入波动调整的“新常态” 先说一个判断：具身智能融资不是不行了，而是正在进入一个“调整期”。 为什么会有这轮调整？ 有几个客观原因。 首先，外部环境上，市场流动性收缩的影响。 2026年是美股超级IPO集中兑现的一年。SpaceX和Anthropic的IPO规模前所未有，OpenAI虽然推迟了上市，但其一级市场融资也在持续吸纳巨额资本。仅这三家，合计募资规模就可能超过2000亿美元。 当美联储加息预期升温、10年期美债收益率上行时，市场流动性收缩是大概率事件。具身智能行业还是一个依赖市场融资的行业，所以，流动性收缩带来的影响不能忽视。 说白了，水没那么大了，只够灌溉主线，已经很难覆盖到支流。 其次，行业发展的客观规律。 经过行业融资的狂热之后，一 级市场转向理性判断是必然。 很多行业都上演过类似的戏码。行业兴起，资本一拥而上，然后转入调整阶段。 典型的比如当年的O2O行业，网约车行业。很多早期获得融资的企业最终都没活下来，但最后还是有玩家跑出来了，甚至跑出来美团、滴滴这样的巨头。 具身智能也不例外。 这几年，只要是AI、具身智能创业，想融资拿简直太容易了。 比如，在AI行业，你的团队背景够亮、Demo够炸、叙事够“通用”，就能在还没跑通任何一个闭环场景之前，获得融资。 “只要有技术天才科学家的标签，再加上有丰富行业经验的大厂高管，只要宣布独立创业，就一定能拿一笔钱”。有投行朋友对互联网江湖表示。 客观来看，在融资驱动型产业孵化阶段 ， 热钱多",
+      "translationStatus": "pending",
+      "sourceSnippet": "My taxonomy: cooperative environments comprise 3 first class citizens - Documents, Data and Code. The glue code to service immutable Docs (text, media) was replaced with introduction of HTTP/HTML by Sir Tim. Mutable Data for multi-user environments are still challenging because synced transactions are not trivial. Many low-no-code platforms cater some ways to create/access Databases. Kind of second class citizens?! The most complex case is the Code with many tech stacks and methodologies and tools. I did a few attempts to place all three on the same board and remove lots of glue code. That's the Agora name comes from. Did Data only, did Docs + Data + some Code, did some Spec Driven Development (tldr;) started rebuilding from ground zero the Code citizen. That's the story. Probable instant utility of Agora today - makes a good tool to research your own or somebody's else project. Especially if you want to check on what your coding agent is coding for you. Reflects real-time packages-files life cycle, allows to look at the proj as 2D/2.5D folder or semantic of graph structures, with drill down tools to look at packages-files-methods level, see dependencies and some flows over compone",
       "keyIdeas": [
-        "核心信号围绕“大周期向上，小周期出清：具身智能进入“分化元年””展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“Show HN: Agora – The Project Explorer (2.5D/3D Civ style)”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "大周期向上，小周期出清：具身智能进入“分化元年”",
-        "product-insight"
+        "Show HN: Agora – The Project Explorer (2.5D/3D C",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.2,
+        "sourceCredibility": 4.4,
+        "novelty": 3.7,
+        "aiProductImpact": 4.0,
+        "personalRelevance": 4.1
+      },
+      "finalScore": 81.8,
+      "preRankingScore": 68.52,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 23,
+        "comments": 7,
+        "hnUrl": "https://news.ycombinator.com/item?id=50779728"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 14,
+      "duplicateSources": []
+    },
+    {
+      "id": "cc87b25e861118",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "titleZh": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "author": "",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-08T08:00:00Z",
+      "discoveredAt": "2026-12-09T07:29:56Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "keyIdeas": [
+        "核心信号围绕“Perplexity builds and secures AI search with Codex and Daybreak”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Perplexity builds and secures AI search with Cod",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 3.9,
+        "novelty": 4.5,
+        "aiProductImpact": 3.6,
+        "personalRelevance": 3.9
+      },
+      "finalScore": 81.6,
+      "preRankingScore": 65.04,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
+      "id": "409f0cd55d9b06",
+      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+      "titleZh": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+      "url": "https://www.qbitai.com/2026/12/516051.html",
+      "author": "杰西卡",
+      "source": "量子位",
+      "publishedAt": "2026-12-08T15:42:49Z",
+      "discoveredAt": "2026-12-09T07:29:57Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。把中国智算实战经验带向全球",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "把中国智算实战经验带向全球",
+      "keyIdeas": [
+        "核心信号围绕“全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+        "ai-news"
       ],
       "importantTerms": [],
       "scores": {
-        "insightDensity": 3.8,
-        "argumentDepth": 4.3,
-        "evidenceQuality": 4.0,
-        "nonConsensusValue": 4.1,
-        "transferability": 4.2,
-        "personalRelevance": 4.3
-      },
-      "finalScore": 82.2,
-      "preRankingScore": 74.95,
-      "readingTier": "worth-reading",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 4,
-      "duplicateSources": []
-    },
-    {
-      "id": "73ed329b3fd361",
-      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-      "titleZh": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-      "url": "https://getfrostbyte.dev/?via=hn",
-      "author": "Skyfall106",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-07T23:38:36Z",
-      "discoveredAt": "2026-12-08T08:01:30Z",
-      "language": "en",
-      "category": "ai-news",
-      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
-      "translationZh": "",
-      "translationStatus": "pending",
-      "sourceSnippet": "Hi HN! I'm Thomas. I've been triyng to build and plan apps since I was 13 (I'm 22 now). I've tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So, for the last 12 months I've been building Frostbyte to solve my own problem. Most of my code now is written by Claude or Codex. Last year, I kept my plan/vision in local markdown files that were stored in the repo. This worked for a while, but it got confusing for me rather quickly. I couldn't easily corrolate my plan to any product feedback, and I needed something more visual that would update as I worked (I need to review whatever the agent is doing). Frostbyte is a leaner take on Linear and Jira, where your agent works from and manages the product plan alongisde you and anyone else in your team. It connects via MCP, with plugins for Claude Code, Codex, Cursor and other agents. At the start of a session the agent reads any active task, the active release currently in development and any decisions it's made along the way, and update's them as it goes. The biggest improvment I've found over the other platforms is the less complicated approach. I never us",
-      "keyIdeas": [
-        "核心信号围绕“Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "Show HN: Frostbyte – A lightweight Linear altern",
-        "ai-news"
-      ],
-      "importantTerms": [
-        {
-          "term": "signal",
-          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
-        }
-      ],
-      "scores": {
-        "eventImpact": 4.5,
-        "sourceCredibility": 3.9,
-        "novelty": 4.0,
-        "aiProductImpact": 4.1,
+        "eventImpact": 4.1,
+        "sourceCredibility": 4.2,
+        "novelty": 3.4,
+        "aiProductImpact": 4.4,
         "personalRelevance": 3.5
       },
-      "finalScore": 82.0,
-      "preRankingScore": 76.4,
-      "readingTier": "worth-reading",
-      "socialSignals": {
-        "points": 30,
-        "comments": 22,
-        "hnUrl": "https://news.ycombinator.com/item?id=50802246"
-      },
-      "contentAvailability": "partial",
-      "estimatedReadingMinutes": 1,
-      "duplicateSources": []
-    },
-    {
-      "id": "819f28e69b8a52",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "titleZh": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "author": "",
-      "source": "OpenAI News",
-      "publishedAt": "2026-12-05T09:00:00Z",
-      "discoveredAt": "2026-12-08T08:01:29Z",
-      "language": "en",
-      "category": "ai-news",
-      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
-      "translationZh": "",
-      "translationStatus": "pending",
-      "sourceSnippet": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "keyIdeas": [
-        "核心信号围绕“Joint statement from OpenAI and Anthropic on recent advances in cryptography”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "Joint statement from OpenAI and Anthropic on rec",
-        "ai-news"
-      ],
-      "importantTerms": [
-        {
-          "term": "signal",
-          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
-        }
-      ],
-      "scores": {
-        "eventImpact": 4.4,
-        "sourceCredibility": 3.4,
-        "novelty": 4.0,
-        "aiProductImpact": 4.4,
-        "personalRelevance": 3.8
-      },
-      "finalScore": 81.2,
-      "preRankingScore": 60.45,
-      "readingTier": "worth-reading",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 2,
-      "duplicateSources": []
-    },
-    {
-      "id": "cf4c73d79350a6",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "titleZh": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "author": "",
-      "source": "OpenAI News",
-      "publishedAt": "2026-12-03T14:00:00Z",
-      "discoveredAt": "2026-12-08T08:01:29Z",
-      "language": "en",
-      "category": "ai-news",
-      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
-      "translationZh": "",
-      "translationStatus": "pending",
-      "sourceSnippet": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "keyIdeas": [
-        "核心信号围绕“Intuit and OpenAI build NightFalcon to secure complex workflows”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "Intuit and OpenAI build NightFalcon to secure co",
-        "ai-news"
-      ],
-      "importantTerms": [
-        {
-          "term": "signal",
-          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
-        }
-      ],
-      "scores": {
-        "eventImpact": 4.0,
-        "sourceCredibility": 3.8,
-        "novelty": 4.0,
-        "aiProductImpact": 4.3,
-        "personalRelevance": 4.4
-      },
-      "finalScore": 81.2,
-      "preRankingScore": 55.89,
+      "finalScore": 79.6,
+      "preRankingScore": 68.55,
       "readingTier": "signal",
       "socialSignals": {},
       "contentAvailability": "full",
@@ -282,81 +324,40 @@
       "duplicateSources": []
     },
     {
-      "id": "e0a193af4ecbb5",
-      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
-      "titleZh": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
-      "url": "https://www.qbitai.com/2026/12/515914.html",
+      "id": "66268af4b4f66b",
+      "title": "千问创作上线HappyWan，首次生成限时免费",
+      "titleZh": "千问创作上线HappyWan，首次生成限时免费",
+      "url": "https://www.qbitai.com/2026/12/516091.html",
       "author": "量子位的朋友们",
       "source": "量子位",
-      "publishedAt": "2026-12-08T02:50:12Z",
-      "discoveredAt": "2026-12-08T08:01:31Z",
+      "publishedAt": "2026-12-09T02:36:50Z",
+      "discoveredAt": "2026-12-09T07:29:57Z",
       "language": "zh-CN",
       "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。千问创作首发上线阿里新一代视频生成大模型HappyWan",
       "translationZh": "",
       "translationStatus": "not-needed",
-      "sourceSnippet": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+      "sourceSnippet": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
       "keyIdeas": [
-        "核心信号围绕“OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“千问创作上线HappyWan，首次生成限时免费”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+        "千问创作上线HappyWan，首次生成限时免费",
         "ai-news"
       ],
       "importantTerms": [],
       "scores": {
-        "eventImpact": 3.6,
-        "sourceCredibility": 4.3,
-        "novelty": 3.7,
-        "aiProductImpact": 4.5,
-        "personalRelevance": 4.3
+        "eventImpact": 3.5,
+        "sourceCredibility": 4.2,
+        "novelty": 3.9,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 4.1
       },
-      "finalScore": 80.2,
-      "preRankingScore": 69.81,
-      "readingTier": "signal",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 2,
-      "duplicateSources": []
-    },
-    {
-      "id": "31783ca20e946a",
-      "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
-      "titleZh": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
-      "url": "https://www.qbitai.com/2026/12/515904.html",
-      "author": "量子位的朋友们",
-      "source": "量子位",
-      "publishedAt": "2026-12-08T02:39:47Z",
-      "discoveredAt": "2026-12-08T08:01:31Z",
-      "language": "zh-CN",
-      "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
-      "translationZh": "",
-      "translationStatus": "not-needed",
-      "sourceSnippet": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
-      "keyIdeas": [
-        "核心信号围绕“比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
-        "ai-news"
-      ],
-      "importantTerms": [],
-      "scores": {
-        "eventImpact": 3.9,
-        "sourceCredibility": 4.1,
-        "novelty": 4.4,
-        "aiProductImpact": 3.7,
-        "personalRelevance": 4.0
-      },
-      "finalScore": 80.2,
-      "preRankingScore": 69.76,
+      "finalScore": 79.2,
+      "preRankingScore": 69.79,
       "readingTier": "signal",
       "socialSignals": {},
       "contentAvailability": "full",
