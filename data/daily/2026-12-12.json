@@ -1,0 +1,364 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T12:11:15Z",
+  "mode": "metadata",
+  "stats": {
+    "discovered": 235,
+    "afterDeduplication": 232,
+    "deepReviewed": 40,
+    "recommended": 8
+  },
+  "articles": [
+    {
+      "id": "c7cf57931213da",
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "titleZh": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "url": "https://www.qbitai.com/2026/12/516571.html",
+      "author": "十三",
+      "source": "量子位",
+      "publishedAt": "2026-12-11T13:53:48Z",
+      "discoveredAt": "2026-12-12T12:11:07Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。SenseNova Realita",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "SenseNova Realita",
+      "keyIdeas": [
+        "核心信号围绕“刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 3.8,
+        "novelty": 4.4,
+        "aiProductImpact": 4.1,
+        "personalRelevance": 4.0
+      },
+      "finalScore": 83.0,
+      "preRankingScore": 67.94,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 6,
+      "duplicateSources": []
+    },
+    {
+      "id": "39f8cd3023c9d2",
+      "title": "前飞书 CMO 离职创业，做了一颗定价365美元的 AI 占卜水晶球",
+      "titleZh": "前飞书 CMO 离职创业，做了一颗定价365美元的 AI 占卜水晶球",
+      "url": "https://www.woshipm.com/chuangye/6509460.html",
+      "author": "张艾拉",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-12T09:35:10Z",
+      "discoveredAt": "2026-12-12T12:11:07Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。一颗放在床头的 AI 水晶球卖 365 美元，第二年还要再付 99 美元。前飞书 CMO 孙峰与两位联合创始人做成 Ora-Orb，用它抽塔罗、解梦、聊烦恼，今年已累计完成数千万元融资。 今天分享的产品很有趣：Ora-Orb，https://www.roleneo.com/。 Ora-Orb 是一颗可以放在床头或者书桌上的 AI 水晶球，旁边坐着一个闭着眼睛的银发小精灵。 用户可以通过语音和它交流，让它抽取塔罗牌、解读梦境，也可以和它聊聊最近的烦恼。 今年11月，Ora-Orb 已累计完成数千万元融资，下一轮融资的目标投后估值为2亿元人民币。 01 三个做过办公软件和消费电子的人，决定去做占卜 Ora-Orb 背后的公司叫北京角色时代科技有限公司。 创始人 孙峰 有20年的互联网市场与出海经验，曾经担任金山软件",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "一颗放在床头的 AI 水晶球卖 365 美元，第二年还要再付 99 美元。前飞书 CMO 孙峰与两位联合创始人做成 Ora-Orb，用它抽塔罗、解梦、聊烦恼，今年已累计完成数千万元融资。 今天分享的产品很有趣：Ora-Orb，https://www.roleneo.com/。 Ora-Orb 是一颗可以放在床头或者书桌上的 AI 水晶球，旁边坐着一个闭着眼睛的银发小精灵。 用户可以通过语音和它交流，让它抽取塔罗牌、解读梦境，也可以和它聊聊最近的烦恼。 今年11月，Ora-Orb 已累计完成数千万元融资，下一轮融资的目标投后估值为2亿元人民币。 01 三个做过办公软件和消费电子的人，决定去做占卜 Ora-Orb 背后的公司叫北京角色时代科技有限公司。 创始人 孙峰 有20年的互联网市场与出海经验，曾经担任金山软件市场总监、京东市场总监、迅雷副总裁、飞书 CMO，也是蓝湖 MasterGo 的联合创始人之一。 很多人熟悉的那句“先进团队，先用飞书”，就是他过去参与打造的品牌案例。 另外两位联合创始人的经历也很有意思。 罗振兴 曾经是 WPS 产品经理、飞书首任产品经理，后来又负责过快手语雀、蓝湖等产品。 鲁奇文 则是孙峰在京东时期的同事，曾经在诺基亚参与手机产品研发，之后在京东智能负责硬件产品定义和供应链管理。 三个人放在一起，其实很适合做一家 AI 办公软件公司，或者做一款新的智能办公硬件。 孙峰在一次采访中提到，创业初期也有投资人建议他们做 AI 生图、AI 会议或者 AI 文档，如果团队选择这些方向，投资人甚至愿意马上给钱。 但孙峰的判断是，效率工具虽然有明确的用户需求，却越来越难成为一家独立创业公司的长期优势。 比如，过去几年已经出现了大量 AI 会议记录产品，帮用户录音、转写、提炼重点和生成待办事项。 可是对于飞书、腾讯会议、Zoom 这样的公司来说，会议原本就发生在自己的产品里，它们可以直接获得上下文，也拥有现成的用户和分发渠道。 创业公司花两年时间做出来的功能，可能在某一次大厂产品更新之后，就变成了免费的基础服务。 孙峰因此给自己的创业方向设定了几个条件： 市场不能太小，用户需要反复使用，已经存在一定的付费习惯，而且最好有机会从最初的使用场景延伸到其他需求。 最后，他把注意力放在了情绪陪伴和占卜上。 02 美国人真的有那么喜欢占卜吗？ 关注我的一段时间的用户可能会知道，我自己做过 AI 占卜，目标也是欧美市场，为什么呢？ 美国一个研究中心 2025年的一次调研中，研究人员访问了 9,593名美国成年人，结果发现， 约30%的受访者每年至少会接触一次星座、塔罗牌或者算命服务。 在 18至49岁的美国女性中，每年至少查看一次星座运势的人占到了46%。 孙峰和团队曾经在美国东西海岸访问 300多位用户，其中约三成有过占卜相关的消费经历。 团队最终把第一批",
+      "keyIdeas": [
+        "核心信号围绕“前飞书 CMO 离职创业，做了一颗定价365美元的 AI 占卜水晶球”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "前飞书 CMO 离职创业，做了一颗定价365美元的 AI 占卜水晶球",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 3.7,
+        "argumentDepth": 4.5,
+        "evidenceQuality": 4.4,
+        "nonConsensusValue": 3.5,
+        "transferability": 4.4,
+        "personalRelevance": 4.3
+      },
+      "finalScore": 82.6,
+      "preRankingScore": 74.74,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 5,
+      "duplicateSources": []
+    },
+    {
+      "id": "6038bf24f14a4b",
+      "title": "Investing in San Francisco",
+      "titleZh": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "author": "",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-10T15:00:00Z",
+      "discoveredAt": "2026-12-12T12:11:05Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "keyIdeas": [
+        "核心信号围绕“Investing in San Francisco”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Investing in San Francisco",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.1,
+        "sourceCredibility": 4.1,
+        "novelty": 4.3,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 3.4
+      },
+      "finalScore": 82.6,
+      "preRankingScore": 63.05,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    },
+    {
+      "id": "dd771960aa9cfc",
+      "title": "Easing power grid congestion",
+      "titleZh": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "author": "The Energy Grids Team",
+      "source": "Google DeepMind Blog",
+      "publishedAt": "2026-12-11T14:59:34Z",
+      "discoveredAt": "2026-12-12T12:11:05Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "keyIdeas": [
+        "核心信号围绕“Easing power grid congestion”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Easing power grid congestion",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.0,
+        "sourceCredibility": 3.8,
+        "novelty": 4.4,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 3.4
+      },
+      "finalScore": 81.2,
+      "preRankingScore": 64.81,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 7,
+      "duplicateSources": []
+    },
+    {
+      "id": "869e6acd58c424",
+      "title": "Additional privacy information for Australian users",
+      "titleZh": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "author": "",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "discoveredAt": "2026-12-12T12:11:05Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "keyIdeas": [
+        "核心信号围绕“Additional privacy information for Australian users”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Additional privacy information for Australian us",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 3.8,
+        "novelty": 4.4,
+        "aiProductImpact": 3.7,
+        "personalRelevance": 3.6
+      },
+      "finalScore": 80.6,
+      "preRankingScore": 62.5,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    },
+    {
+      "id": "347d71f1c41d10",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "titleZh": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "author": "",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "discoveredAt": "2026-12-12T12:11:05Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Petabyte-scale streaming copy from Amazon S3 to ",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.2,
+        "sourceCredibility": 4.1,
+        "novelty": 4.3,
+        "aiProductImpact": 3.3,
+        "personalRelevance": 3.9
+      },
+      "finalScore": 79.8,
+      "preRankingScore": 62.38,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 22,
+      "duplicateSources": []
+    },
+    {
+      "id": "141e939dbc3903",
+      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+      "titleZh": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+      "url": "https://www.qbitai.com/2026/12/516558.html",
+      "author": "衡宇",
+      "source": "量子位",
+      "publishedAt": "2026-12-11T10:59:39Z",
+      "discoveredAt": "2026-12-12T12:11:07Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。“部分前沿研究能力超出预期”",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "“部分前沿研究能力超出预期”",
+      "keyIdeas": [
+        "核心信号围绕“MiniMax还有高手！内部模型MIM，今起向科研机构分级开放”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.2,
+        "sourceCredibility": 3.6,
+        "novelty": 3.8,
+        "aiProductImpact": 3.7,
+        "personalRelevance": 4.4
+      },
+      "finalScore": 78.4,
+      "preRankingScore": 67.62,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 4,
+      "duplicateSources": []
+    },
+    {
+      "id": "51d5108110b9a3",
+      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+      "titleZh": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+      "url": "https://www.qbitai.com/2026/12/516554.html",
+      "author": "量子位的朋友们",
+      "source": "量子位",
+      "publishedAt": "2026-12-11T08:36:54Z",
+      "discoveredAt": "2026-12-12T12:11:07Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
+      "keyIdeas": [
+        "核心信号围绕“网易有道CEO周枫：2026 年终观察——生产力 AI 的起点”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.0,
+        "sourceCredibility": 4.1,
+        "novelty": 3.4,
+        "aiProductImpact": 3.8,
+        "personalRelevance": 4.5
+      },
+      "finalScore": 78.2,
+      "preRankingScore": 67.63,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 4,
+      "duplicateSources": []
+    }
+  ],
+  "errors": []
+}

@@ -1,15 +1,98 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T11:56:22Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T12:11:15Z",
   "mode": "metadata",
   "stats": {
-    "discovered": 234,
-    "afterDeduplication": 231,
+    "discovered": 235,
+    "afterDeduplication": 232,
     "deepReviewed": 40,
     "recommended": 8
   },
   "articles": [
+    {
+      "id": "c7cf57931213da",
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "titleZh": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "url": "https://www.qbitai.com/2026/12/516571.html",
+      "author": "十三",
+      "source": "量子位",
+      "publishedAt": "2026-12-11T13:53:48Z",
+      "discoveredAt": "2026-12-12T12:11:07Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。SenseNova Realita",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "SenseNova Realita",
+      "keyIdeas": [
+        "核心信号围绕“刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 3.8,
+        "novelty": 4.4,
+        "aiProductImpact": 4.1,
+        "personalRelevance": 4.0
+      },
+      "finalScore": 83.0,
+      "preRankingScore": 67.94,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 6,
+      "duplicateSources": []
+    },
+    {
+      "id": "39f8cd3023c9d2",
+      "title": "前飞书 CMO 离职创业，做了一颗定价365美元的 AI 占卜水晶球",
+      "titleZh": "前飞书 CMO 离职创业，做了一颗定价365美元的 AI 占卜水晶球",
+      "url": "https://www.woshipm.com/chuangye/6509460.html",
+      "author": "张艾拉",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-12T09:35:10Z",
+      "discoveredAt": "2026-12-12T12:11:07Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。一颗放在床头的 AI 水晶球卖 365 美元，第二年还要再付 99 美元。前飞书 CMO 孙峰与两位联合创始人做成 Ora-Orb，用它抽塔罗、解梦、聊烦恼，今年已累计完成数千万元融资。 今天分享的产品很有趣：Ora-Orb，https://www.roleneo.com/。 Ora-Orb 是一颗可以放在床头或者书桌上的 AI 水晶球，旁边坐着一个闭着眼睛的银发小精灵。 用户可以通过语音和它交流，让它抽取塔罗牌、解读梦境，也可以和它聊聊最近的烦恼。 今年11月，Ora-Orb 已累计完成数千万元融资，下一轮融资的目标投后估值为2亿元人民币。 01 三个做过办公软件和消费电子的人，决定去做占卜 Ora-Orb 背后的公司叫北京角色时代科技有限公司。 创始人 孙峰 有20年的互联网市场与出海经验，曾经担任金山软件",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "一颗放在床头的 AI 水晶球卖 365 美元，第二年还要再付 99 美元。前飞书 CMO 孙峰与两位联合创始人做成 Ora-Orb，用它抽塔罗、解梦、聊烦恼，今年已累计完成数千万元融资。 今天分享的产品很有趣：Ora-Orb，https://www.roleneo.com/。 Ora-Orb 是一颗可以放在床头或者书桌上的 AI 水晶球，旁边坐着一个闭着眼睛的银发小精灵。 用户可以通过语音和它交流，让它抽取塔罗牌、解读梦境，也可以和它聊聊最近的烦恼。 今年11月，Ora-Orb 已累计完成数千万元融资，下一轮融资的目标投后估值为2亿元人民币。 01 三个做过办公软件和消费电子的人，决定去做占卜 Ora-Orb 背后的公司叫北京角色时代科技有限公司。 创始人 孙峰 有20年的互联网市场与出海经验，曾经担任金山软件市场总监、京东市场总监、迅雷副总裁、飞书 CMO，也是蓝湖 MasterGo 的联合创始人之一。 很多人熟悉的那句“先进团队，先用飞书”，就是他过去参与打造的品牌案例。 另外两位联合创始人的经历也很有意思。 罗振兴 曾经是 WPS 产品经理、飞书首任产品经理，后来又负责过快手语雀、蓝湖等产品。 鲁奇文 则是孙峰在京东时期的同事，曾经在诺基亚参与手机产品研发，之后在京东智能负责硬件产品定义和供应链管理。 三个人放在一起，其实很适合做一家 AI 办公软件公司，或者做一款新的智能办公硬件。 孙峰在一次采访中提到，创业初期也有投资人建议他们做 AI 生图、AI 会议或者 AI 文档，如果团队选择这些方向，投资人甚至愿意马上给钱。 但孙峰的判断是，效率工具虽然有明确的用户需求，却越来越难成为一家独立创业公司的长期优势。 比如，过去几年已经出现了大量 AI 会议记录产品，帮用户录音、转写、提炼重点和生成待办事项。 可是对于飞书、腾讯会议、Zoom 这样的公司来说，会议原本就发生在自己的产品里，它们可以直接获得上下文，也拥有现成的用户和分发渠道。 创业公司花两年时间做出来的功能，可能在某一次大厂产品更新之后，就变成了免费的基础服务。 孙峰因此给自己的创业方向设定了几个条件： 市场不能太小，用户需要反复使用，已经存在一定的付费习惯，而且最好有机会从最初的使用场景延伸到其他需求。 最后，他把注意力放在了情绪陪伴和占卜上。 02 美国人真的有那么喜欢占卜吗？ 关注我的一段时间的用户可能会知道，我自己做过 AI 占卜，目标也是欧美市场，为什么呢？ 美国一个研究中心 2025年的一次调研中，研究人员访问了 9,593名美国成年人，结果发现， 约30%的受访者每年至少会接触一次星座、塔罗牌或者算命服务。 在 18至49岁的美国女性中，每年至少查看一次星座运势的人占到了46%。 孙峰和团队曾经在美国东西海岸访问 300多位用户，其中约三成有过占卜相关的消费经历。 团队最终把第一批",
+      "keyIdeas": [
+        "核心信号围绕“前飞书 CMO 离职创业，做了一颗定价365美元的 AI 占卜水晶球”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "前飞书 CMO 离职创业，做了一颗定价365美元的 AI 占卜水晶球",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 3.7,
+        "argumentDepth": 4.5,
+        "evidenceQuality": 4.4,
+        "nonConsensusValue": 3.5,
+        "transferability": 4.4,
+        "personalRelevance": 4.3
+      },
+      "finalScore": 82.6,
+      "preRankingScore": 74.74,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 5,
+      "duplicateSources": []
+    },
     {
       "id": "6038bf24f14a4b",
       "title": "Investing in San Francisco",
@@ -18,7 +101,7 @@
       "author": "",
       "source": "OpenAI News",
       "publishedAt": "2026-12-10T15:00:00Z",
-      "discoveredAt": "2026-12-11T11:56:10Z",
+      "discoveredAt": "2026-12-12T12:11:05Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
@@ -42,14 +125,14 @@
         }
       ],
       "scores": {
-        "eventImpact": 4.2,
-        "sourceCredibility": 4.2,
-        "novelty": 4.4,
-        "aiProductImpact": 4.5,
-        "personalRelevance": 3.5
+        "eventImpact": 4.1,
+        "sourceCredibility": 4.1,
+        "novelty": 4.3,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 3.4
       },
-      "finalScore": 84.6,
-      "preRankingScore": 65.48,
+      "finalScore": 82.6,
+      "preRankingScore": 63.05,
       "readingTier": "worth-reading",
       "socialSignals": {},
       "contentAvailability": "full",
@@ -57,28 +140,28 @@
       "duplicateSources": []
     },
     {
-      "id": "f213d469e56914",
-      "title": "Accelerating Color’s beta development with open models",
-      "titleZh": "Accelerating Color’s beta development with open models",
-      "url": "https://huggingface.co/blog/color-speech",
-      "author": "",
-      "source": "Hugging Face Blog",
-      "publishedAt": "2026-12-10T00:00:00Z",
-      "discoveredAt": "2026-12-11T11:56:10Z",
+      "id": "dd771960aa9cfc",
+      "title": "Easing power grid congestion",
+      "titleZh": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "author": "The Energy Grids Team",
+      "source": "Google DeepMind Blog",
+      "publishedAt": "2026-12-11T14:59:34Z",
+      "discoveredAt": "2026-12-12T12:11:05Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
       "translationZh": "",
       "translationStatus": "pending",
-      "sourceSnippet": "",
+      "sourceSnippet": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
       "keyIdeas": [
-        "核心信号围绕“Accelerating Color’s beta development with open models”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“Easing power grid congestion”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "Accelerating Color’s beta development with open ",
+        "Easing power grid congestion",
         "ai-news"
       ],
       "importantTerms": [
@@ -88,177 +171,43 @@
         }
       ],
       "scores": {
-        "eventImpact": 4.2,
-        "sourceCredibility": 4.3,
-        "novelty": 4.2,
+        "eventImpact": 4.0,
+        "sourceCredibility": 3.8,
+        "novelty": 4.4,
         "aiProductImpact": 4.4,
-        "personalRelevance": 3.8
+        "personalRelevance": 3.4
       },
-      "finalScore": 84.4,
-      "preRankingScore": 62.41,
+      "finalScore": 81.2,
+      "preRankingScore": 64.81,
       "readingTier": "worth-reading",
       "socialSignals": {},
       "contentAvailability": "full",
-      "estimatedReadingMinutes": 8,
+      "estimatedReadingMinutes": 7,
       "duplicateSources": []
     },
     {
-      "id": "5912efee0aac1a",
-      "title": "Grafana introduces open-weight models for Observability",
-      "titleZh": "Grafana introduces open-weight models for Observability",
-      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-      "author": "shorez",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-10T19:37:37Z",
-      "discoveredAt": "2026-12-11T11:56:11Z",
+      "id": "869e6acd58c424",
+      "title": "Additional privacy information for Australian users",
+      "titleZh": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "author": "",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "discoveredAt": "2026-12-12T12:11:05Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
       "translationZh": "",
       "translationStatus": "pending",
-      "sourceSnippet": "",
+      "sourceSnippet": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
       "keyIdeas": [
-        "核心信号围绕“Grafana introduces open-weight models for Observability”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“Additional privacy information for Australian users”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "Grafana introduces open-weight models for Observ",
-        "ai-news"
-      ],
-      "importantTerms": [
-        {
-          "term": "signal",
-          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
-        }
-      ],
-      "scores": {
-        "eventImpact": 4.5,
-        "sourceCredibility": 4.0,
-        "novelty": 4.2,
-        "aiProductImpact": 4.3,
-        "personalRelevance": 3.5
-      },
-      "finalScore": 84.0,
-      "preRankingScore": 77.44,
-      "readingTier": "worth-reading",
-      "socialSignals": {
-        "points": 304,
-        "comments": 26,
-        "hnUrl": "https://news.ycombinator.com/item?id=50843120"
-      },
-      "contentAvailability": "partial",
-      "estimatedReadingMinutes": null,
-      "duplicateSources": []
-    },
-    {
-      "id": "b6b2e7924bc457",
-      "title": "我去小红书评论区收集了这些赚钱的AI活",
-      "titleZh": "我去小红书评论区收集了这些赚钱的AI活",
-      "url": "https://www.woshipm.com/ai/6508943.html",
-      "author": "子文",
-      "source": "人人都是产品经理",
-      "publishedAt": "2026-12-11T07:08:02Z",
-      "discoveredAt": "2026-12-11T11:56:12Z",
-      "language": "zh-CN",
-      "category": "product-insight",
-      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。作者把小红书一篇笔记下一千四百七十七条 AI 副业评论逐条读完，真正说清自己挣了多少、成本和时间也都对得上账的只有两个。文章把九种活按可信度排了序，并标了哪些是推算。 12 月 8 号那天，我干了一件挺笨的事：把小红书上一千四百七十七条 AI 副业评论，一条一条读完了。 读完的感受不太像“发现了机会”，更像看了一场大型相亲会。满屏都是“怎么接单”“带带我”“求渠道”，真正说出自己挣了多少的只是少数，说清了怎么挣的更少，能拿出成本和时间对得上账的，只有两个。 上面这张是我在《ai怎么赚钱啊》那篇笔记下能看到的头两条。说“接单第五天、三千多”的那个账号已经注销了，头像底下就四个字；底下立刻有人问渠道，问的人也没等到回答。截的是免登录状态，一千零六十三条评论里，只开放前十条。 但这批数据确实回答了一个问题——AI 副",
-      "translationZh": "",
-      "translationStatus": "not-needed",
-      "sourceSnippet": "作者把小红书一篇笔记下一千四百七十七条 AI 副业评论逐条读完，真正说清自己挣了多少、成本和时间也都对得上账的只有两个。文章把九种活按可信度排了序，并标了哪些是推算。 12 月 8 号那天，我干了一件挺笨的事：把小红书上一千四百七十七条 AI 副业评论，一条一条读完了。 读完的感受不太像“发现了机会”，更像看了一场大型相亲会。满屏都是“怎么接单”“带带我”“求渠道”，真正说出自己挣了多少的只是少数，说清了怎么挣的更少，能拿出成本和时间对得上账的，只有两个。 上面这张是我在《ai怎么赚钱啊》那篇笔记下能看到的头两条。说“接单第五天、三千多”的那个账号已经注销了，头像底下就四个字；底下立刻有人问渠道，问的人也没等到回答。截的是免登录状态，一千零六十三条评论里，只开放前十条。 但这批数据确实回答了一个问题——AI 副业里，究竟有哪几种活是真有人挣到钱的。不是“月入十万”那种传说，是有人报了具体数字、留了用户名和 IP 省份、还能往回追的。 我挑出来九种。最高的一月三万四，最低的一单十块。 先说一句提醒：下面每个数字后面的可信度，比数字本身重要得多。 01 这批数据是怎么来的，决定了它能不能信 我在小红书站内搜了四个词：AI副业、AI接单、AI兼职、AI变现。去重之后一百八十八篇笔记，从中挑出十三篇——挑的标准不是点赞高，是标题里有具体金额，或者明确说了“失败”“血亏”“第一天”这类字眼。 然后逐篇把评论区拉下来。十三篇笔记标记的评论总数是二千九百四十五条，实际抓到一千四百七十七条，覆盖率百分之五十点二。没抓到的那一半，基本是“展开 N 条回复”折叠起来的嵌套楼层，不是被我筛掉的。 每条评论都带四个字段：用户名、日期、IP 省份、点赞数。这也是我敢往文章里引原话的原因——任何一条都可以被回查，说错了是我不对。 但有三条局限必须写在前面，不然这份数据会被用错。 第一，全是自述，没有一条能审计。说“月入三万四”的人，不会给我看后台流水。我能确认的只有一件事：这句话确实是他说的、哪天说的、从哪个省发的。 第二，免登录状态下，平台只给最早的那批评论，不是热评。所以“这条评论没人反驳”不能当“这条评论是真的”来用——可能只是没被翻到。 第三，评论区里有一批是来卖课的。一千四百七十七条里，带“私信、加我、收徒、课程、学费、进群、报名、主页、领取”这类引流招生字样的是八十九条，占比百分之六。顺带说个口径上的事：如果按“发过这类话的账号”整号计算，这个比例会变成百分之十一点九（一百七十六条），但那样会把人家回一句“加油”也算成招生，不合理。所以这门生意的真实浓度，按条算是百分之六，按人不低于这个数。这批人说的话，一句都不能当证据。 除了卖课的，评论区里还有一类东西更隐蔽：AI 矩阵号。账号「Tech侦察员」，美国 IP，在 11 月 19 日、22 日、27 日三天里，往同一篇笔记",
-      "keyIdeas": [
-        "核心信号围绕“我去小红书评论区收集了这些赚钱的AI活”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "我去小红书评论区收集了这些赚钱的AI活",
-        "product-insight"
-      ],
-      "importantTerms": [],
-      "scores": {
-        "insightDensity": 4.2,
-        "argumentDepth": 4.4,
-        "evidenceQuality": 4.1,
-        "nonConsensusValue": 3.7,
-        "transferability": 3.9,
-        "personalRelevance": 4.1
-      },
-      "finalScore": 81.8,
-      "preRankingScore": 74.52,
-      "readingTier": "worth-reading",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 8,
-      "duplicateSources": []
-    },
-    {
-      "id": "d8d2b9231c371a",
-      "title": "杭州7个人，没有办公室，靠一款健康 App 做到了年收入上千万元",
-      "titleZh": "杭州7个人，没有办公室，靠一款健康 App 做到了年收入上千万元",
-      "url": "https://www.woshipm.com/chuangye/6509005.html",
-      "author": "张艾拉",
-      "source": "人人都是产品经理",
-      "publishedAt": "2026-12-11T07:09:05Z",
-      "discoveredAt": "2026-12-11T11:56:12Z",
-      "language": "zh-CN",
-      "category": "product-insight",
-      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。杭州一家七个人的公司，没有办公室，把一款 Apple Watch 健康 App 做到年收入上千万、十万人付年费。创始人不想扩大团队，原因和他自己想过的生活有关，也和苹果有关。 如果你有一块 Apple Watch，应该会有这样的体验：每天晚上看看自己走了多少步，昨晚睡了几个小时，最近的心率有没有什么变化。 刚买手表的那段时间，这些数据还挺有意思，但戴了半年之后，可能就很少主动打开苹果自带的健康 App 了。 数据一直在增加，但我们似乎并没有因此变得更了解自己的身体，也没有养成多少新的生活习惯。 杭州有一个只有7个人的创业团队，做了一款叫 Grow 的健康 App，专门研究这件事。 根据2025年6月的一个报道， Grow 当时的全球用户已经接近400万，拥有10万订阅用户，年收入达到千万元人民币级别。 除了创业",
-      "translationZh": "",
-      "translationStatus": "not-needed",
-      "sourceSnippet": "杭州一家七个人的公司，没有办公室，把一款 Apple Watch 健康 App 做到年收入上千万、十万人付年费。创始人不想扩大团队，原因和他自己想过的生活有关，也和苹果有关。 如果你有一块 Apple Watch，应该会有这样的体验：每天晚上看看自己走了多少步，昨晚睡了几个小时，最近的心率有没有什么变化。 刚买手表的那段时间，这些数据还挺有意思，但戴了半年之后，可能就很少主动打开苹果自带的健康 App 了。 数据一直在增加，但我们似乎并没有因此变得更了解自己的身体，也没有养成多少新的生活习惯。 杭州有一个只有7个人的创业团队，做了一款叫 Grow 的健康 App，专门研究这件事。 根据2025年6月的一个报道， Grow 当时的全球用户已经接近400万，拥有10万订阅用户，年收入达到千万元人民币级别。 除了创业初期获得的一笔50万元个人投资，此后没有再进行融资。 这个团队甚至没有办公室，7个人分散在杭州、北京、上海和墨尔本，每两周开一次线上会议。 创始人王朝辉平时喜欢跑步、带孩子，有时工作日还会跑到良渚的森林里搭吊床。 有一个问题让我觉得特别有意思： 苹果已经花了十几年时间研究智能手表，也免费提供了相当丰富的健康数据和运动功能，为什么还有10万人愿意另外付钱，购买一家小公司做的健康软件？ 01 一个跑过上百场马拉松的设计师 Grow 的创始人王朝辉，英文名 Allen，是一名设计师，也是一名资深跑步爱好者。 过去十年里，他参加过上百场半程和全程马拉松比赛，平时还喜欢游泳、徒步和越野跑。 2015年第一代 Apple Watch 推出时，他就买了一块，之后逐渐养成了记录身体数据的习惯。 不过，他那时需要使用很多不同的 App。 用 Sleep Cycle 记录睡眠，用 WaterMinder 记录饮水量，用 Nike Running Club 记录跑步，还有专门用来冥想、拉伸和健身的软件。 这些软件各自做得不错，但要同时使用它们，其实需要一个人对健康管理有很强的兴趣，也愿意在不同的 App 之间花费时间。 王朝辉发现，自己身边很多朋友并没有这样的耐心。 他们可能买了智能手表，也希望身体更健康一些，但每天工作已经很忙，很难再抽出时间研究一堆健康指标。 他本身有多年的 iOS 产品设计经验，于是在 2021年和以前的创业伙伴一起，做出了 Grow 的第一个版本。 最初的想法很朴素：能不能把一个人平时需要关注的健康数据放在一起，再用一种比较轻松、有趣的方式，帮助他养成健康的生活习惯？ Grow 最早并不是今天常见的那类 AI 健康助手，没有让用户输入一段话就生成健康计划，也没有试图做一个能够回答所有健康问题的虚拟医生。 它更像是给 Apple Watch 做了一套新的使用体验。 02 苹果已经记录了那么多数据，为什么还需要 Grow？ 以 HRV 为例，这是近几年智",
-      "keyIdeas": [
-        "核心信号围绕“杭州7个人，没有办公室，靠一款健康 App 做到了年收入上千万元”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "杭州7个人，没有办公室，靠一款健康 App 做到了年收入上千万元",
-        "product-insight"
-      ],
-      "importantTerms": [],
-      "scores": {
-        "insightDensity": 4.0,
-        "argumentDepth": 4.1,
-        "evidenceQuality": 3.9,
-        "nonConsensusValue": 4.1,
-        "transferability": 4.2,
-        "personalRelevance": 3.8
-      },
-      "finalScore": 80.4,
-      "preRankingScore": 74.52,
-      "readingTier": "worth-reading",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 6,
-      "duplicateSources": []
-    },
-    {
-      "id": "1d5347e76d90df",
-      "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
-      "titleZh": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
-      "url": "https://news.ycombinator.com/item?id=50840628",
-      "author": "atarus",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-10T16:47:56Z",
-      "discoveredAt": "2026-12-11T11:56:11Z",
-      "language": "en",
-      "category": "ai-news",
-      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
-      "translationZh": "",
-      "translationStatus": "pending",
-      "sourceSnippet": "Hi HN, I am Tarush, CEO of Cekura and we are working on voice AI benchmarks. We have been running evals for leading voice AI teams for the last 2 years and when we looked through our customer notes - which model to use was the biggest question. So we released benchmarks - https://benchmarks.cekura.ai for voice AI. Today we are launching the most exciting addition to that - an Emotional Intelligence benchmark (CK-EQ). When trying to categorise what people really care about from their voice AI systems it can be safely concluded to: * Task Completion - Does the voice agent complete the task it's designed for. Tau-Voice is the first and arguably the most popular one here. We have CK-Task ( https://benchmarks.cekura.ai/speech-to-speech/real-calls ) measuring this and we improve upon tau by using real recordings instead of synthetic. * Naturalness/EQ - How human is their agent while completing these tasks. CK-EQ is designed specifically to measure this. We put leading voice models under stressful scenarios executed by real callers (no simulations for this). We then get human annotators to judge the conversations on a rubric designed to measure Emotional Intelligence of these models. And ",
-      "keyIdeas": [
-        "核心信号围绕“Show HN: Cekura – Benchmarking emotional intelligence in voice AI”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "Show HN: Cekura – Benchmarking emotional intelli",
+        "Additional privacy information for Australian us",
         "ai-news"
       ],
       "importantTerms": [
@@ -269,103 +218,145 @@
       ],
       "scores": {
         "eventImpact": 4.3,
-        "sourceCredibility": 4.2,
-        "novelty": 4.0,
-        "aiProductImpact": 4.1,
-        "personalRelevance": 3.5
+        "sourceCredibility": 3.8,
+        "novelty": 4.4,
+        "aiProductImpact": 3.7,
+        "personalRelevance": 3.6
       },
-      "finalScore": 82.0,
-      "preRankingScore": 78.3,
+      "finalScore": 80.6,
+      "preRankingScore": 62.5,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    },
+    {
+      "id": "347d71f1c41d10",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "titleZh": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "author": "",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "discoveredAt": "2026-12-12T12:11:05Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Petabyte-scale streaming copy from Amazon S3 to ",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.2,
+        "sourceCredibility": 4.1,
+        "novelty": 4.3,
+        "aiProductImpact": 3.3,
+        "personalRelevance": 3.9
+      },
+      "finalScore": 79.8,
+      "preRankingScore": 62.38,
       "readingTier": "signal",
-      "socialSignals": {
-        "points": 77,
-        "comments": 41,
-        "hnUrl": "https://news.ycombinator.com/item?id=50840628"
-      },
+      "socialSignals": {},
       "contentAvailability": "full",
       "estimatedReadingMinutes": 22,
       "duplicateSources": []
     },
     {
-      "id": "bc2b2ab52ee4e5",
-      "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
-      "titleZh": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
-      "url": "https://www.qbitai.com/2026/12/516326.html",
-      "author": "量子位的朋友们",
+      "id": "141e939dbc3903",
+      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+      "titleZh": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+      "url": "https://www.qbitai.com/2026/12/516558.html",
+      "author": "衡宇",
       "source": "量子位",
-      "publishedAt": "2026-12-10T07:10:13Z",
-      "discoveredAt": "2026-12-11T11:56:14Z",
+      "publishedAt": "2026-12-11T10:59:39Z",
+      "discoveredAt": "2026-12-12T12:11:07Z",
       "language": "zh-CN",
       "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。“部分前沿研究能力超出预期”",
       "translationZh": "",
       "translationStatus": "not-needed",
-      "sourceSnippet": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
+      "sourceSnippet": "“部分前沿研究能力超出预期”",
       "keyIdeas": [
-        "核心信号围绕“OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“MiniMax还有高手！内部模型MIM，今起向科研机构分级开放”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+        "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
         "ai-news"
       ],
       "importantTerms": [],
       "scores": {
-        "eventImpact": 3.6,
-        "sourceCredibility": 4.0,
-        "novelty": 3.4,
-        "aiProductImpact": 4.4,
-        "personalRelevance": 4.3
+        "eventImpact": 4.2,
+        "sourceCredibility": 3.6,
+        "novelty": 3.8,
+        "aiProductImpact": 3.7,
+        "personalRelevance": 4.4
       },
-      "finalScore": 77.4,
-      "preRankingScore": 67.49,
+      "finalScore": 78.4,
+      "preRankingScore": 67.62,
       "readingTier": "signal",
       "socialSignals": {},
       "contentAvailability": "full",
-      "estimatedReadingMinutes": 1,
+      "estimatedReadingMinutes": 4,
       "duplicateSources": []
     },
     {
-      "id": "2a7992acd143f0",
-      "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
-      "titleZh": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
-      "url": "https://www.qbitai.com/2026/12/516330.html",
+      "id": "51d5108110b9a3",
+      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+      "titleZh": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+      "url": "https://www.qbitai.com/2026/12/516554.html",
       "author": "量子位的朋友们",
       "source": "量子位",
-      "publishedAt": "2026-12-10T07:23:45Z",
-      "discoveredAt": "2026-12-11T11:56:14Z",
+      "publishedAt": "2026-12-11T08:36:54Z",
+      "discoveredAt": "2026-12-12T12:11:07Z",
       "language": "zh-CN",
       "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
       "translationZh": "",
       "translationStatus": "not-needed",
-      "sourceSnippet": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
+      "sourceSnippet": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
       "keyIdeas": [
-        "核心信号围绕“17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“网易有道CEO周枫：2026 年终观察——生产力 AI 的起点”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+        "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
         "ai-news"
       ],
       "importantTerms": [],
       "scores": {
-        "eventImpact": 3.5,
-        "sourceCredibility": 4.0,
-        "novelty": 4.3,
-        "aiProductImpact": 3.5,
-        "personalRelevance": 4.3
+        "eventImpact": 4.0,
+        "sourceCredibility": 4.1,
+        "novelty": 3.4,
+        "aiProductImpact": 3.8,
+        "personalRelevance": 4.5
       },
-      "finalScore": 76.8,
-      "preRankingScore": 67.65,
+      "finalScore": 78.2,
+      "preRankingScore": 67.63,
       "readingTier": "signal",
       "socialSignals": {},
       "contentAvailability": "full",
-      "estimatedReadingMinutes": 7,
+      "estimatedReadingMinutes": 4,
       "duplicateSources": []
     }
   ],
