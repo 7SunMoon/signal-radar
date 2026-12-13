@@ -1,0 +1,364 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T09:55:48Z",
+  "mode": "metadata",
+  "stats": {
+    "discovered": 235,
+    "afterDeduplication": 233,
+    "deepReviewed": 40,
+    "recommended": 8
+  },
+  "articles": [
+    {
+      "id": "8522bed79b07fd",
+      "title": "为什么快递100不再只做一个App，而是转向 AI 可调用的快递物流基础设施？",
+      "titleZh": "为什么快递100不再只做一个App，而是转向 AI 可调用的快递物流基础设施？",
+      "url": "https://www.woshipm.com/pd/6509600.html",
+      "author": "Aine",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-13T04:22:15Z",
+      "discoveredAt": "2026-12-13T09:55:41Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。当用户从“查快递”转向“把事搞定”，给旧产品套个 Chat UI 显然走不通。快递100 用数智图谱打底，把能力拆成 CLI、Skill、MCP 三层原子化封装，再以“果宝”Agent 落地三端。本文复盘了从固定 workflow 转向自进化 loop 的真实踩坑与三条核心思考。 在 2026 AI产品大会企业实践专场中，快递100产品与研发中心总监李朝明带来了题为《从数智图谱到经营 Agent：AI 如何重构快递物流》的现场分享。 在 35 分钟的分享里，李朝明围绕用户需求从“信息透明”走向“服务确定性”的演变，系统复盘了快递物流网络数智图谱、AI-Ready 原子化能力、专业 Agent“果宝”的三端落地、从 workflow 转向自进化 loop 的踩坑，以及面向外部 Agent 生态的底层思考。 以下内",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "当用户从“查快递”转向“把事搞定”，给旧产品套个 Chat UI 显然走不通。快递100 用数智图谱打底，把能力拆成 CLI、Skill、MCP 三层原子化封装，再以“果宝”Agent 落地三端。本文复盘了从固定 workflow 转向自进化 loop 的真实踩坑与三条核心思考。 在 2026 AI产品大会企业实践专场中，快递100产品与研发中心总监李朝明带来了题为《从数智图谱到经营 Agent：AI 如何重构快递物流》的现场分享。 在 35 分钟的分享里，李朝明围绕用户需求从“信息透明”走向“服务确定性”的演变，系统复盘了快递物流网络数智图谱、AI-Ready 原子化能力、专业 Agent“果宝”的三端落地、从 workflow 转向自进化 loop 的踩坑，以及面向外部 Agent 生态的底层思考。 以下内容基于嘉宾分享整理，供大家参考： 为什么给旧产品套一个 Chat UI 走不通？ 今天我主要跟大家分享这几年我们在 AI 实践中的一些真实过程。很多事情不只是重新做一个 AI 产品，而是把原来的产品推进 AI 化，这个过程中积累了一些自己的做法，希望能对大家有所参考。 快递100的起点源自金蝶一些客户的需求。 当时很多企业里都有专门的跟单员，靠人工跟踪、了解每一票货的物流状态，整个过程既没信息化也没数字化。所以我们早期解决的核心问题就是快递物流信息的透明性，提供物流查询、轨迹跟踪和状态通知。 但走到今天，情况变了。 大家随处查快递，各个电商平台也都有快递物流信息。用户更关心的是：当我寄快递时，怎么保证服务的确定性？就像我们点外卖一样，你能确定快递员什么时候来取你的快递、什么时候把它发走，出了问题也有人处理。用户的诉求已经从过去把数据拿过来给我看，变成了帮我把这件事搞定——用哪家快递公司寄件最合适、快递员啥时上门取件、、出了问题怎么办。 过去解决透明性问题，做好界面、把信息展示清楚就够了；可今天要帮用户做选择、处理问题，再怎么把界面做得友好还不够，我们必须具备直接帮他解决问题的能力。 顺着这个逻辑往下想，过去我们的产品都是做 GUI 给人操作，但现在用户已经习惯把事务托付给 AI。这意味着系统不再只是人自己来用，还要让用户的 AI 乃至外部的 AI 来使用。如果产品一直只面向人设计，AI 即便勉强能用，效率也极低——就像现在大家用一些桌面 AI 产品，虽然它能通过 Computer Use去模拟操作，但整体效率还是非常低。 我们最早做产品 AI 改造时也走了不少弯路。 一开始我们也想过，是不是在原有产品里加一个意图输入框，用 Chat UI 或 Chatbox 的方式来解决用户问题。后来很快发现，用户要的未必是这种形态——他甚至可能根本不想打开你的产品，也不是专门来找一个对话框，他只是希望自己在任何地方表达出需求，你的 AI 能够承接住、把问题解决掉就够",
+      "keyIdeas": [
+        "核心信号围绕“为什么快递100不再只做一个App，而是转向 AI 可调用的快递物流基础设施？”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "为什么快递100不再只做一个App，而是转向 AI 可调用的快递物流基础设施？",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 4.2,
+        "argumentDepth": 4.3,
+        "evidenceQuality": 4.4,
+        "nonConsensusValue": 4.5,
+        "transferability": 4.2,
+        "personalRelevance": 4.5
+      },
+      "finalScore": 86.8,
+      "preRankingScore": 74.44,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 7,
+      "duplicateSources": []
+    },
+    {
+      "id": "c7cf57931213da",
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "titleZh": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "url": "https://www.qbitai.com/2026/12/516571.html",
+      "author": "十三",
+      "source": "量子位",
+      "publishedAt": "2026-12-11T13:53:48Z",
+      "discoveredAt": "2026-12-13T09:55:00Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。SenseNova Realita",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "SenseNova Realita",
+      "keyIdeas": [
+        "核心信号围绕“刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 3.8,
+        "novelty": 4.4,
+        "aiProductImpact": 4.1,
+        "personalRelevance": 4.0
+      },
+      "finalScore": 83.0,
+      "preRankingScore": 65.77,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 6,
+      "duplicateSources": []
+    },
+    {
+      "id": "6038bf24f14a4b",
+      "title": "Investing in San Francisco",
+      "titleZh": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "author": "",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-10T15:00:00Z",
+      "discoveredAt": "2026-12-13T09:54:59Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "keyIdeas": [
+        "核心信号围绕“Investing in San Francisco”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Investing in San Francisco",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.1,
+        "sourceCredibility": 4.1,
+        "novelty": 4.3,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 3.4
+      },
+      "finalScore": 82.6,
+      "preRankingScore": 60.88,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    },
+    {
+      "id": "dd771960aa9cfc",
+      "title": "Easing power grid congestion",
+      "titleZh": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "author": "The Energy Grids Team",
+      "source": "Google DeepMind Blog",
+      "publishedAt": "2026-12-11T14:59:34Z",
+      "discoveredAt": "2026-12-13T09:54:59Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "keyIdeas": [
+        "核心信号围绕“Easing power grid congestion”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Easing power grid congestion",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.0,
+        "sourceCredibility": 3.8,
+        "novelty": 4.4,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 3.4
+      },
+      "finalScore": 81.2,
+      "preRankingScore": 62.64,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 7,
+      "duplicateSources": []
+    },
+    {
+      "id": "2a964702e794a8",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "titleZh": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "author": "",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-12-10T09:18:08Z",
+      "discoveredAt": "2026-12-13T09:54:59Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "QVAC TranscribePsy2: More Accurate Multilingual ",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.2,
+        "sourceCredibility": 4.3,
+        "novelty": 3.9,
+        "aiProductImpact": 3.6,
+        "personalRelevance": 4.3
+      },
+      "finalScore": 81.0,
+      "preRankingScore": 58.74,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 10,
+      "duplicateSources": []
+    },
+    {
+      "id": "9615094b8e1405",
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "titleZh": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "url": "https://www.qbitai.com/2026/12/516705.html",
+      "author": "一水",
+      "source": "量子位",
+      "publishedAt": "2026-12-12T02:52:20Z",
+      "discoveredAt": "2026-12-13T09:55:00Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+      "keyIdeas": [
+        "核心信号围绕“听懂，正在成为端侧智能的“第一瓶颈””展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "听懂，正在成为端侧智能的“第一瓶颈”",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 3.9,
+        "sourceCredibility": 4.1,
+        "novelty": 4.4,
+        "aiProductImpact": 4.5,
+        "personalRelevance": 3.5
+      },
+      "finalScore": 82.4,
+      "preRankingScore": 67.23,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 7,
+      "duplicateSources": []
+    },
+    {
+      "id": "b9e4a669246de9",
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "titleZh": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "url": "https://www.qbitai.com/2026/12/516677.html",
+      "author": "一水",
+      "source": "量子位",
+      "publishedAt": "2026-12-12T02:40:24Z",
+      "discoveredAt": "2026-12-13T09:55:00Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。把自家生态整闭环了…",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "把自家生态整闭环了…",
+      "keyIdeas": [
+        "核心信号围绕“京东这个Personal Agent，已经进化到替我尽孝了”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "京东这个Personal Agent，已经进化到替我尽孝了",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 3.9,
+        "sourceCredibility": 4.2,
+        "novelty": 4.2,
+        "aiProductImpact": 4.1,
+        "personalRelevance": 3.9
+      },
+      "finalScore": 81.2,
+      "preRankingScore": 66.97,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 6,
+      "duplicateSources": []
+    },
+    {
+      "id": "869e6acd58c424",
+      "title": "Additional privacy information for Australian users",
+      "titleZh": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "author": "",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "discoveredAt": "2026-12-13T09:54:59Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "keyIdeas": [
+        "核心信号围绕“Additional privacy information for Australian users”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Additional privacy information for Australian us",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 3.8,
+        "novelty": 4.4,
+        "aiProductImpact": 3.7,
+        "personalRelevance": 3.6
+      },
+      "finalScore": 80.6,
+      "preRankingScore": 60.33,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    }
+  ],
+  "errors": []
+}
