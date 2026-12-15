@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T16:25:51Z",
+  "mode": "metadata",
+  "stats": {
+    "discovered": 234,
+    "afterDeduplication": 231,
+    "deepReviewed": 40,
+    "recommended": 8
+  },
+  "articles": [
+    {
+      "id": "a23d8ac84e77d5",
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "titleZh": "Show HN: Grad – open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "author": "james_impliu",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-14T17:25:06Z",
+      "discoveredAt": "2026-12-15T16:25:45Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with. we'd already been reviewing traces every week for the last 2 years to improve ai features that we built, but it felt odd that the models we were using in production weren't learning from that experience and the whole process of training them felt awkward. we had the data we needed to train a model, but when we actually tried to do it there were tons of papers we needed to read to get up to speed on post-training and a lot of the papers had great training results, but they just didn't work at all on real production data. personally, it also didn't feel great that had all our traces, given they like to ship entire vertical products to replace their customers. we also wanted to reduce how much data is getting sent to frontier labs. so we started building something to make that loop easier and our repo, Grad, is what came out of that. the idea is to make it as easy as possible for developers to train your own small models on production traces by using pre-configured training rec",
+      "keyIdeas": [
+        "核心信号围绕“Show HN: Grad – open-source post-training stack for developers”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Show HN: Grad – open-source post-training stack ",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.5,
+        "sourceCredibility": 4.6,
+        "novelty": 4.5,
+        "aiProductImpact": 3.7,
+        "personalRelevance": 4.5
+      },
+      "finalScore": 87.2,
+      "preRankingScore": 84.27,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 214,
+        "comments": 26,
+        "hnUrl": "https://news.ycombinator.com/item?id=50893397"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 6,
+      "duplicateSources": []
+    },
+    {
+      "id": "bb18d9852ed181",
+      "title": "LLM Memory Calculator",
+      "titleZh": "LLM Memory Calculator",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "author": "sonabinu",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-14T16:01:18Z",
+      "discoveredAt": "2026-12-15T16:25:45Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“LLM Memory Calculator”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "LLM Memory Calculator",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.4,
+        "sourceCredibility": 4.3,
+        "novelty": 4.3,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 3.9
+      },
+      "finalScore": 86.2,
+      "preRankingScore": 68.71,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 145,
+        "comments": 27,
+        "hnUrl": "https://news.ycombinator.com/item?id=50891904"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 10,
+      "duplicateSources": []
+    },
+    {
+      "id": "e966bb0e7b5ff0",
+      "title": "JTBD的前世今生",
+      "titleZh": "JTBD的前世今生",
+      "url": "https://www.woshipm.com/marketing/6510501.html",
+      "author": "空手",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-15T06:17:18Z",
+      "discoveredAt": "2026-12-15T16:25:40Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。用户买的不是产品，而是想在生活中获得的进步。JTBD（待办任务）理论由克里斯坦森提出，用来纠正企业沉迷技术推演、忽视消费者为何买单的创新误区，也是场景营销系列拆解的起点。 JTBD（Jobs To Be Done）理论，指“待办任务”或“待完成的工作”，由哈佛商学院教授克莱顿·克里斯坦森 (Clayton Christensen）命名并推广普及。 任务，即消费者在特定场景下希望解决的问题、生活中得到的改善，或者个体想要取得的进展、获得的提升。 消费者的购买思考，始于发现自己生活中存在的“待办任务”，然后寻找合适的产品或服务来完成该任务。 用克里斯坦森自己的话来说：“ 用户并不是简单地购买产品和服务，而是要将产品和服务带入生活，来实现某种‘进步’。 ”[1]。因此，企业应当基于对用户任务的理解来实施创新、开发产品",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "用户买的不是产品，而是想在生活中获得的进步。JTBD（待办任务）理论由克里斯坦森提出，用来纠正企业沉迷技术推演、忽视消费者为何买单的创新误区，也是场景营销系列拆解的起点。 JTBD（Jobs To Be Done）理论，指“待办任务”或“待完成的工作”，由哈佛商学院教授克莱顿·克里斯坦森 (Clayton Christensen）命名并推广普及。 任务，即消费者在特定场景下希望解决的问题、生活中得到的改善，或者个体想要取得的进展、获得的提升。 消费者的购买思考，始于发现自己生活中存在的“待办任务”，然后寻找合适的产品或服务来完成该任务。 用克里斯坦森自己的话来说：“ 用户并不是简单地购买产品和服务，而是要将产品和服务带入生活，来实现某种‘进步’。 ”[1]。因此，企业应当基于对用户任务的理解来实施创新、开发产品，帮助、支持、赋能用户获得进步和改善，并围绕用户任务开展营销，指导各种传播推广动作。 JTBD的提出，首先是为了解决企业创新问题。克里斯坦森是一位创新专家，提出了“颠覆式创新”理论，并著有一系列书籍（以1997年出版的《创新者的窘境》最为知名）。 过去，企业在创新中经常存在一些误区：不少企业的技术研发部门都是工程师思维，沉迷于自身技术，一味在做技术推演，根本没有考虑该技术用在哪里、解决用户什么问题、他们为何要买单等，这使得很多创新产品推出市场后无人问津，并没有为消费者创造价值。 很多企业不光产研部门，其实从上到下都是如此，在经营中只关注自身产品功能、品质，却完全忽视了消费者之所以购买的真实理由。 这使得企业创新充满了风险，无法预知投入可带来的商业结果。克里斯坦森提出JTBD，正是将其作为指导企业技术、产品创新的依据。不管企业是要开发一款耳机、饮料、AI硬件，其实都需要找到消费者生活中需要用到该产品的待办任务，如此企业才能确切知道该产品应该具备什么样的功能、技术、特性，如何打动消费者购买。 JTBD最初的理论雏形来自安东尼·伍维克 (Anthony Ulwick）。 伍维克曾在1980年代担任IBM高级产品经理，并亲身经历了企业创新的低效和高失败率，在经受一次重大产品失败后，他决心找到一种能让创新变得更可预测、更能产出成果的方法。 经过数年研究，并参考消费者之声（Voice of the Customer，VOC）、质量功能展开（QFD）、萃智理论（TRIZ）、六西格玛 (Six Sigma)、联合分析（Conjoint Analysis）等工具，伍维克在1990年逐步发展出了一套可落地执行的创新框架——“结果驱动型创新”（Outcome-Driven Innovation, ODI）[2]。 ODI将创新拆解成一系列流程步骤，并为每个步骤附加上具体指标，通过数据驱动的方式，量化控制企业创新。伍维克因此被菲利普·科特勒称赞为“创新领域的戴明”， 高度评价",
+      "keyIdeas": [
+        "核心信号围绕“JTBD的前世今生”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "JTBD的前世今生",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 4.4,
+        "argumentDepth": 3.7,
+        "evidenceQuality": 4.0,
+        "nonConsensusValue": 4.4,
+        "transferability": 4.5,
+        "personalRelevance": 3.7
+      },
+      "finalScore": 82.2,
+      "preRankingScore": 73.99,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 6,
+      "duplicateSources": []
+    },
+    {
+      "id": "4ba7dcad9a3606",
+      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+      "titleZh": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+      "url": "https://www.qbitai.com/2026/12/517224.html",
+      "author": "量子位的朋友们",
+      "source": "量子位",
+      "publishedAt": "2026-12-14T07:38:20Z",
+      "discoveredAt": "2026-12-15T16:25:39Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
+      "keyIdeas": [
+        "核心信号围绕“00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.4,
+        "sourceCredibility": 4.3,
+        "novelty": 3.7,
+        "aiProductImpact": 4.2,
+        "personalRelevance": 3.5
+      },
+      "finalScore": 82.2,
+      "preRankingScore": 67.22,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
+      "id": "596894ac2d3e33",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "titleZh": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "author": "",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-14T20:00:00Z",
+      "discoveredAt": "2026-12-15T16:25:38Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "keyIdeas": [
+        "核心信号围绕“OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa””展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "OpenAI and NORAD bring more holiday magic to “NO",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 3.9,
+        "sourceCredibility": 4.4,
+        "novelty": 4.0,
+        "aiProductImpact": 3.8,
+        "personalRelevance": 3.9
+      },
+      "finalScore": 80.0,
+      "preRankingScore": 65.62,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    },
+    {
+      "id": "ee9a46c1cdcaac",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "titleZh": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "author": "bigwheels",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-15T00:41:50Z",
+      "discoveredAt": "2026-12-15T16:25:45Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“GPT-6.3 Astra is a beast at video creation and 3D modeling”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "GPT-6.3 Astra is a beast at video creation and 3",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.5,
+        "sourceCredibility": 4.6,
+        "novelty": 4.2,
+        "aiProductImpact": 3.8,
+        "personalRelevance": 3.6
+      },
+      "finalScore": 84.6,
+      "preRankingScore": 79.43,
+      "readingTier": "signal",
+      "socialSignals": {
+        "points": 805,
+        "comments": 379,
+        "hnUrl": "https://news.ycombinator.com/item?id=50899404"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 9,
+      "duplicateSources": []
+    },
+    {
+      "id": "cc5dbc318dccc4",
+      "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
+      "titleZh": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/517135.html",
+      "author": "henry",
+      "source": "量子位",
+      "publishedAt": "2026-12-14T07:10:12Z",
+      "discoveredAt": "2026-12-15T16:25:39Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。Infra要从GPU Maxxing转向Token Maxxing",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "Infra要从GPU Maxxing转向Token Maxxing",
+      "keyIdeas": [
+        "核心信号围绕“RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 4.3,
+        "novelty": 3.4,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 4.0
+      },
+      "finalScore": 82.2,
+      "preRankingScore": 67.0,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 6,
+      "duplicateSources": []
+    },
+    {
+      "id": "52a6a55f3e7f3d",
+      "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
+      "titleZh": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
+      "url": "https://www.qbitai.com/2026/12/517193.html",
+      "author": "量子位的朋友们",
+      "source": "量子位",
+      "publishedAt": "2026-12-14T07:27:50Z",
+      "discoveredAt": "2026-12-15T16:25:39Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
+      "keyIdeas": [
+        "核心信号围绕“百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 3.9,
+        "sourceCredibility": 4.4,
+        "novelty": 3.9,
+        "aiProductImpact": 3.8,
+        "personalRelevance": 3.5
+      },
+      "finalScore": 78.8,
+      "preRankingScore": 67.01,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    }
+  ],
+  "errors": []
+}
