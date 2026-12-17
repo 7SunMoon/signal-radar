@@ -1,96 +1,104 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T10:05:40Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T03:03:03Z",
   "mode": "metadata",
   "stats": {
-    "discovered": 235,
+    "discovered": 234,
     "afterDeduplication": 232,
     "deepReviewed": 40,
     "recommended": 8
   },
   "articles": [
     {
-      "id": "50f353ef4be533",
-      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
-      "titleZh": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
-      "url": "https://www.qbitai.com/2026/12/517377.html",
-      "author": "量子位的朋友们",
-      "source": "量子位",
-      "publishedAt": "2026-12-15T09:41:45Z",
-      "discoveredAt": "2026-12-16T10:05:27Z",
-      "language": "zh-CN",
+      "id": "07fc61cf5d9f93",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "titleZh": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "author": "alfanick",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-16T15:19:06Z",
+      "discoveredAt": "2026-12-17T03:02:53Z",
+      "language": "en",
       "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
       "translationZh": "",
-      "translationStatus": "not-needed",
-      "sourceSnippet": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
       "keyIdeas": [
-        "核心信号围绕“阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“Opensky – Open-source alternative to OpenAI Skydive”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+        "Opensky – Open-source alternative to OpenAI Skyd",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.6,
+        "sourceCredibility": 4.4,
+        "novelty": 3.9,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 4.0
+      },
+      "finalScore": 86.4,
+      "preRankingScore": 79.83,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 444,
+        "comments": 117,
+        "hnUrl": "https://news.ycombinator.com/item?id=50920909"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 20,
+      "duplicateSources": []
+    },
+    {
+      "id": "5a63369f1e55dd",
+      "title": "李连杰，已经在用Seedance 2.6了！",
+      "titleZh": "李连杰，已经在用Seedance 2.6了！",
+      "url": "https://www.qbitai.com/2026/12/517567.html",
+      "author": "十三",
+      "source": "量子位",
+      "publishedAt": "2026-12-16T10:43:47Z",
+      "discoveredAt": "2026-12-17T03:02:54Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。用上了5年前的芯片",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "用上了5年前的芯片",
+      "keyIdeas": [
+        "核心信号围绕“李连杰，已经在用Seedance 2.6了！”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "李连杰，已经在用Seedance 2.6了！",
         "ai-news"
       ],
       "importantTerms": [],
       "scores": {
-        "eventImpact": 4.3,
-        "sourceCredibility": 4.1,
-        "novelty": 4.0,
-        "aiProductImpact": 4.5,
-        "personalRelevance": 4.3
-      },
-      "finalScore": 84.8,
-      "preRankingScore": 68.02,
-      "readingTier": "worth-reading",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 2,
-      "duplicateSources": []
-    },
-    {
-      "id": "83d20f241f305e",
-      "title": "给奇观降降温：关于 GPT-6.3 Astra和Skydive的13点冷思考",
-      "titleZh": "给奇观降降温：关于 GPT-6.3 Astra和Skydive的13点冷思考",
-      "url": "https://www.woshipm.com/evaluating/6511317.html",
-      "author": "卫夕",
-      "source": "人人都是产品经理",
-      "publishedAt": "2026-12-16T08:03:45Z",
-      "discoveredAt": "2026-12-16T10:05:27Z",
-      "language": "zh-CN",
-      "category": "product-insight",
-      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。GPT-6.3 Astra 和 Skydive 刷屏这两天，作者写了 13 条冷思考：3D 渲染和视觉理解拉出肉眼可见的代差，所以 3D 奇观传播快；但幻觉、额度账单和真实使用体验都值得泼冷水，现在拿它当工具尝鲜即可。 这两天的 AI 圈，像过年一样。 打开推特、即刻和微博，满屏都是关于 GPT-6.3 Astra 和 Skydive的震惊瘫坐。 我稍微聊点不一样的。 先叠个甲，我并不是非要破坏氛围，硬标新立异，常看卫夕文章的读者应该都晓得我还是讲逻辑滴。 这是我第一时间震惊瘫坐跑的视频 说实话，我开始也是震惊瘫坐瘫坐那一波滴。 但跑了更多的一些Case以及看了更多人的实际体感之后，还是觉得有必要聊一聊一些额外的想法。 以下是我的13条思考，我尽量每一条都有理有据—— 一、关于 GPT-6.3 Astra 1.",
-      "translationZh": "",
-      "translationStatus": "not-needed",
-      "sourceSnippet": "GPT-6.3 Astra 和 Skydive 刷屏这两天，作者写了 13 条冷思考：3D 渲染和视觉理解拉出肉眼可见的代差，所以 3D 奇观传播快；但幻觉、额度账单和真实使用体验都值得泼冷水，现在拿它当工具尝鲜即可。 这两天的 AI 圈，像过年一样。 打开推特、即刻和微博，满屏都是关于 GPT-6.3 Astra 和 Skydive的震惊瘫坐。 我稍微聊点不一样的。 先叠个甲，我并不是非要破坏氛围，硬标新立异，常看卫夕文章的读者应该都晓得我还是讲逻辑滴。 这是我第一时间震惊瘫坐跑的视频 说实话，我开始也是震惊瘫坐瘫坐那一波滴。 但跑了更多的一些Case以及看了更多人的实际体感之后，还是觉得有必要聊一聊一些额外的想法。 以下是我的13条思考，我尽量每一条都有理有据—— 一、关于 GPT-6.3 Astra 1. 为什么 3D奇观能刷屏？ GPT-6.3 Astra这次能引爆全网，原因简单粗暴：它在3D渲染和视觉理解上拉出了肉眼可见的代差，制造了牛逼的视觉奇观。 过去一年各家模型在榜单上的分数也在蹭蹭涨，但为什么没见这么多人高潮？ 答案是不同智能维度的进步，传播效率是存在差异滴。 后端代码在智能上的提升，只有一线啃屎山的工程师才有切肤体感，偏偏这群人忙着改PM的需求，很少有空来Twitter上吆喝。 但3D渲染不一样，你甩一段2分钟的渲染《三体》视频，是个人都要喊一声牛逼。 视觉奇观天然具备病毒式传播的基因。 从过往历史看，我们会发现，图像和视频模型更容易刷屏。 从GPTImage1.0的吉卜力，到Nanabana的信息图，再到Seedance。 甚至我认为Manus和Deepseek R1的传播，在一定程度上也受益于Manus当时特意做的任务操作过程回放以及R1显性外露的思维链。 这两者都可以称之为泛化的视觉奇观。 从这个意义上讲，麦克卢汉的那句“媒介即信息”的含金量还在上升。 所以，Astra 这次刷屏，更多的证明了它的出片率达到了新的高度，而非纯粹的综合智能水平。 2. 奇观和奇观也是有区别滴 人类天生爱看奇观，但奇观和奇观之间，也是有区别滴。 有些奇观能迅速落地，变成真金白银的生产力。 比如Seedance 2.0，先惊艳刷屏。 刷屏之后被无数短剧团队拿去干活了，核心是它精准切中了高频、刚需的商业视频生产痛点。 而另一些奇观，在收割完一波滔天流量和估值后，最终只能供在神坛上吃灰。 最典型的反面教材，正是 OpenAI 自家的Sora。 当年Sora横空出世，全网都在哀嚎影视行业要完，结果两年过去了，你去问问身边的影视从业者，有几个人真靠Sora 交过正经商业片？ 回到Astra身上，我们得思考：对于一个通用大模型而言，3D能力到底有多大的产值？ 它确实很碉，但仔细想一想，99%的职场人在日常工作中，一年到头都用不上一次3D建模。 有人说，你不能只盯着C",
-      "keyIdeas": [
-        "核心信号围绕“给奇观降降温：关于 GPT-6.3 Astra和Skydive的13点冷思考”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "给奇观降降温：关于 GPT-6.3 Astra和Skydive的13点冷思考",
-        "product-insight"
-      ],
-      "importantTerms": [],
-      "scores": {
-        "insightDensity": 4.3,
-        "argumentDepth": 3.8,
-        "evidenceQuality": 4.1,
-        "nonConsensusValue": 4.5,
-        "transferability": 4.1,
+        "eventImpact": 4.4,
+        "sourceCredibility": 4.5,
+        "novelty": 4.5,
+        "aiProductImpact": 3.6,
         "personalRelevance": 4.5
       },
-      "finalScore": 84.0,
-      "preRankingScore": 74.8,
+      "finalScore": 85.8,
+      "preRankingScore": 68.46,
       "readingTier": "worth-reading",
       "socialSignals": {},
       "contentAvailability": "full",
-      "estimatedReadingMinutes": 5,
+      "estimatedReadingMinutes": 6,
       "duplicateSources": []
     },
     {
@@ -101,7 +109,7 @@
       "author": "",
       "source": "Google DeepMind Blog",
       "publishedAt": "2026-12-15T09:55:26Z",
-      "discoveredAt": "2026-12-16T10:05:26Z",
+      "discoveredAt": "2026-12-17T03:02:52Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
@@ -132,7 +140,7 @@
         "personalRelevance": 4.1
       },
       "finalScore": 83.2,
-      "preRankingScore": 63.58,
+      "preRankingScore": 61.89,
       "readingTier": "worth-reading",
       "socialSignals": {},
       "contentAvailability": "full",
@@ -140,188 +148,56 @@
       "duplicateSources": []
     },
     {
-      "id": "4474ad40f1555c",
-      "title": "Dynamic Weird Machine Programming",
-      "titleZh": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "author": "",
-      "source": "OpenAI News",
-      "publishedAt": "2026-12-15T18:00:00Z",
-      "discoveredAt": "2026-12-16T10:05:26Z",
-      "language": "en",
-      "category": "ai-news",
-      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "id": "5ff56e8224f07d",
+      "title": "一年涨粉近50万，离开字节后她做了个AI版Pinterest",
+      "titleZh": "一年涨粉近50万，离开字节后她做了个AI版Pinterest",
+      "url": "https://www.woshipm.com/ai/6511746.html",
+      "author": "虾蛄AI",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-17T02:17:45Z",
+      "discoveredAt": "2026-12-17T03:02:54Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。想用 AI 做个网页，找参考图有时比做网页还费时间。前字节员工张咋啦和团队做了 Pomelo，把「对着图解释要什么风格」变成像逛 Pinterest 一样的选择题：勾选每张图里想参考的部分即可。一年涨粉近 50 万，她看中了什么产品机会？ 想用AI做个精美的网页，有时候会发现找参考图远比做网页还费时间。 体验过几款搭建工具的应该都有类似的感受，明明用的是不同的模型，只要没指定设计风格，最后生成的几个网页看着都像是同一家的产品。 小编以往的做法一般会找几个自己喜欢的网站，截个图发给AI；做PPT或者海报时，也会去Pinterest逛一圈，找找设计灵感。 不过，一张参考图里能用得着的可能只有一小部分。 做旅行攻略时，相中了某张电影海报的配色，排版又想参考一本旅行杂志，两张图片一起发过去，还得挨个和AI解释一下。 最",
       "translationZh": "",
-      "translationStatus": "pending",
-      "sourceSnippet": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "想用 AI 做个网页，找参考图有时比做网页还费时间。前字节员工张咋啦和团队做了 Pomelo，把「对着图解释要什么风格」变成像逛 Pinterest 一样的选择题：勾选每张图里想参考的部分即可。一年涨粉近 50 万，她看中了什么产品机会？ 想用AI做个精美的网页，有时候会发现找参考图远比做网页还费时间。 体验过几款搭建工具的应该都有类似的感受，明明用的是不同的模型，只要没指定设计风格，最后生成的几个网页看着都像是同一家的产品。 小编以往的做法一般会找几个自己喜欢的网站，截个图发给AI；做PPT或者海报时，也会去Pinterest逛一圈，找找设计灵感。 不过，一张参考图里能用得着的可能只有一小部分。 做旅行攻略时，相中了某张电影海报的配色，排版又想参考一本旅行杂志，两张图片一起发过去，还得挨个和AI解释一下。 最近小编体验了一款Pomelo的AI设计工具，它把这一步做成了选择题。 输入想做的内容，Pomelo会先推荐一批相关的设计作品。用户可以像逛Pinterest一样挑选图片，每张图具体想参考哪里，直接勾选就行。 在Pomelo团队里有一位大家可能比较熟悉的AI博主张咋啦。今年10月，她离开了工作七年半的字节跳动，加入了一家AI创业公司。 前两天，她刚用Pomelo给自己做了一份2026年度总结，点进网页就能看到一排珠宝挂件，每个挂件对应一项年度回顾。 点击小房子，可以了解她今年生活里的一些变化，选中旁边的几本书，就会进入她的年度书单。 临近年底，各家App的年度报告也该陆续出来了。 要是想把自己这一年去过的地方和拍过的照片整理一下，也可以试试看做一份类似的互动网页。 进入Pomelo，首页就能看到其他用户收藏的设计作品，按照个人网站、演示文稿、活动邀请函等用途做了分类。 喜欢其中某张图片的话，可以添加为参考图，再补充自己想做的内容。 也可以先在对话框里输入想法，或者直接拖一份PPT、PDF文件进来。想重新设计个人网站的，还可以把原来的网址发给它。 小编这次的提示词很简单：做一份2026年杭州美食日记，里面有龙井茶、莲藕汤和面条，点击对应的图片就能展开品尝笔记。 点击Pick references之后，页面一次性给出了30多张参考图。 里面有不少中式美食海报，想试试水墨画的风格，也有相应的图片可以参考。 这里的搜索框可以继续用自然语言描述自己喜欢的风格。找到一张比较满意的图片，点击More like this，就能接着浏览和它相似的作品。 翻了几页，感觉还真有点逛Pinterest的意思。每张图片下方都标注了收藏它的用户和所属的画板，顺着点进去，经常能找到一整组同类型的海报。 和Pinterest稍有不同的是，Pomelo给每张参考图都配了一组可以勾选的标签。 小编选中的这张海鲜火锅插画，配色、布局、纹理和图像风格都可以分开选。 换成旁边一张带有大段文字的面",
       "keyIdeas": [
-        "核心信号围绕“Dynamic Weird Machine Programming”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“一年涨粉近50万，离开字节后她做了个AI版Pinterest”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "Dynamic Weird Machine Programming",
-        "ai-news"
+        "一年涨粉近50万，离开字节后她做了个AI版Pinterest",
+        "product-insight"
       ],
-      "importantTerms": [
-        {
-          "term": "signal",
-          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
-        }
-      ],
+      "importantTerms": [],
       "scores": {
-        "eventImpact": 3.6,
-        "sourceCredibility": 4.1,
-        "novelty": 4.5,
-        "aiProductImpact": 4.1,
-        "personalRelevance": 4.2
-      },
-      "finalScore": 80.8,
-      "preRankingScore": 66.1,
-      "readingTier": "worth-reading",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 15,
-      "duplicateSources": []
-    },
-    {
-      "id": "3234257a61f6ad",
-      "title": "The judgement bubble",
-      "titleZh": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "author": "",
-      "source": "OpenAI News",
-      "publishedAt": "2026-12-15T18:00:00Z",
-      "discoveredAt": "2026-12-16T10:05:26Z",
-      "language": "en",
-      "category": "ai-news",
-      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
-      "translationZh": "",
-      "translationStatus": "pending",
-      "sourceSnippet": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "keyIdeas": [
-        "核心信号围绕“The judgement bubble”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "The judgement bubble",
-        "ai-news"
-      ],
-      "importantTerms": [
-        {
-          "term": "signal",
-          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
-        }
-      ],
-      "scores": {
-        "eventImpact": 3.9,
-        "sourceCredibility": 4.3,
-        "novelty": 4.3,
-        "aiProductImpact": 3.6,
+        "insightDensity": 4.5,
+        "argumentDepth": 4.3,
+        "evidenceQuality": 3.7,
+        "nonConsensusValue": 4.4,
+        "transferability": 3.9,
         "personalRelevance": 3.9
       },
-      "finalScore": 80.0,
-      "preRankingScore": 65.78,
+      "finalScore": 82.9,
+      "preRankingScore": 74.92,
       "readingTier": "worth-reading",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 17,
-      "duplicateSources": []
-    },
-    {
-      "id": "4003730d8f910a",
-      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
-      "titleZh": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
-      "url": "https://www.qbitai.com/2026/12/517454.html",
-      "author": "十三",
-      "source": "量子位",
-      "publishedAt": "2026-12-15T13:06:02Z",
-      "discoveredAt": "2026-12-16T10:05:27Z",
-      "language": "zh-CN",
-      "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。商汤SenseNova 6.9 Flash",
-      "translationZh": "",
-      "translationStatus": "not-needed",
-      "sourceSnippet": "商汤SenseNova 6.9 Flash",
-      "keyIdeas": [
-        "核心信号围绕“国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
-        "ai-news"
-      ],
-      "importantTerms": [],
-      "scores": {
-        "eventImpact": 4.4,
-        "sourceCredibility": 4.0,
-        "novelty": 4.1,
-        "aiProductImpact": 3.9,
-        "personalRelevance": 4.3
-      },
-      "finalScore": 83.0,
-      "preRankingScore": 68.11,
-      "readingTier": "signal",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 5,
-      "duplicateSources": []
-    },
-    {
-      "id": "09910f55c7f5d3",
-      "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
-      "titleZh": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
-      "url": "https://www.qbitai.com/2026/12/517336.html",
-      "author": "量子位的朋友们",
-      "source": "量子位",
-      "publishedAt": "2026-12-15T08:30:13Z",
-      "discoveredAt": "2026-12-16T10:05:27Z",
-      "language": "zh-CN",
-      "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。真机闭环决策迈入亚秒级",
-      "translationZh": "",
-      "translationStatus": "not-needed",
-      "sourceSnippet": "真机闭环决策迈入亚秒级",
-      "keyIdeas": [
-        "核心信号围绕“正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
-        "ai-news"
-      ],
-      "importantTerms": [],
-      "scores": {
-        "eventImpact": 3.6,
-        "sourceCredibility": 4.3,
-        "novelty": 4.3,
-        "aiProductImpact": 3.6,
-        "personalRelevance": 4.5
-      },
-      "finalScore": 79.4,
-      "preRankingScore": 67.55,
-      "readingTier": "signal",
       "socialSignals": {},
       "contentAvailability": "full",
       "estimatedReadingMinutes": 3,
       "duplicateSources": []
     },
     {
-      "id": "8929de08e238cd",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "titleZh": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "author": "jo3_l",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-15T16:19:24Z",
-      "discoveredAt": "2026-12-16T10:05:27Z",
+      "id": "19e31c1d63ba9b",
+      "title": "Hugging Face Memo Series",
+      "titleZh": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "author": "",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-12-16T12:20:44Z",
+      "discoveredAt": "2026-12-17T03:02:52Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
@@ -329,13 +205,100 @@
       "translationStatus": "pending",
       "sourceSnippet": "",
       "keyIdeas": [
-        "核心信号围绕“The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“Hugging Face Memo Series”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "The Anthropic and OpenAI SDKs blew up my Go bina",
+        "Hugging Face Memo Series",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.4,
+        "sourceCredibility": 3.7,
+        "novelty": 4.4,
+        "aiProductImpact": 3.9,
+        "personalRelevance": 4.0
+      },
+      "finalScore": 82.4,
+      "preRankingScore": 64.53,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 8,
+      "duplicateSources": []
+    },
+    {
+      "id": "8e5e5fdfd5adc9",
+      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+      "titleZh": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+      "url": "https://www.qbitai.com/2026/12/517585.html",
+      "author": "思邈",
+      "source": "量子位",
+      "publishedAt": "2026-12-16T10:42:32Z",
+      "discoveredAt": "2026-12-17T03:02:54Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。早4个月的RabbitVis：能拆122层，还省一半钱",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "早4个月的RabbitVis：能拆122层，还省一半钱",
+      "keyIdeas": [
+        "核心信号围绕“花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.1,
+        "sourceCredibility": 4.5,
+        "novelty": 3.5,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 3.7
+      },
+      "finalScore": 81.6,
+      "preRankingScore": 68.64,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 5,
+      "duplicateSources": []
+    },
+    {
+      "id": "f258e33b5eb5e3",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "titleZh": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "author": "",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "discoveredAt": "2026-12-17T03:02:52Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“tokenizers v1.0.0: Faster. Correct. Everywhere.”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "tokenizers v1.0.0: Faster. Correct. Everywhere.",
         "ai-news"
       ],
       "importantTerms": [
@@ -346,21 +309,58 @@
       ],
       "scores": {
         "eventImpact": 3.9,
-        "sourceCredibility": 4.2,
-        "novelty": 4.3,
+        "sourceCredibility": 4.4,
+        "novelty": 4.4,
         "aiProductImpact": 3.5,
-        "personalRelevance": 3.9
+        "personalRelevance": 4.0
       },
-      "finalScore": 79.2,
-      "preRankingScore": 76.09,
+      "finalScore": 80.6,
+      "preRankingScore": 63.3,
       "readingTier": "signal",
-      "socialSignals": {
-        "points": 220,
-        "comments": 116,
-        "hnUrl": "https://news.ycombinator.com/item?id=50906767"
-      },
+      "socialSignals": {},
       "contentAvailability": "full",
-      "estimatedReadingMinutes": 6,
+      "estimatedReadingMinutes": 22,
+      "duplicateSources": []
+    },
+    {
+      "id": "1f6938fe0d0fc8",
+      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+      "titleZh": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+      "url": "https://www.qbitai.com/2026/12/517527.html",
+      "author": "量子位的朋友们",
+      "source": "量子位",
+      "publishedAt": "2026-12-16T07:17:20Z",
+      "discoveredAt": "2026-12-17T03:02:54Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。多场景交互AI硬件解决方案发布",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "多场景交互AI硬件解决方案发布",
+      "keyIdeas": [
+        "核心信号围绕“华为云携手任意门、元汐发布多场景交互AI硬件解决方案”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 3.6,
+        "sourceCredibility": 4.5,
+        "novelty": 3.6,
+        "aiProductImpact": 3.8,
+        "personalRelevance": 4.3
+      },
+      "finalScore": 77.8,
+      "preRankingScore": 68.17,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
       "duplicateSources": []
     }
   ],
