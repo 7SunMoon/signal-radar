@@ -1,0 +1,368 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T01:57:48Z",
+  "mode": "metadata",
+  "stats": {
+    "discovered": 234,
+    "afterDeduplication": 232,
+    "deepReviewed": 40,
+    "recommended": 8
+  },
+  "articles": [
+    {
+      "id": "117e77df9afb3f",
+      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "titleZh": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "url": "https://www.qbitai.com/2026/12/517829.html",
+      "author": "思邈",
+      "source": "量子位",
+      "publishedAt": "2026-12-17T11:50:19Z",
+      "discoveredAt": "2026-12-18T01:57:36Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。跨本体跨任务零样本泛化",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "跨本体跨任务零样本泛化",
+      "keyIdeas": [
+        "核心信号围绕“推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.4,
+        "sourceCredibility": 4.1,
+        "novelty": 4.3,
+        "aiProductImpact": 4.5,
+        "personalRelevance": 4.0
+      },
+      "finalScore": 86.0,
+      "preRankingScore": 68.7,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 8,
+      "duplicateSources": []
+    },
+    {
+      "id": "0463ec505b0e2c",
+      "title": "a16z最新AI投资观点：2027年看硬件降本、实验室数据与企业安全",
+      "titleZh": "a16z最新AI投资观点：2027年看硬件降本、实验室数据与企业安全",
+      "url": "https://www.woshipm.com/ai/6511973.html",
+      "author": "有新Newin",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-17T06:25:21Z",
+      "discoveredAt": "2026-12-18T01:57:37Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。a16z 11 位投资人集体复盘 2027 年的 AI 机会：硬件设计制造与降本、科研建模、生物计算与企业安全，也点出从屏幕里看着不错到能在物理世界造出来之间那道真实的差距。 “要支配自然，就必须服从自然。”——弗朗西斯·培根，《新工具》 2026 年 12 月 16 日，a16z 发布年度前瞻播客《Where 11 a16z Investors See the Biggest Opportunities in AI》，集中梳理旗下 11 位投资人看好的 2027 年 AI 重点方向。节目涵盖硬件设计制造与降本、科研建模与软件演进、生物计算、医疗机器人以及企业安全等方向。 几位投资人抛出了贯穿全期的判断。凡是能完全用数字定义的任务，模型都会非常擅长，但从屏幕上看起来不错，到能在物理现实世界里造出来，中间仍有一点",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "a16z 11 位投资人集体复盘 2027 年的 AI 机会：硬件设计制造与降本、科研建模、生物计算与企业安全，也点出从屏幕里看着不错到能在物理世界造出来之间那道真实的差距。 “要支配自然，就必须服从自然。”——弗朗西斯·培根，《新工具》 2026 年 12 月 16 日，a16z 发布年度前瞻播客《Where 11 a16z Investors See the Biggest Opportunities in AI》，集中梳理旗下 11 位投资人看好的 2027 年 AI 重点方向。节目涵盖硬件设计制造与降本、科研建模与软件演进、生物计算、医疗机器人以及企业安全等方向。 几位投资人抛出了贯穿全期的判断。凡是能完全用数字定义的任务，模型都会非常擅长，但从屏幕上看起来不错，到能在物理现实世界里造出来，中间仍有一点差距。与此同时，AI 正在向科研实验、企业业务流程、生命科学、临床医疗和系统安全等方向渗透。 硬件工程与制造闭环 要让硬件更容易设计、更便宜地生产，目前仍有一道现实门槛。曾有测试尝试让模型设计一款带小屏幕的桌面交互时钟，结果模型把橡胶圈装在了不存在的位置，几何结构也彼此重叠，水准还停留在 CAD 初学者阶段。即便 Astra 等工具生成的 3D 设计图在电脑里看起来非常惊艳，也不代表它们就能被制造出来。 从屏幕效果到物理现实世界的差距，催生了超级硬件工程这一方向。能够将 AI 设计与物理世界的制造、测试及反复迭代连成闭环的公司，预计将迎来明显进展。 被投公司 Diode 就是打通数字到物理桥梁的典型例子。定义一块电路板、凑齐元器件并给出可行设计相对简单，模型在这类完全可数字化定义的任务上会越来越强，但这依然不代表电路板一定能造出来，也不代表合作的晶圆厂或组装厂能顺利生产并正常工作。 Diode 把设计、制造、测试到迭代的全套闭环掌握在自己手里，因此能极快地运转迭代周期，在数字工具日益强大的情况下维持优势。 同样的制造闭环思路，也体现在被投公司 Etched 的做法上。Etched 在加州建了一条 24 小时运转的完整测试产线，让工程师直接坐在产线旁边，而不是把相关工作全部交给亚洲代工厂。借此他们能实时把控良率、极速测试，把流片后的验证周期缩短数月，更快交付芯片并摸索可制造性的边界。 极致降本与历史档案 除了制造闭环，大幅压低硬件制造成本的万物降本同样是关键方向。SpaceX 是将降本执行到位的例子，星链 Starlink 终端早期制造成本可能在 3,000 美元左右，但目标是压低至 500 美元并走进更多消费者手中。 所谓降本，就是摊开物料清单与硬件全成本，逐行审视并质疑每一项需求和每一个零件。思考哪些部件可以取消、哪些材料可以替换、哪些环节适合定制，从目标价格倒推回去逐行核算。 AI 也能在仿真环节提供助力。做定制芯片原本门槛很高，如果能训练出理解量",
+      "keyIdeas": [
+        "核心信号围绕“a16z最新AI投资观点：2027年看硬件降本、实验室数据与企业安全”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "a16z最新AI投资观点：2027年看硬件降本、实验室数据与企业安全",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 4.5,
+        "argumentDepth": 4.1,
+        "evidenceQuality": 4.0,
+        "nonConsensusValue": 4.2,
+        "transferability": 4.3,
+        "personalRelevance": 4.5
+      },
+      "finalScore": 85.4,
+      "preRankingScore": 73.05,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 5,
+      "duplicateSources": []
+    },
+    {
+      "id": "f4110be563fa6a",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "titleZh": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "author": "",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-12-17T17:52:43Z",
+      "discoveredAt": "2026-12-18T01:57:34Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Granite Switch 4.1.2: Augmenting Frontier Models",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.0,
+        "sourceCredibility": 4.0,
+        "novelty": 4.5,
+        "aiProductImpact": 4.3,
+        "personalRelevance": 4.0
+      },
+      "finalScore": 83.2,
+      "preRankingScore": 65.19,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 7,
+      "duplicateSources": []
+    },
+    {
+      "id": "19e31c1d63ba9b",
+      "title": "Hugging Face Memo Series",
+      "titleZh": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "author": "",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-12-16T12:20:44Z",
+      "discoveredAt": "2026-12-18T01:57:34Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Hugging Face Memo Series”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Hugging Face Memo Series",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.4,
+        "sourceCredibility": 3.7,
+        "novelty": 4.4,
+        "aiProductImpact": 3.9,
+        "personalRelevance": 4.0
+      },
+      "finalScore": 82.4,
+      "preRankingScore": 62.24,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 8,
+      "duplicateSources": []
+    },
+    {
+      "id": "5810c468e36024",
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "titleZh": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "url": "https://whiteboard.build/",
+      "author": "sidharthkmenon",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-17T19:35:30Z",
+      "discoveredAt": "2026-12-18T01:57:35Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1]. Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it's quite a visual tool, our website has a bunch of examples you can peruse: https://whiteboard.build . We built Whiteboard for ourselves. Despite using AI coding and code review tools, like CodeRabbit or Greptile, we still found it difficult to pass Mitchell Hashimoto's \"whiteboard test\": could you sit down, whiteboard out your system, and defend its design decisions [2]? To solve this problem, we previously built an open-source desktop app [3] to help developers understand their AI-generated code. We discovered that a lot of folks were using it to understand their coworker's changes instead, including changes from less technical teammates like FDEs and PMs. So we rebuilt Whiteboard as a multiplayer tool in the cloud. Instead of a vanilla 'git push', your agent uses the whiteboard CLI or MCP to push up agent traces and v",
+      "keyIdeas": [
+        "核心信号围绕“Show HN: Whiteboard (YC W26) – code review for the 10k-line PR”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Show HN: Whiteboard (YC W26) – code review for t",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.0,
+        "sourceCredibility": 4.3,
+        "novelty": 4.2,
+        "aiProductImpact": 3.9,
+        "personalRelevance": 3.9
+      },
+      "finalScore": 81.4,
+      "preRankingScore": 76.3,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 30,
+        "comments": 13,
+        "hnUrl": "https://news.ycombinator.com/item?id=50941287"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
+      "id": "3d57441a6211fb",
+      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "titleZh": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "url": "https://www.qbitai.com/2026/12/517805.html",
+      "author": "思邈",
+      "source": "量子位",
+      "publishedAt": "2026-12-17T10:54:26Z",
+      "discoveredAt": "2026-12-18T01:57:36Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。国产算力生态迎来新变量",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "国产算力生态迎来新变量",
+      "keyIdeas": [
+        "核心信号围绕“DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 4.4,
+        "novelty": 4.5,
+        "aiProductImpact": 3.4,
+        "personalRelevance": 3.6
+      },
+      "finalScore": 82.2,
+      "preRankingScore": 68.6,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 5,
+      "duplicateSources": []
+    },
+    {
+      "id": "757e7b3e0a7d76",
+      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+      "titleZh": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+      "url": "https://www.qbitai.com/2026/12/517821.html",
+      "author": "思邈",
+      "source": "量子位",
+      "publishedAt": "2026-12-17T11:48:44Z",
+      "discoveredAt": "2026-12-18T01:57:36Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。24小时AI自主科研系统，完全开源",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "24小时AI自主科研系统，完全开源",
+      "keyIdeas": [
+        "核心信号围绕“还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.2,
+        "sourceCredibility": 4.5,
+        "novelty": 3.5,
+        "aiProductImpact": 4.1,
+        "personalRelevance": 3.9
+      },
+      "finalScore": 81.4,
+      "preRankingScore": 68.76,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 4,
+      "duplicateSources": []
+    },
+    {
+      "id": "3bf7f4bcfffbb2",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "titleZh": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "author": "",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "discoveredAt": "2026-12-18T01:57:34Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "keyIdeas": [
+        "核心信号围绕“PerfectTed is making AI everyone’s advantage”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "PerfectTed is making AI everyone’s advantage",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.0,
+        "sourceCredibility": 4.3,
+        "novelty": 4.3,
+        "aiProductImpact": 3.8,
+        "personalRelevance": 3.8
+      },
+      "finalScore": 81.2,
+      "preRankingScore": 64.96,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 7,
+      "duplicateSources": []
+    }
+  ],
+  "errors": []
+}
