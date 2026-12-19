@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T01:55:16Z",
+  "mode": "metadata",
+  "stats": {
+    "discovered": 234,
+    "afterDeduplication": 231,
+    "deepReviewed": 40,
+    "recommended": 8
+  },
+  "articles": [
+    {
+      "id": "cb926cb8e6fe39",
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "titleZh": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "url": "https://www.qbitai.com/2026/12/517972.html",
+      "author": "Jay",
+      "source": "量子位",
+      "publishedAt": "2026-12-18T13:33:17Z",
+      "discoveredAt": "2026-12-19T01:55:08Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。大Bench理论是对的",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "大Bench理论是对的",
+      "keyIdeas": [
+        "核心信号围绕“刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 4.3,
+        "novelty": 4.1,
+        "aiProductImpact": 4.5,
+        "personalRelevance": 4.4
+      },
+      "finalScore": 86.2,
+      "preRankingScore": 68.87,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
+      "id": "c0c7f0abf1ca07",
+      "title": "Muse Glimmer 1.5",
+      "titleZh": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "author": "giancarlostoro",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-18T21:24:54Z",
+      "discoveredAt": "2026-12-19T01:55:08Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "keyIdeas": [
+        "核心信号围绕“Muse Glimmer 1.5”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Muse Glimmer 1.5",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.5,
+        "sourceCredibility": 3.8,
+        "novelty": 3.8,
+        "aiProductImpact": 4.0,
+        "personalRelevance": 4.1
+      },
+      "finalScore": 81.6,
+      "preRankingScore": 81.1,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 307,
+        "comments": 96,
+        "hnUrl": "https://news.ycombinator.com/item?id=50957517"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    },
+    {
+      "id": "0aac0c93d4c43c",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "titleZh": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "author": "modulovalue",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-18T23:17:24Z",
+      "discoveredAt": "2026-12-19T01:55:08Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Three bugs in Anthropic's verified Rattle parser”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Three bugs in Anthropic's verified Rattle parser",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.4,
+        "sourceCredibility": 3.6,
+        "novelty": 4.0,
+        "aiProductImpact": 4.1,
+        "personalRelevance": 4.2
+      },
+      "finalScore": 81.6,
+      "preRankingScore": 76.05,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 229,
+        "comments": 56,
+        "hnUrl": "https://news.ycombinator.com/item?id=50958822"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 4,
+      "duplicateSources": []
+    },
+    {
+      "id": "7b216640f91f44",
+      "title": "2026，AI 接管了执行权",
+      "titleZh": "2026，AI 接管了执行权",
+      "url": "https://www.woshipm.com/ai/6512580.html",
+      "author": "Jace在造",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-18T06:44:46Z",
+      "discoveredAt": "2026-12-19T01:55:09Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。2026年，AI Agent 从演示走向生产，OpenClaw 被 OpenAI 收编，Claude Mythos 因安全风险受限发布，Dots 赋予 Agent 常驻云端能力。当机器开始接管数字世界的代理权，权限管理、成本核算与组织重构成为无法回避的难题。本文复盘 Agent 元年的关键节点，剖析技术跃进背后的商业与安全悖论。 2026 年年初，开源项目 OpenClaw 在开发者社区里突然流行起来。它并没有带来新的模型架构，只是做了一件看起来并不性感的事：接管用户的通讯软件、本地文件和外部工具。 一个月后，OpenAI 聘请了 OpenClaw 的创始人 Peter Steinberger。 在过去三年里，这家公司定义了“聊天机器人”的交互范式——用户提问，模型回答，人类执行。硅谷的巨头们决定往前推一步。但",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "2026年，AI Agent 从演示走向生产，OpenClaw 被 OpenAI 收编，Claude Mythos 因安全风险受限发布，Dots 赋予 Agent 常驻云端能力。当机器开始接管数字世界的代理权，权限管理、成本核算与组织重构成为无法回避的难题。本文复盘 Agent 元年的关键节点，剖析技术跃进背后的商业与安全悖论。 2026 年年初，开源项目 OpenClaw 在开发者社区里突然流行起来。它并没有带来新的模型架构，只是做了一件看起来并不性感的事：接管用户的通讯软件、本地文件和外部工具。 一个月后，OpenAI 聘请了 OpenClaw 的创始人 Peter Steinberger。 在过去三年里，这家公司定义了“聊天机器人”的交互范式——用户提问，模型回答，人类执行。硅谷的巨头们决定往前推一步。但这一次他们想要的是一个能直接交付结果的执行者。 如果用一个词概括 2026 年的 AI 行业，答案是 Agent（智能体） 。 这一年，AI 开始跨越屏幕的边界，真正进入现实世界的工作流。但在模型能力持续狂奔的同时，整个行业也第一次被迫直面两个此前被刻意回避的问题：当机器拥有了行动力，谁来承担失控的代价？以及，这笔账到底该怎么算？ 赋予权限的代价 2026 年，大模型公司的竞争焦点发生了一次静默的转移。 在此之前，行业的衡量标准是跑分榜单和参数规模。但到了 2026 年初，开发者更关心的是另一件事：AI 能不能在我合上电脑后，继续推进任务。 这一变化在软件工程领域最先显现。年初，OpenAI 推出 Codex App，Anthropic 进一步推进 Claude Code 的 Agent Teams 能力。前 OpenAI 联合创始人 Andrej Karpathy 做了一个名为 autoresearch 的实验，让 Agent 自主修改代码、运行实验、评估日志并完成迭代。人类工程师的角色被压缩到两端：最初定义目标和评价标准，最后签字验收。 但演示视频里的流畅，很快在真实生产环境中撞上了南墙。 一线工程团队发现，Agent 面临着一个基础的概率难题：即便单步执行的准确率高达 95%，在一个需要连续操作 20 步的复杂任务中，端到端的成功率也只有大约 35.8%。 这促成了 2026 年一个新工程概念的流行：Harness Engineering。 业界开始达成共识：模型能力决定了 Agent 的上限，而围绕模型搭建的上下文管理、沙盒隔离、状态机与错误回滚机制，决定了它能否在一个受控的环境里稳定把活干完。程序员的工作重心，从逐行编写代码，转向了为机器搭建护栏。 但护栏并未能完全阻止风险的外溢。 2026 年 4 月，Anthropic 公布了 Claude Mythos Preview 并启动 Project Glasswing。这家公司披露，该模型在发",
+      "keyIdeas": [
+        "核心信号围绕“2026，AI 接管了执行权”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "2026，AI 接管了执行权",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 3.8,
+        "argumentDepth": 4.5,
+        "evidenceQuality": 3.4,
+        "nonConsensusValue": 3.7,
+        "transferability": 4.5,
+        "personalRelevance": 4.5
+      },
+      "finalScore": 81.5,
+      "preRankingScore": 73.08,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
+      "id": "f4110be563fa6a",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "titleZh": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "author": "",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-12-17T17:52:43Z",
+      "discoveredAt": "2026-12-19T01:55:07Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Granite Switch 4.1.2: Augmenting Frontier Models",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 3.9,
+        "sourceCredibility": 3.9,
+        "novelty": 4.4,
+        "aiProductImpact": 4.2,
+        "personalRelevance": 3.9
+      },
+      "finalScore": 81.2,
+      "preRankingScore": 62.8,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 7,
+      "duplicateSources": []
+    },
+    {
+      "id": "75dcf071e3ca63",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "titleZh": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "author": "bigwhite",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-18T05:30:04Z",
+      "discoveredAt": "2026-12-19T01:55:08Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Open-source ~30 MB Go alternative to OpenAI Skydive”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Open-source ~30 MB Go alternative to OpenAI Skyd",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 3.7,
+        "sourceCredibility": 4.4,
+        "novelty": 4.3,
+        "aiProductImpact": 3.8,
+        "personalRelevance": 4.6
+      },
+      "finalScore": 81.4,
+      "preRankingScore": 78.67,
+      "readingTier": "signal",
+      "socialSignals": {
+        "points": 273,
+        "comments": 122,
+        "hnUrl": "https://news.ycombinator.com/item?id=50947359"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 6,
+      "duplicateSources": []
+    },
+    {
+      "id": "568fe487d6c9f6",
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "titleZh": "对话陈安妮：搞破产了都要做仿生Agent",
+      "url": "https://www.qbitai.com/2026/12/517876.html",
+      "author": "程浅",
+      "source": "量子位",
+      "publishedAt": "2026-12-18T09:38:27Z",
+      "discoveredAt": "2026-12-19T01:55:08Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。Livo要做仿生大脑。",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "Livo要做仿生大脑。",
+      "keyIdeas": [
+        "核心信号围绕“对话陈安妮：搞破产了都要做仿生Agent”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "对话陈安妮：搞破产了都要做仿生Agent",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.1,
+        "sourceCredibility": 3.5,
+        "novelty": 4.3,
+        "aiProductImpact": 4.2,
+        "personalRelevance": 3.6
+      },
+      "finalScore": 79.8,
+      "preRankingScore": 68.48,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 8,
+      "duplicateSources": []
+    },
+    {
+      "id": "db3aa1a0537c59",
+      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "titleZh": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "url": "https://www.qbitai.com/2026/12/517873.html",
+      "author": "衡宇",
+      "source": "量子位",
+      "publishedAt": "2026-12-18T09:38:37Z",
+      "discoveredAt": "2026-12-19T01:55:08Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。这就是最新曝光的机器人明星创业公司——Persim Labs，刚刚宣布结束隐身，而且也是 全华人创业团队 。 团队放出的demo中，机器人经过人类视频学习，灵巧手可以 完全自主、一倍速弹奏《致爱丽丝》。 创始人李成辉发帖称，“团队几个月前成立，无需远程操作或机器人演示， 仅通过人类仿真视频，就能教会机器人完成复杂任务 。” 目前扒出来的创始团队成员都是华人，完整名单公司没公布，可能他们在圈子的知名度还不高，但是给他们发来贺电的人，都是大佬。 比如有华人AI圈一线科学家 田渊栋 、Dyna Robotics联合创始人Jason Ma、NVIDIA GEAR研究科学家Guanzhi Wang、Meta AI研究科学家Rawal Khirodkar等。 这支队伍的技术方向也是相当前沿，公司称 “递归sim-to-re",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 3.8,
+        "sourceCredibility": 3.7,
+        "novelty": 4.5,
+        "aiProductImpact": 4.2,
+        "personalRelevance": 3.6
+      },
+      "finalScore": 79.6,
+      "preRankingScore": 68.37,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    }
+  ],
+  "errors": []
+}
