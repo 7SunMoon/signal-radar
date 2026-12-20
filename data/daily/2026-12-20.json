@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T01:43:14Z",
+  "mode": "metadata",
+  "stats": {
+    "discovered": 235,
+    "afterDeduplication": 233,
+    "deepReviewed": 40,
+    "recommended": 8
+  },
+  "articles": [
+    {
+      "id": "6266b9df85f204",
+      "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+      "titleZh": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+      "url": "https://www.qbitai.com/2026/12/517995.html",
+      "author": "Jay",
+      "source": "量子位",
+      "publishedAt": "2026-12-19T00:44:48Z",
+      "discoveredAt": "2026-12-20T01:42:42Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。未来数学论文的价值更多体现在叙事上",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "未来数学论文的价值更多体现在叙事上",
+      "keyIdeas": [
+        "核心信号围绕“菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.5,
+        "sourceCredibility": 4.0,
+        "novelty": 4.3,
+        "aiProductImpact": 4.2,
+        "personalRelevance": 4.5
+      },
+      "finalScore": 86.0,
+      "preRankingScore": 67.67,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 11,
+      "duplicateSources": []
+    },
+    {
+      "id": "dbac23fc743de9",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "titleZh": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "author": "f6v",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-19T18:29:30Z",
+      "discoveredAt": "2026-12-20T01:42:42Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool. What's surprising is that Fable 5.2 continues to work (for now). There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time. tl;dr Opus 5.5 refuses t",
+      "keyIdeas": [
+        "核心信号围绕“Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Tell HN: Opus 5.5 refuses to work on any “biolog",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.7,
+        "sourceCredibility": 3.6,
+        "novelty": 4.6,
+        "aiProductImpact": 4.0,
+        "personalRelevance": 4.3
+      },
+      "finalScore": 85.6,
+      "preRankingScore": 92.28,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 1063,
+        "comments": 356,
+        "hnUrl": "https://news.ycombinator.com/item?id=50968353"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 22,
+      "duplicateSources": []
+    },
+    {
+      "id": "e7e93725e8b8b9",
+      "title": "Linux in the Land of LLMs [video]",
+      "titleZh": "Linux in the Land of LLMs [video]",
+      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+      "author": "Betelbuddy",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-19T16:08:32Z",
+      "discoveredAt": "2026-12-20T01:42:42Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Linux in the Land of LLMs [video]”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Linux in the Land of LLMs [video]",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.2,
+        "sourceCredibility": 3.8,
+        "novelty": 4.1,
+        "aiProductImpact": 4.5,
+        "personalRelevance": 4.4
+      },
+      "finalScore": 83.6,
+      "preRankingScore": 65.28,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 60,
+        "comments": 7,
+        "hnUrl": "https://news.ycombinator.com/item?id=50966500"
+      },
+      "contentAvailability": "partial",
+      "estimatedReadingMinutes": null,
+      "duplicateSources": []
+    },
+    {
+      "id": "2ce14eebfd55aa",
+      "title": "腾讯版 Claude Code 正式更名 WorkBuddy Code（附实测）",
+      "titleZh": "腾讯版 Claude Code 正式更名 WorkBuddy Code（附实测）",
+      "url": "https://www.woshipm.com/ai/6513096.html",
+      "author": "苍何",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-19T07:58:02Z",
+      "discoveredAt": "2026-12-20T01:42:42Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。腾讯的CodeBuddy更名为WorkBuddy Code。作者是最早一批体验者：去年5月它还是装在IDE里的插件，8月长成AI IDE；Claude Code火起来，又推出命令行版。从代码补全、Vibe Coding到Agent，一年多四次变形。 最近看到腾讯的 CodeBuddy 正式更名为 WorkBuddy Code 了。 说实话，看到这个消息还挺感慨的。 我应该算是国内最早一批体验 CodeBuddy 的用户了，早在去年 5 月，我就写过一篇关于 CodeBuddy 的实测文章。 那个时候的 CodeBuddy 还只是一个需要安装在 IDE 里面的 AI 编程插件。 到了去年 8 月份，腾讯又推出了自己的 AI IDE，我也第一时间给大家出了个保姆级教程。 紧接着，Claude Code 火了，腾讯也",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "腾讯的CodeBuddy更名为WorkBuddy Code。作者是最早一批体验者：去年5月它还是装在IDE里的插件，8月长成AI IDE；Claude Code火起来，又推出命令行版。从代码补全、Vibe Coding到Agent，一年多四次变形。 最近看到腾讯的 CodeBuddy 正式更名为 WorkBuddy Code 了。 说实话，看到这个消息还挺感慨的。 我应该算是国内最早一批体验 CodeBuddy 的用户了，早在去年 5 月，我就写过一篇关于 CodeBuddy 的实测文章。 那个时候的 CodeBuddy 还只是一个需要安装在 IDE 里面的 AI 编程插件。 到了去年 8 月份，腾讯又推出了自己的 AI IDE，我也第一时间给大家出了个保姆级教程。 紧接着，Claude Code 火了，腾讯也推出了自己的命令行编程工具 CodeBuddy Code。 从最早的代码补全，到后来的 Vibe Coding，再到现在大家都在聊的 Agent，一年多的时间，AI 编程的发展速度真的有点夸张。 随着 CodeBuddy 更名为 WorkBuddy Code，腾讯也同步带来了 5.0 大版本的更新。 这次 5.0 主要针对安全策略、任务执行、对话协作、效果验证和多项目推进五个方面进行了升级。 你可以直接给 AI 设定一个目标，让它自己持续执行，直到达到验收标准。 甚至在 AI 干活的过程中，你随时有了新的想法，也可以直接插嘴，或者从当前对话分出一个新的分支，尝试另一种方案。 简单来说， 解决问题的能力更强了，干活的时间和 Token 消耗还都省了将近一半。 我也把自己电脑上的 CodeBuddy 更新到了最新版本，针对这次升级的几个重点能力做了一轮实测，给大家分享一下体验。 平时我很喜欢在 GitHub 上淘一些有意思的开源项目。 比如最近 OpenAI 新出的 Skydive，发布半个小时就已经有人做出了一个开源平替 Freefall 。 通过语音告诉 AI 你想做什么，它就能根据当前电脑屏幕上的内容，帮你操作鼠标和键盘，完成相应的任务。 我对这个项目背后的技术实现还挺感兴趣的。 于是我直接把整个项目丢给了 WorkBuddy Code，让它帮我分析项目源码，梳理系统架构，并生成对应的设计文档。 收到我的需求之后，它分配了 4 个 Agent 一起干活 ，分别负责不同部分的代码分析。 点击右侧的会话轨迹，还可以看到整个任务的执行过程。 主 Agent 怎么拆解任务，子 Agent 分别在干什么，任务推进到了哪一步，调用回复、缓存都可以在这里查看。 在它分析项目的过程中，我想了解一下，Freefall 是怎么兼顾响应速度和复杂任务处理能力的。 这里刚好可以试试这次新增的旁路问答功能 /btw 。 大家平时聊天的时候，应该经常会说一句「对了，顺便问一下」",
+      "keyIdeas": [
+        "核心信号围绕“腾讯版 Claude Code 正式更名 WorkBuddy Code（附实测）”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "腾讯版 Claude Code 正式更名 WorkBuddy Code（附实测）",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 4.4,
+        "argumentDepth": 3.9,
+        "evidenceQuality": 4.3,
+        "nonConsensusValue": 4.2,
+        "transferability": 3.9,
+        "personalRelevance": 3.8
+      },
+      "finalScore": 81.8,
+      "preRankingScore": 73.22,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
+      "id": "f4110be563fa6a",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "titleZh": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "author": "",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-12-17T17:52:43Z",
+      "discoveredAt": "2026-12-20T01:42:41Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Granite Switch 4.1.2: Augmenting Frontier Models",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 3.9,
+        "sourceCredibility": 3.9,
+        "novelty": 4.4,
+        "aiProductImpact": 4.2,
+        "personalRelevance": 3.9
+      },
+      "finalScore": 81.2,
+      "preRankingScore": 60.42,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 7,
+      "duplicateSources": []
+    },
+    {
+      "id": "3bf7f4bcfffbb2",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "titleZh": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "author": "",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "discoveredAt": "2026-12-20T01:42:41Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "keyIdeas": [
+        "核心信号围绕“PerfectTed is making AI everyone’s advantage”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "PerfectTed is making AI everyone’s advantage",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.0,
+        "sourceCredibility": 4.3,
+        "novelty": 4.3,
+        "aiProductImpact": 3.8,
+        "personalRelevance": 3.8
+      },
+      "finalScore": 81.2,
+      "preRankingScore": 60.19,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 7,
+      "duplicateSources": []
+    },
+    {
+      "id": "97ebb147f2c47e",
+      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+      "titleZh": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+      "url": "https://www.qbitai.com/2026/12/518011.html",
+      "author": "Jay",
+      "source": "量子位",
+      "publishedAt": "2026-12-19T15:59:08Z",
+      "discoveredAt": "2026-12-20T01:42:42Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。想成为死前发财的游戏界梵高。",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "想成为死前发财的游戏界梵高。",
+      "keyIdeas": [
+        "核心信号围绕“清华数学系退学转码做3A，他带着1个亿逐梦游戏圈”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.1,
+        "sourceCredibility": 4.0,
+        "novelty": 4.3,
+        "aiProductImpact": 3.7,
+        "personalRelevance": 3.8
+      },
+      "finalScore": 80.2,
+      "preRankingScore": 69.17,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 22,
+      "duplicateSources": []
+    },
+    {
+      "id": "b02263a62ba67d",
+      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "titleZh": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "url": "https://www.qbitai.com/2026/12/518009.html",
+      "author": "Jay",
+      "source": "量子位",
+      "publishedAt": "2026-12-19T15:56:44Z",
+      "discoveredAt": "2026-12-20T01:42:42Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。没拍到的东西，也能被AI猜出来了！",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "没拍到的东西，也能被AI猜出来了！",
+      "keyIdeas": [
+        "核心信号围绕“绷，GPT-6.3 Astra学会汽修了，听声就能修。。。”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 3.6,
+        "sourceCredibility": 4.0,
+        "novelty": 4.2,
+        "aiProductImpact": 4.5,
+        "personalRelevance": 3.6
+      },
+      "finalScore": 79.6,
+      "preRankingScore": 69.19,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 22,
+      "duplicateSources": []
+    }
+  ],
+  "errors": []
+}
