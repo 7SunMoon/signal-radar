@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T01:52:17Z",
+  "mode": "metadata",
+  "stats": {
+    "discovered": 235,
+    "afterDeduplication": 233,
+    "deepReviewed": 40,
+    "recommended": 8
+  },
+  "articles": [
+    {
+      "id": "708d1046f03479",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "titleZh": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "author": "g42gregory",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-21T00:50:08Z",
+      "discoveredAt": "2026-12-21T01:52:09Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Anthropic's developer backlash has officially broken a GitHub record”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Anthropic's developer backlash has officially br",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.2,
+        "sourceCredibility": 4.3,
+        "novelty": 4.5,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 4.0
+      },
+      "finalScore": 86.0,
+      "preRankingScore": 67.7,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 74,
+        "comments": 33,
+        "hnUrl": "https://news.ycombinator.com/item?id=50983734"
+      },
+      "contentAvailability": "partial",
+      "estimatedReadingMinutes": null,
+      "duplicateSources": []
+    },
+    {
+      "id": "eeec5d9c855611",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "titleZh": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "author": "pcvarmint",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-21T01:30:52Z",
+      "discoveredAt": "2026-12-21T01:52:09Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Anthropic to block Claude from being used to pretrain new AI models”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Anthropic to block Claude from being used to pre",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.1,
+        "sourceCredibility": 4.4,
+        "novelty": 4.2,
+        "aiProductImpact": 4.0,
+        "personalRelevance": 4.3
+      },
+      "finalScore": 83.6,
+      "preRankingScore": 63.31,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 7,
+        "comments": 0,
+        "hnUrl": "https://news.ycombinator.com/item?id=50984048"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 5,
+      "duplicateSources": []
+    },
+    {
+      "id": "4c58e7cfdac9c8",
+      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+      "titleZh": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+      "url": "https://www.qbitai.com/2026/12/518072.html",
+      "author": "henry",
+      "source": "量子位",
+      "publishedAt": "2026-12-20T12:53:41Z",
+      "discoveredAt": "2026-12-21T01:52:11Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。俄罗斯方块专治顶级AI",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "俄罗斯方块专治顶级AI",
+      "keyIdeas": [
+        "核心信号围绕“乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.5,
+        "sourceCredibility": 4.1,
+        "novelty": 3.7,
+        "aiProductImpact": 4.5,
+        "personalRelevance": 3.5
+      },
+      "finalScore": 83.2,
+      "preRankingScore": 68.81,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
+      "id": "29e6b831a98411",
+      "title": "三个孩子的心理学家妈妈，靠教父母如何带孩子，做出了年收入2亿多元的公司",
+      "titleZh": "三个孩子的心理学家妈妈，靠教父母如何带孩子，做出了年收入2亿多元的公司",
+      "url": "https://www.woshipm.com/chuangye/6513230.html",
+      "author": "张艾拉",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-20T04:38:32Z",
+      "discoveredAt": "2026-12-21T01:52:10Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。三个孩子的心理学家妈妈Becky Kennedy，2020年从Instagram分享育儿经验起步，如今创办的Good Inside年收入3400万美元、付费用户超10万。作者拆解它如何把课程、专家服务与AI助手串成订阅生意，以及隐私风险。 今天分享的是一款育儿 APP：Good Inside，https://www.goodinside.com/ 很多父母应该都有过这样的经历：看了不少育儿书，收藏了几百篇教育孩子的文章，也知道不能随便对孩子发脾气。 但当自己工作了一天回到家，孩子不肯写作业、两个孩子为了一个玩具吵架，或者到了晚上十一点还不肯睡觉时， 之前学过的那些育儿知识，好像一下子都用不上了。 美国有一位叫 Becky Kennedy 的临床心理学家，也是三个孩子的母亲。2020年疫情期间，她开始在社交媒体上",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "三个孩子的心理学家妈妈Becky Kennedy，2020年从Instagram分享育儿经验起步，如今创办的Good Inside年收入3400万美元、付费用户超10万。作者拆解它如何把课程、专家服务与AI助手串成订阅生意，以及隐私风险。 今天分享的是一款育儿 APP：Good Inside，https://www.goodinside.com/ 很多父母应该都有过这样的经历：看了不少育儿书，收藏了几百篇教育孩子的文章，也知道不能随便对孩子发脾气。 但当自己工作了一天回到家，孩子不肯写作业、两个孩子为了一个玩具吵架，或者到了晚上十一点还不肯睡觉时， 之前学过的那些育儿知识，好像一下子都用不上了。 美国有一位叫 Becky Kennedy 的临床心理学家，也是三个孩子的母亲。2020年疫情期间，她开始在社交媒体上分享育儿经验。 六年后，她创办的 Good Inside 已经成为一家年收入3400万美元、拥有超过10万名付费订阅用户的公司。 我觉得这家公司的故事特别适合那些正在研究 AI 应用、知识付费和个人 IP 商业化的人看。 育儿知识在互联网上已经多到看不完了，为什么还有超过10万名家长，愿意每年花近2000元人民币，向同一家公司购买育儿建议？ 01 很多成年人的问题，在童年就已经开始了 Becky Kennedy 毕业于美国杜克大学，后来在哥伦比亚大学获得临床心理学博士学位。 在职业生涯早期，她和很多心理咨询师一样， 主要通过一对一咨询帮助成年人处理焦虑、人际关系、自我认同等问题。 随着接触的案例越来越多，她发现，很多成年人在亲密关系、职场和日常生活中遇到的困难，都可以追溯到童年时期形成的某些行为模式。 Becky 逐渐产生了一个想法：既然很多问题需要人们在成年后花费大量时间和金钱去处理，为什么不能更早地帮助父母理解这些问题是如何形成的？ 于是，她逐渐形成了一套自己的育儿方法，叫 Good Inside。 这个名字来自一个基本假设：孩子的某个行为可能是糟糕的，但不能因此认定孩子本身就是糟糕的。 后来，这套方法成为整家公司的产品基础。 02 从一个 Instagram 账号，到一年卖出3.5万份育儿课程 2020年2月，Becky 开通了自己的 Instagram 账号。 疫情随即暴发，大量家庭被迫长时间待在家里，父母一边远程办公，一边照顾孩子。 原本由学校、托育机构和其他家庭成员共同承担的压力，在很短的时间内集中到了父母身上。 Becky 开始录制一些非常短的视频，解释如何应对孩子发脾气、不愿意睡觉、兄弟姐妹之间的争吵，以及父母自己情绪失控之后应该怎么办。 她的内容有一个特点：很少停留在抽象的教育理念上， 而是会直接告诉父母，在一个具体的情境中，可以尝试怎样回应孩子。 比如，两个孩子为了同一个玩具发生冲突，父母需要怎样制止打人的行为，同时让孩子知道，生气",
+      "keyIdeas": [
+        "核心信号围绕“三个孩子的心理学家妈妈，靠教父母如何带孩子，做出了年收入2亿多元的公司”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "三个孩子的心理学家妈妈，靠教父母如何带孩子，做出了年收入2亿多元的公司",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 4.5,
+        "argumentDepth": 4.4,
+        "evidenceQuality": 3.9,
+        "nonConsensusValue": 3.4,
+        "transferability": 4.0,
+        "personalRelevance": 4.5
+      },
+      "finalScore": 83.0,
+      "preRankingScore": 72.88,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 5,
+      "duplicateSources": []
+    },
+    {
+      "id": "f4110be563fa6a",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "titleZh": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "author": "",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-12-17T17:52:43Z",
+      "discoveredAt": "2026-12-21T01:52:09Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Granite Switch 4.1.2: Augmenting Frontier Models",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 3.9,
+        "sourceCredibility": 3.9,
+        "novelty": 4.4,
+        "aiProductImpact": 4.2,
+        "personalRelevance": 3.9
+      },
+      "finalScore": 81.2,
+      "preRankingScore": 58.0,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 7,
+      "duplicateSources": []
+    },
+    {
+      "id": "eac6358bcb59ce",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "titleZh": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "author": "zanek",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-21T00:41:17Z",
+      "discoveredAt": "2026-12-21T01:52:09Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Anthropic's Endgame: AI Guardrails Enforced by L",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 3.3,
+        "novelty": 4.2,
+        "aiProductImpact": 4.3,
+        "personalRelevance": 3.9
+      },
+      "finalScore": 80.8,
+      "preRankingScore": 63.23,
+      "readingTier": "signal",
+      "socialSignals": {
+        "points": 5,
+        "comments": 3,
+        "hnUrl": "https://news.ycombinator.com/item?id=50983657"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 15,
+      "duplicateSources": []
+    },
+    {
+      "id": "7308d39b642704",
+      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+      "titleZh": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/518200.html",
+      "author": "克雷西",
+      "source": "量子位",
+      "publishedAt": "2026-12-20T13:21:15Z",
+      "discoveredAt": "2026-12-21T01:52:11Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。模型与硬件的协同边界，正在被重新定义",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "模型与硬件的协同边界，正在被重新定义",
+      "keyIdeas": [
+        "核心信号围绕“端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.1,
+        "sourceCredibility": 3.7,
+        "novelty": 4.3,
+        "aiProductImpact": 3.9,
+        "personalRelevance": 3.8
+      },
+      "finalScore": 79.8,
+      "preRankingScore": 68.93,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 5,
+      "duplicateSources": []
+    },
+    {
+      "id": "c172c44b4b7736",
+      "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+      "titleZh": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+      "url": "https://www.qbitai.com/2026/12/518025.html",
+      "author": "杰西卡",
+      "source": "量子位",
+      "publishedAt": "2026-12-20T09:19:59Z",
+      "discoveredAt": "2026-12-21T01:52:11Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。一方客厅养一方机器人，专治买完吃灰",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "一方客厅养一方机器人，专治买完吃灰",
+      "keyIdeas": [
+        "核心信号围绕“4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.0,
+        "sourceCredibility": 3.9,
+        "novelty": 4.1,
+        "aiProductImpact": 4.0,
+        "personalRelevance": 3.7
+      },
+      "finalScore": 79.4,
+      "preRankingScore": 68.52,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 7,
+      "duplicateSources": []
+    }
+  ],
+  "errors": []
+}
