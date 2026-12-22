@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T03:42:38Z",
+  "mode": "metadata",
+  "stats": {
+    "discovered": 235,
+    "afterDeduplication": 231,
+    "deepReviewed": 40,
+    "recommended": 8
+  },
+  "articles": [
+    {
+      "id": "7f261ffd795002",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "titleZh": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "author": "acossta",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-22T00:09:39Z",
+      "discoveredAt": "2026-12-22T03:42:31Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Claude 5.6 Sonnet and Opus, provided Anthropic w",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.5,
+        "sourceCredibility": 4.3,
+        "novelty": 4.2,
+        "aiProductImpact": 4.5,
+        "personalRelevance": 4.5
+      },
+      "finalScore": 88.0,
+      "preRankingScore": 71.55,
+      "readingTier": "must-read",
+      "socialSignals": {
+        "points": 154,
+        "comments": 36,
+        "hnUrl": "https://news.ycombinator.com/item?id=50999634"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 7,
+      "duplicateSources": []
+    },
+    {
+      "id": "7a67348aadc5d9",
+      "title": "从”卫生纸王国”到AI伙伴：把AI当朋友，一点都不新",
+      "titleZh": "从”卫生纸王国”到AI伙伴：把AI当朋友，一点都不新",
+      "url": "https://www.woshipm.com/share/6514282.html",
+      "author": "鑫酱（西瓜王国创者）",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-22T02:10:53Z",
+      "discoveredAt": "2026-12-22T03:42:31Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。当行业都在教用户如何与AI相处时，本文却提出一个反直觉的观点：把AI当伙伴并非新能力，而是人12岁就有的古老本能。从童年“卫生纸王国”到“西瓜王国”数字生命平台，作者深入剖析人机关系的本质，并指出陪伴型AI赛道忽略的关键前提——用户需要的是练手场，而非成品。 当”AI伙伴””情感陪伴”成为万亿级赛道，行业都在教用户如何与AI相处。但这篇想说的恰恰相反：把AI当伙伴不是什么新能力，而是人12岁就有的古老本能——从”卫生纸王国”到”数字生命平台”，人机关系的答案一直都在。 一、一个正在成为共识的判断：AI正从工具走向伙伴 这个判断不是我一个人的。过去一年，从”共身智能”到”伙伴型智能体”，从情感计算的万亿市场到社交世界模型的技术路线，整个行业都在朝同一个方向跑。 从院士层面提出的”共身智能”——强调AI终端将从”被",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "当行业都在教用户如何与AI相处时，本文却提出一个反直觉的观点：把AI当伙伴并非新能力，而是人12岁就有的古老本能。从童年“卫生纸王国”到“西瓜王国”数字生命平台，作者深入剖析人机关系的本质，并指出陪伴型AI赛道忽略的关键前提——用户需要的是练手场，而非成品。 当”AI伙伴””情感陪伴”成为万亿级赛道，行业都在教用户如何与AI相处。但这篇想说的恰恰相反：把AI当伙伴不是什么新能力，而是人12岁就有的古老本能——从”卫生纸王国”到”数字生命平台”，人机关系的答案一直都在。 一、一个正在成为共识的判断：AI正从工具走向伙伴 这个判断不是我一个人的。过去一年，从”共身智能”到”伙伴型智能体”，从情感计算的万亿市场到社交世界模型的技术路线，整个行业都在朝同一个方向跑。 从院士层面提出的”共身智能”——强调AI终端将从”被动工具”进化为”主动伴侣”，追求”越用越懂你”的伴随式进化；到企业侧的圆桌共识——”AI用成了工具，你就输了”，人与AI应是共创、共生、共同进化的合作关系；再到消费电子厂商把”伙伴型智能体””万物有灵的物理新世界”写进发布会主叙事。 几乎在同一时间，情感计算被拆成了一门正经生意，”情绪经济”的市场规模已达万亿级；外滩大会上，有团队发布了以”社交世界模型”为核心的技术路线，明确把”建模人与人的关系”而非”物与物的关系”作为攻坚方向。 这些信号的共同指向是： 行业竞争的焦点，正从”AI能不能干活”，转向”AI能不能与人建立关系”。 但越是所有人朝同一个方向跑，越该停下来问一句：把AI当伙伴，真的是用户”需要被教会”的新事吗？ 这个行业有一个几乎无人察觉的共同错觉。而我对此的回答，来自一个相当不寻常的样本：我12岁时的一个”项目”。 二、一个被忽略的样本：12岁的”卫生纸王国” 12岁那年，我用卫生纸搭建过一个完整的”王国”。 它有角色系统（男孩、女孩，可换装、换发型），有行为系统（会打架、结婚、社交），甚至有一套治理机制——我设置了一个”长老”角色，专门负责维持秩序、调解冲突。 用今天产品语言复盘，那其实是一次相当完整的设计行为：面对一批本来没有任何生命、没有自主性的卫生纸，我硬是给它们逐一赋予了身份、性格、关系与命运。它们本身什么都不懂，但在我构建的框架里，它们活了过来——有恩怨、有地位、有悲欢。更重要的是， 那是一个自成一体的小世界： 我不只是给它们造了几个角色，而是搭了一整套生活的秩序，然后退后一步，像一个守护者那样，看着它们在里面自己活。 这件事真正值得注意的地方，不在于它多”有想象力”，而在于它揭示了一种能力： 人类具备一种”让生命发生”的本能——把本无生命的东西，赋予生命，为它们造一个世界，再作为守护者去观察、去介入、去相处。 这种本能不需要训练、不需要技术，它在童年就会自发地、完整地跑通一遍。 我当时并不知道自己在做什么。但很多年后，当我开始",
+      "keyIdeas": [
+        "核心信号围绕“从”卫生纸王国”到AI伙伴：把AI当朋友，一点都不新”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "从”卫生纸王国”到AI伙伴：把AI当朋友，一点都不新",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 4.0,
+        "argumentDepth": 4.3,
+        "evidenceQuality": 4.5,
+        "nonConsensusValue": 4.3,
+        "transferability": 3.5,
+        "personalRelevance": 4.5
+      },
+      "finalScore": 83.6,
+      "preRankingScore": 74.85,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 4,
+      "duplicateSources": []
+    },
+    {
+      "id": "fe64f4ab6a82aa",
+      "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+      "titleZh": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+      "url": "https://www.qbitai.com/2026/12/518444.html",
+      "author": "鹭羽",
+      "source": "量子位",
+      "publishedAt": "2026-12-21T18:42:33Z",
+      "discoveredAt": "2026-12-22T03:42:31Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。“把AI当外挂换不来生产力”",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "“把AI当外挂换不来生产力”",
+      "keyIdeas": [
+        "核心信号围绕“砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.5,
+        "sourceCredibility": 4.1,
+        "novelty": 4.3,
+        "aiProductImpact": 3.6,
+        "personalRelevance": 3.7
+      },
+      "finalScore": 82.4,
+      "preRankingScore": 69.24,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 5,
+      "duplicateSources": []
+    },
+    {
+      "id": "515dc3851df481",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "titleZh": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "author": "acossta",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-21T15:50:02Z",
+      "discoveredAt": "2026-12-22T03:42:31Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“4k malicious agent skills on skills.sh deliver a Windows infostealer”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "4k malicious agent skills on skills.sh deliver a",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.4,
+        "sourceCredibility": 4.6,
+        "novelty": 4.0,
+        "aiProductImpact": 3.6,
+        "personalRelevance": 3.5
+      },
+      "finalScore": 82.2,
+      "preRankingScore": 78.95,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 284,
+        "comments": 88,
+        "hnUrl": "https://news.ycombinator.com/item?id=50992330"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 22,
+      "duplicateSources": []
+    },
+    {
+      "id": "a1a890e0b68745",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "titleZh": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "author": "",
+      "source": "Hugging Face Blog",
+      "publishedAt": "2026-12-21T18:12:39Z",
+      "discoveredAt": "2026-12-22T03:42:29Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Up to 4.5x faster LFM3 on laptops and phones wit",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.5,
+        "sourceCredibility": 3.7,
+        "novelty": 4.3,
+        "aiProductImpact": 3.9,
+        "personalRelevance": 3.7
+      },
+      "finalScore": 82.0,
+      "preRankingScore": 65.05,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 6,
+      "duplicateSources": []
+    },
+    {
+      "id": "5e7e481d8667f0",
+      "title": "Show HN: I built an HTML tool that decodes HN comment history",
+      "titleZh": "Show HN: I built an HTML tool that decodes HN comment history",
+      "url": "https://abixb.github.io/hindsight/",
+      "author": "abixb",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-21T00:43:56Z",
+      "discoveredAt": "2026-12-22T03:42:31Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "Hello HN, This place has been a blessing and a proving ground for my intellect (on most days) for the past ~9 years now, and I've been lurking here since before even signing up. This was the first HN post that I read after a 11-hour internet binge back in 2014, for reference. [0]. Anyway, I finally put together a project that I've been ideating for a long time, and it's called \"Hindsight: Everything you've said on Hacker News.\" This tool pulls all your comments, and then builds a prompt that you can paste into any LLM of your choice; it pulls a small sample of relevant comments using a round robin formula. I decided to build this because HN has been the only 'social media' that I've consistently had for almost a decade now (I've cycled through so many reddit accounts that I've lost track, and deleted them all for good earlier this year. Never had anything Meta platforms related since 2018.), so it is a fantastic candidate to analyze shifts in my own taste, judgement, interest and beliefs, per my comments. The very first search tool I tried found 61 of my 272 comments and that frustrated me, so I decided to build my own. It uses HN's API on Firebase [1]. It samples comments using a ",
+      "keyIdeas": [
+        "核心信号围绕“Show HN: I built an HTML tool that decodes HN comment history”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Show HN: I built an HTML tool that decodes HN co",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 3.8,
+        "sourceCredibility": 4.2,
+        "novelty": 4.4,
+        "aiProductImpact": 3.9,
+        "personalRelevance": 4.2
+      },
+      "finalScore": 81.2,
+      "preRankingScore": 74.7,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 30,
+        "comments": 27,
+        "hnUrl": "https://news.ycombinator.com/item?id=50983680"
+      },
+      "contentAvailability": "partial",
+      "estimatedReadingMinutes": 1,
+      "duplicateSources": []
+    },
+    {
+      "id": "a6c91eb2d7e19a",
+      "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+      "titleZh": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+      "url": "https://www.qbitai.com/2026/12/518477.html",
+      "author": "闻乐",
+      "source": "量子位",
+      "publishedAt": "2026-12-22T00:34:48Z",
+      "discoveredAt": "2026-12-22T03:42:31Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。圣诞额度最高翻倍",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "圣诞额度最高翻倍",
+      "keyIdeas": [
+        "核心信号围绕“Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.5,
+        "sourceCredibility": 4.3,
+        "novelty": 3.9,
+        "aiProductImpact": 3.5,
+        "personalRelevance": 4.1
+      },
+      "finalScore": 82.0,
+      "preRankingScore": 69.77,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
+      "id": "d423e666757742",
+      "title": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
+      "titleZh": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
+      "url": "https://www.qbitai.com/2026/12/518576.html",
+      "author": "杰西卡",
+      "source": "量子位",
+      "publishedAt": "2026-12-22T01:33:20Z",
+      "discoveredAt": "2026-12-22T03:42:31Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。座舱和辅助驾驶，各配一套VLA",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "座舱和辅助驾驶，各配一套VLA",
+      "keyIdeas": [
+        "核心信号围绕“魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 3.9,
+        "sourceCredibility": 4.4,
+        "novelty": 4.2,
+        "aiProductImpact": 4.1,
+        "personalRelevance": 3.5
+      },
+      "finalScore": 81.2,
+      "preRankingScore": 69.93,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    }
+  ],
+  "errors": []
+}
