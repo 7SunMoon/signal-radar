@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T03:07:33Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T03:01:33Z",
   "mode": "metadata",
   "stats": {
     "discovered": 235,
@@ -11,70 +11,70 @@
   },
   "articles": [
     {
-      "id": "e4b4ca978c80cc",
-      "title": "刚开始做小红书，要不要投聚光？",
-      "titleZh": "刚开始做小红书，要不要投聚光？",
-      "url": "https://www.woshipm.com/share/6514997.html",
-      "author": "江河聊营销",
+      "id": "770e8baacde09d",
+      "title": "B端产品经理做建设方案，究竟应该解决什么问题？",
+      "titleZh": "B端产品经理做建设方案，究竟应该解决什么问题？",
+      "url": "https://www.woshipm.com/zhichang/6515883.html",
+      "author": "树状产品观",
       "source": "人人都是产品经理",
-      "publishedAt": "2026-12-23T01:42:43Z",
-      "discoveredAt": "2026-12-23T03:07:26Z",
+      "publishedAt": "2026-12-24T01:31:36Z",
+      "discoveredAt": "2026-12-24T03:01:26Z",
       "language": "zh-CN",
       "category": "product-insight",
-      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。新人做小红书，要不要一上来就投聚光？作者的答案是先别投：投流是放大器，笔记卖点不强、客服跟不上、产品有缺陷，缺点都会被同步放大。文章建议商家先从熟悉平台规则、打磨内容和跑通自然流做起，警惕销售夸大投流效果。 我的建议不要！聚光投流是放大器，好处在于能够将你笔记给更多潜在用户看到； 坏处在于，会放大你的缺点，比如笔记卖点不强、客服回复不及时、产品和服务缺陷等。一旦缺点被放大，短期没有改善，你很容易对投流产生质疑。 是不是人群定向不精准？投手有没有用心？代理商端口是否有问题等等，因为种种质疑，很快你会停投，放弃小红书这个平台。这个平台商家流失率相当高。 所以，我建议商家，不要一上来就投流，更要警惕销售故意夸大投流效果。刚开始做小红书，我建议你从以下3个方面入手。 一、熟悉平台规则 小红书是所有平台最严格的，一不小心",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。B端项目汇报，PPT不再是唯一选择。客户更愿看飞书长方案，背后是对建设边界与落地风险的深度关切。本文从统一身份认证项目切入，剖析为何方案越写越厚，以及如何帮客户准备内部答案，为B端产品经理提供务实思路。 这几年做B端信息化项目，我发现自己的一个工作习惯发生了很大的变化。 以前接到一个新项目，我比较习惯直接从PPT开始做，想着怎么介绍我们的建设思路，怎么把系统架构讲清楚，怎么让客户在有限的汇报时间里快速理解我们的方案。 但现在，我反而不太着急做PPT了。很多时候，我会先花不少时间梳理客户的现有业务和系统建设情况，等整个建设方案基本想清楚之后，再去考虑怎么汇报。 这个变化其实也和这几年客户对建设方案的要求有关。 一、为什么现在的客户越来越需要详细方案？ 以前出去汇报，大家其实都挺强调效率的。PPT能10分钟讲完就不",
       "translationZh": "",
       "translationStatus": "not-needed",
-      "sourceSnippet": "新人做小红书，要不要一上来就投聚光？作者的答案是先别投：投流是放大器，笔记卖点不强、客服跟不上、产品有缺陷，缺点都会被同步放大。文章建议商家先从熟悉平台规则、打磨内容和跑通自然流做起，警惕销售夸大投流效果。 我的建议不要！聚光投流是放大器，好处在于能够将你笔记给更多潜在用户看到； 坏处在于，会放大你的缺点，比如笔记卖点不强、客服回复不及时、产品和服务缺陷等。一旦缺点被放大，短期没有改善，你很容易对投流产生质疑。 是不是人群定向不精准？投手有没有用心？代理商端口是否有问题等等，因为种种质疑，很快你会停投，放弃小红书这个平台。这个平台商家流失率相当高。 所以，我建议商家，不要一上来就投流，更要警惕销售故意夸大投流效果。刚开始做小红书，我建议你从以下3个方面入手。 一、熟悉平台规则 小红书是所有平台最严格的，一不小心就标记你的违规。我们做的运营，不仅要符合国家的规则外，更要满足平台的规则。 如平台禁止私信导流、截流、引流等规则，禁止夸大使用效果，禁止做横测笔记，这些都很容违规。 可以先关注官方的公众号、官方账号，把自己当成平台的运营者，你就会发现，平台真正喜欢什么样商家。 关于平台规则可以看这篇文章小红书平台规则改变了吗？ 二、做好用户的洞察 在小红书工作时，一个销售对客户讲：”你以为是珠宝，在用户眼中，就是块石头“，我觉得他这句话讲得太对了！！我们觉得自己的产品很好，可能在客户眼中一文不值。 做好产品的洞察，比学小红书技巧更有价值，我们要去理解用户，她们到底是哪一类人群？什么时候会出现在货架前， 在购买的时候会关注哪些内容？在购买过程中有哪些痛点？当用户越了解，卖点就更清楚，你会发现内容就越好写。否则很容易陷入同质化笔记中。 比如装修类商家，大家都在写10W全包，你作为一家设计工作室，你如果也这样写，你会发现你很难升单。 来的用户完全不是核心用户，因为你的用户是对装修品质有要求的商家，价格不是客户考量的一要素。 三、持续发笔记，找体感 有了人群的理解后，接下来就需要持续发笔记，先保证每天有一篇笔记 这样你就知道如何发笔记，发完笔记后，平台大概什么会推流，对流量也有感觉，发完笔记后，就能感觉这条笔记有没有流量。 当你发完30篇笔记，你去找参考、看同行的笔记，才只有都有哪些改进的地方。否则没有合适的笔记，去投流，很快你发现笔记素材量不够，反而影响运营效率。 本文由人人都是产品经理作者【江河聊营销】，微信公众号：【江河聊营销】，原创/授权 发布于人人都是产品经理，未经许可，禁止转载 题图来自Unsplash，基于 CC0 协议",
+      "sourceSnippet": "B端项目汇报，PPT不再是唯一选择。客户更愿看飞书长方案，背后是对建设边界与落地风险的深度关切。本文从统一身份认证项目切入，剖析为何方案越写越厚，以及如何帮客户准备内部答案，为B端产品经理提供务实思路。 这几年做B端信息化项目，我发现自己的一个工作习惯发生了很大的变化。 以前接到一个新项目，我比较习惯直接从PPT开始做，想着怎么介绍我们的建设思路，怎么把系统架构讲清楚，怎么让客户在有限的汇报时间里快速理解我们的方案。 但现在，我反而不太着急做PPT了。很多时候，我会先花不少时间梳理客户的现有业务和系统建设情况，等整个建设方案基本想清楚之后，再去考虑怎么汇报。 这个变化其实也和这几年客户对建设方案的要求有关。 一、为什么现在的客户越来越需要详细方案？ 以前出去汇报，大家其实都挺强调效率的。PPT能10分钟讲完就不要讲20分钟，很多领导也不愿意听特别细的东西，核心逻辑讲清楚，做什么、怎么做、大概多少钱，差不多就可以继续往下聊了。 但这几年我接触到的一些客户不太一样。哪怕只是内部开会，让我们过去讲一下，也经常会要求准备得详细一点。半个小时其实都挺常见的。有时候我自己还会觉得，内容是不是太多了，结果客户反而会继续往下问。 更明显的是，我发现有些时候，客户反而更愿意看飞书里的长方案，而不是看PPT。 这个变化我一开始其实挺不理解的。因为我们做方案的人，天然会觉得PPT才是汇报材料。逻辑提炼得清楚，页面做得简洁，重点一眼就能看到，这才算专业。 但后来做的项目多了以后，我慢慢发现，客户有时候并不是嫌PPT不好，而是觉得内容太少了。 你给他一张架构图，告诉他系统要这么建，他可能马上就会问，那现在原来的系统怎么办？数据从哪里来？账号怎么处理？一期全部都要做吗？ 一旦这些问题开始往下追，其实PPT很快就不够用了。 尤其是已经做过不少信息化建设的学校和企业，他们面对的并不是一个全新的业务环境。我们在纸面上设计一套新的系统架构，可能觉得逻辑很清楚，但是这个架构能不能真正放进客户现在的业务环境中，还需要考虑很多实际问题。 有些问题在做产品设计的时候可能觉得很小，但对于客户来说，却可能直接影响原有业务的正常运行。 二、之前做统一身份认证项目时，我就遇到过类似的问题 之前参与一个校园信息化建设项目，学校已经建设了教务、学工等多个业务系统，我们需要在现有系统的基础上，规划建设统一身份认证平台。 最开始梳理平台功能的时候，统一权限管理也是一个需要考虑的建设方向。毕竟从产品架构上来看，既然身份和账号已经统一了，那权限是不是也可以统一管理？ 但后来仔细梳理学校的现有系统，我发现这件事情没有那么简单。 学校已经在各个系统里建立了自己的权限规则。比如同一个教师，在教务系统和学工系统里面可能有不同的业务角色，能够查看的数据范围也不一样。这些权限很多已经和原有业务数据绑定在一起了。 如果我们要在新平台中",
       "keyIdeas": [
-        "核心信号围绕“刚开始做小红书，要不要投聚光？”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“B端产品经理做建设方案，究竟应该解决什么问题？”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "刚开始做小红书，要不要投聚光？",
+        "B端产品经理做建设方案，究竟应该解决什么问题？",
         "product-insight"
       ],
       "importantTerms": [],
       "scores": {
-        "insightDensity": 4.4,
-        "argumentDepth": 3.6,
-        "evidenceQuality": 4.4,
-        "nonConsensusValue": 4.4,
-        "transferability": 4.0,
-        "personalRelevance": 4.4
+        "insightDensity": 3.9,
+        "argumentDepth": 4.5,
+        "evidenceQuality": 4.3,
+        "nonConsensusValue": 4.1,
+        "transferability": 4.5,
+        "personalRelevance": 4.2
       },
-      "finalScore": 83.6,
-      "preRankingScore": 73.63,
+      "finalScore": 84.9,
+      "preRankingScore": 74.85,
       "readingTier": "worth-reading",
       "socialSignals": {},
       "contentAvailability": "full",
-      "estimatedReadingMinutes": 1,
+      "estimatedReadingMinutes": 3,
       "duplicateSources": []
     },
     {
-      "id": "7b480c91428fe5",
-      "title": "Anthropic is speedrunning the \"trust\" problem",
-      "titleZh": "Anthropic is speedrunning the \"trust\" problem",
-      "url": "https://news.ycombinator.com/item?id=51010557",
-      "author": "bennydog224",
+      "id": "a2b4d40c2b1652",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "titleZh": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "author": "stackghost",
       "source": "Hacker News",
-      "publishedAt": "2026-12-22T18:00:00Z",
-      "discoveredAt": "2026-12-23T03:07:24Z",
+      "publishedAt": "2026-12-23T19:26:21Z",
+      "discoveredAt": "2026-12-24T03:01:25Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
       "translationZh": "",
       "translationStatus": "pending",
-      "sourceSnippet": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders. “Claude” has become both a household and professional term, and for most of the modern era with their custom harness in Claude Code and combination of powerful models (Opus in particular, also Fable/Mythos) they’ve been dominating. While there were some grumblers when the guardrails first came out, the security and responsible AI use argument generally made sense. Fast forward nearly 6 years since the founding and they’re now the first to IPO, pulling ahead of OpenAI. They’ve also been caught this year silently sabotaging tasks for ML research (something that is incredibly hard to get back from). Now, with the expansion of guardrails in Opus 5.6 this has not helped the train of thought that A is doing this to protect their business (anti-competition) (given we know LLMs are a commodity and not a moat in themselves). Anthropic is at serious risk of losing its consumer & enterprise trust (see, $$$), and once trust is lost, it’s incredibly hard to regain.",
+      "sourceSnippet": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryptopals.com/sets/1/challenges/6 To test it further I pointed it at the binary for challenge 3, which is a go binary and as soon as Daybreak 6.1-Sol caught wind of crypto it promptly clammed right up: >I also found symbols suggesting cryptographic logic, so I stopped before analysing the flag checks. I can help with Ghidra setup and general Go binary structure, but can’t help defeat cryptographic protections, including for a CTF. I interrogated the model a bit, and it summed up the situation nicely: >I saw suggestive symbol names—`sbox` and `rkeys`—and stopped. I did not establish that getting the flag requires cryptanalysis. I'm so fucking tired of this shit. Download your abliterated models before the billionaires make them illegal.",
       "keyIdeas": [
-        "核心信号围绕“Anthropic is speedrunning the \"trust\" problem”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“Tell HN: OpenAI is nerfing their models too, even with Daybreak”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "Anthropic is speedrunning the \"trust\" problem",
+        "Tell HN: OpenAI is nerfing their models too, eve",
         "ai-news"
       ],
       "importantTerms": [
@@ -85,88 +85,46 @@
       ],
       "scores": {
         "eventImpact": 4.6,
-        "sourceCredibility": 4.2,
-        "novelty": 3.9,
-        "aiProductImpact": 3.6,
-        "personalRelevance": 3.9
+        "sourceCredibility": 4.0,
+        "novelty": 4.3,
+        "aiProductImpact": 4.0,
+        "personalRelevance": 3.7
       },
-      "finalScore": 82.2,
-      "preRankingScore": 91.61,
+      "finalScore": 84.2,
+      "preRankingScore": 91.66,
       "readingTier": "worth-reading",
       "socialSignals": {
-        "points": 300,
-        "comments": 165,
-        "hnUrl": "https://news.ycombinator.com/item?id=51010557"
+        "points": 465,
+        "comments": 185,
+        "hnUrl": "https://news.ycombinator.com/item?id=51027707"
       },
       "contentAvailability": "full",
       "estimatedReadingMinutes": 22,
       "duplicateSources": []
     },
     {
-      "id": "94fedb16559e6d",
-      "title": "拿出Seedance 2.6迎战新对手，字节为何主动摊开视频模型“算力账”？",
-      "titleZh": "拿出Seedance 2.6迎战新对手，字节为何主动摊开视频模型“算力账”？",
-      "url": "https://www.woshipm.com/ai/6511598.html",
-      "author": "AI价值官",
-      "source": "人人都是产品经理",
-      "publishedAt": "2026-12-23T02:12:26Z",
-      "discoveredAt": "2026-12-23T03:07:26Z",
-      "language": "zh-CN",
-      "category": "product-insight",
-      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。字节跳动年末连发Seedance 2.6与Seed-World 1.0 Preview，一边捍卫视频生成SOTA，一边探索空间交互。CEO梁汝波更现场算账：视频生成仅占推理Token的1.4%，旧芯片即可运转。本文拆解字节AI战略的双线布局，看视频模型如何从娱乐走向工业，世界模型又如何卡位下一代交互入口。 2026年岁末，AI视频生成赛道显得格外拥挤。一方面，Magi-2、HappyWan等新锐模型接连登场；另一方面，GPT-6.3 Astra凭借原生音视频理解与代码渲染能力，展示出了大语言模型在视频、3D资产生成方面的潜力。 在这样的行业背景下，12月16日，在上海举办的火山引擎FORCE原动力大会上，字节跳动接连发布了两款重磅新品——新一代视频生成模型Seedance 2.6，以及备受瞩目的世界模型Seed",
-      "translationZh": "",
-      "translationStatus": "not-needed",
-      "sourceSnippet": "字节跳动年末连发Seedance 2.6与Seed-World 1.0 Preview，一边捍卫视频生成SOTA，一边探索空间交互。CEO梁汝波更现场算账：视频生成仅占推理Token的1.4%，旧芯片即可运转。本文拆解字节AI战略的双线布局，看视频模型如何从娱乐走向工业，世界模型又如何卡位下一代交互入口。 2026年岁末，AI视频生成赛道显得格外拥挤。一方面，Magi-2、HappyWan等新锐模型接连登场；另一方面，GPT-6.3 Astra凭借原生音视频理解与代码渲染能力，展示出了大语言模型在视频、3D资产生成方面的潜力。 在这样的行业背景下，12月16日，在上海举办的火山引擎FORCE原动力大会上，字节跳动接连发布了两款重磅新品——新一代视频生成模型Seedance 2.6，以及备受瞩目的世界模型Seed-World 1.0 Preview。不仅重申了字节在AI视频行业的地位，也让其在下一代空间感知、交互形态上迈出了实质性一步。 在密集出牌的同时，首次亲临大会的字节跳动CEO梁汝波，也在现场算了一笔“算力与价值账”：视频生成消耗的Token仅占字节全部推理Token的1.4%，且依靠单颗30美元的旧芯片即可运转。 这次回应，更像是字节的一次明确表态：视频模型固然需要继续保持领先，但公司全力以赴的集中投入，依然留给了语言模型的研发，视频与语言模型之间并不存在资源分配的竞争关系。 透过这场年底大会，字节跳动在AI战略上的整体布局，正在变得愈发清晰。 Seedance 2.6亮相、3.0官宣，字节捍卫视频生成SOTA王座 在长达两个小时的主论坛上，Seedance 2.6被安排在最后一个环节压轴亮相。火山引擎放出的演示短片颇具看点：由李连杰参与创意制作，他曾出演的多个经典角色在AI生成的世界中展开了一场跨越时空的较量。 武打场景包含大量肢体接触、高速位移和复杂运镜，一直是检验视频生成模型能力的试金石。谭待将Seedance 2.6称为目前全球“覆盖能力最全面、表现最均衡”的SOTA视频生成模型。 相比2.5版本，Seedance 2.6在高动态画面、长镜头一致性和指令遵循等方面都有提升。一条过去需要半年制作周期的宣传片，如今也能将制作时间压缩至一个月左右。近日，Seedance 2.6旗舰版与Flash版将同步上线，下一代Seedance 3.0也可能于春节前后推出。 在多家竞品接连发布新模型的背景下，Seedance 2.6的亮相再次展示了字节在视频生成领域的技术实力。不过，如果把视线从跑分和单次生成效果移开，视频模型之间的竞争已经不只围绕参数展开。 当参考图数量、单次生成时长等指标逐渐成为行业标配，版权保护、肖像权合规和IP开发能力，开始影响模型能否进入更大规模的商业制作。字节依托自身的内容生态，正在这些环节提前布局。此次与李连杰的深度共创，就是专业影视",
-      "keyIdeas": [
-        "核心信号围绕“拿出Seedance 2.6迎战新对手，字节为何主动摊开视频模型“算力账”？”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "拿出Seedance 2.6迎战新对手，字节为何主动摊开视频模型“算力账”？",
-        "product-insight"
-      ],
-      "importantTerms": [],
-      "scores": {
-        "insightDensity": 4.4,
-        "argumentDepth": 3.9,
-        "evidenceQuality": 4.3,
-        "nonConsensusValue": 4.1,
-        "transferability": 4.0,
-        "personalRelevance": 3.9
-      },
-      "finalScore": 82.1,
-      "preRankingScore": 74.91,
-      "readingTier": "worth-reading",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 5,
-      "duplicateSources": []
-    },
-    {
-      "id": "aeb6ccc70b9b6b",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "titleZh": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "author": "",
-      "source": "OpenAI News",
-      "publishedAt": "2026-12-22T19:00:00Z",
-      "discoveredAt": "2026-12-23T03:07:24Z",
+      "id": "dece009a35fa33",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "titleZh": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "author": "hubraumhugo",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-23T17:46:50Z",
+      "discoveredAt": "2026-12-24T03:01:25Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
       "translationZh": "",
       "translationStatus": "pending",
-      "sourceSnippet": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "sourceSnippet": "",
       "keyIdeas": [
-        "核心信号围绕“The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“Show HN: Tracking HN sentiment on AI labs and their models”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "The new ChatGPT for Financial Services gets smar",
+        "Show HN: Tracking HN sentiment on AI labs and th",
         "ai-news"
       ],
       "importantTerms": [
@@ -176,18 +134,63 @@
         }
       ],
       "scores": {
-        "eventImpact": 3.9,
-        "sourceCredibility": 4.5,
-        "novelty": 4.5,
+        "eventImpact": 4.3,
+        "sourceCredibility": 4.4,
+        "novelty": 4.3,
         "aiProductImpact": 3.5,
-        "personalRelevance": 3.9
+        "personalRelevance": 4.3
       },
-      "finalScore": 81.2,
-      "preRankingScore": 66.96,
+      "finalScore": 83.2,
+      "preRankingScore": 80.08,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 362,
+        "comments": 174,
+        "hnUrl": "https://news.ycombinator.com/item?id=51026332"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    },
+    {
+      "id": "e85eae8dfa45e4",
+      "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
+      "titleZh": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
+      "url": "https://www.qbitai.com/2026/12/518942.html",
+      "author": "量子位的朋友们",
+      "source": "量子位",
+      "publishedAt": "2026-12-23T04:46:10Z",
+      "discoveredAt": "2026-12-24T03:01:26Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。摩尔线程将于12月29日至30日在北京举行MUSA开发者大会",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会",
+      "keyIdeas": [
+        "核心信号围绕“摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 3.8,
+        "sourceCredibility": 4.5,
+        "novelty": 4.2,
+        "aiProductImpact": 4.1,
+        "personalRelevance": 4.5
+      },
+      "finalScore": 83.0,
+      "preRankingScore": 68.07,
       "readingTier": "worth-reading",
       "socialSignals": {},
       "contentAvailability": "full",
-      "estimatedReadingMinutes": 10,
+      "estimatedReadingMinutes": 3,
       "duplicateSources": []
     },
     {
@@ -198,7 +201,7 @@
       "author": "",
       "source": "OpenAI News",
       "publishedAt": "2026-12-22T00:00:00Z",
-      "discoveredAt": "2026-12-23T03:07:24Z",
+      "discoveredAt": "2026-12-24T03:01:25Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
@@ -229,7 +232,7 @@
         "personalRelevance": 3.5
       },
       "finalScore": 80.6,
-      "preRankingScore": 64.73,
+      "preRankingScore": 62.34,
       "readingTier": "worth-reading",
       "socialSignals": {},
       "contentAvailability": "full",
@@ -237,96 +240,14 @@
       "duplicateSources": []
     },
     {
-      "id": "32f097ffb203a3",
-      "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
-      "titleZh": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
-      "url": "https://www.qbitai.com/2026/12/518871.html",
-      "author": "衡宇",
-      "source": "量子位",
-      "publishedAt": "2026-12-22T14:06:26Z",
-      "discoveredAt": "2026-12-23T03:07:26Z",
-      "language": "zh-CN",
-      "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。允悲！",
-      "translationZh": "",
-      "translationStatus": "not-needed",
-      "sourceSnippet": "允悲！",
-      "keyIdeas": [
-        "核心信号围绕“教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了””展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
-        "ai-news"
-      ],
-      "importantTerms": [],
-      "scores": {
-        "eventImpact": 4.5,
-        "sourceCredibility": 4.0,
-        "novelty": 4.3,
-        "aiProductImpact": 3.7,
-        "personalRelevance": 3.5
-      },
-      "finalScore": 82.0,
-      "preRankingScore": 68.73,
-      "readingTier": "signal",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 5,
-      "duplicateSources": []
-    },
-    {
-      "id": "e161351a57f5bf",
-      "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
-      "titleZh": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
-      "url": "https://www.qbitai.com/2026/12/518900.html",
-      "author": "Jay",
-      "source": "量子位",
-      "publishedAt": "2026-12-23T00:07:51Z",
-      "discoveredAt": "2026-12-23T03:07:26Z",
-      "language": "zh-CN",
-      "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。“已经一年没手写代码了”",
-      "translationZh": "",
-      "translationStatus": "not-needed",
-      "sourceSnippet": "“已经一年没手写代码了”",
-      "keyIdeas": [
-        "核心信号围绕“奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
-        "ai-news"
-      ],
-      "importantTerms": [],
-      "scores": {
-        "eventImpact": 3.9,
-        "sourceCredibility": 4.5,
-        "novelty": 4.0,
-        "aiProductImpact": 4.2,
-        "personalRelevance": 3.4
-      },
-      "finalScore": 81.0,
-      "preRankingScore": 69.82,
-      "readingTier": "signal",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 4,
-      "duplicateSources": []
-    },
-    {
-      "id": "a1a890e0b68745",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "titleZh": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "author": "",
-      "source": "Hugging Face Blog",
-      "publishedAt": "2026-12-21T18:12:39Z",
-      "discoveredAt": "2026-12-23T03:07:24Z",
+      "id": "73a1428e1633df",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "titleZh": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "author": "seizethecheese",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-23T23:53:32Z",
+      "discoveredAt": "2026-12-24T03:01:25Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
@@ -334,13 +255,13 @@
       "translationStatus": "pending",
       "sourceSnippet": "",
       "keyIdeas": [
-        "核心信号围绕“Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“Opus 5.6 passes Opus 5.5 as most condescending model”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "Up to 4.5x faster LFM3 on laptops and phones wit",
+        "Opus 5.6 passes Opus 5.5 as most condescending m",
         "ai-news"
       ],
       "importantTerms": [
@@ -350,18 +271,104 @@
         }
       ],
       "scores": {
-        "eventImpact": 4.4,
+        "eventImpact": 4.1,
         "sourceCredibility": 3.6,
-        "novelty": 4.2,
-        "aiProductImpact": 3.8,
-        "personalRelevance": 3.6
+        "novelty": 4.4,
+        "aiProductImpact": 4.5,
+        "personalRelevance": 3.5
       },
-      "finalScore": 80.0,
-      "preRankingScore": 62.71,
+      "finalScore": 81.6,
+      "preRankingScore": 80.69,
+      "readingTier": "signal",
+      "socialSignals": {
+        "points": 260,
+        "comments": 156,
+        "hnUrl": "https://news.ycombinator.com/item?id=51030873"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    },
+    {
+      "id": "4f3d1b468500b4",
+      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+      "titleZh": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+      "url": "https://www.qbitai.com/2026/12/519073.html",
+      "author": "听雨",
+      "source": "量子位",
+      "publishedAt": "2026-12-23T14:10:35Z",
+      "discoveredAt": "2026-12-24T03:01:26Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。从数据基座到统一训练，让具身模型更快跑起来",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "从数据基座到统一训练，让具身模型更快跑起来",
+      "keyIdeas": [
+        "核心信号围绕“面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 3.9,
+        "novelty": 3.6,
+        "aiProductImpact": 4.3,
+        "personalRelevance": 3.9
+      },
+      "finalScore": 80.8,
+      "preRankingScore": 68.93,
       "readingTier": "signal",
       "socialSignals": {},
       "contentAvailability": "full",
-      "estimatedReadingMinutes": 6,
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    },
+    {
+      "id": "a38e0752400074",
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "titleZh": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "url": "https://www.qbitai.com/2026/12/519067.html",
+      "author": "量子位的朋友们",
+      "source": "量子位",
+      "publishedAt": "2026-12-23T10:32:35Z",
+      "discoveredAt": "2026-12-24T03:01:26Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+      "keyIdeas": [
+        "核心信号围绕“物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.2,
+        "sourceCredibility": 4.4,
+        "novelty": 3.9,
+        "aiProductImpact": 3.7,
+        "personalRelevance": 3.6
+      },
+      "finalScore": 80.4,
+      "preRankingScore": 68.96,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
       "duplicateSources": []
     }
   ],
