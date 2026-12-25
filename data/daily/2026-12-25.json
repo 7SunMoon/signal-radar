@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T02:54:47Z",
+  "mode": "metadata",
+  "stats": {
+    "discovered": 234,
+    "afterDeduplication": 232,
+    "deepReviewed": 40,
+    "recommended": 8
+  },
+  "articles": [
+    {
+      "id": "4a7ee29efa09e8",
+      "title": "当 AI 把写代码的成本打到零（下篇）：用“双引擎切割 + 六板斧门禁”驯服大模型",
+      "titleZh": "当 AI 把写代码的成本打到零（下篇）：用“双引擎切割 + 六板斧门禁”驯服大模型",
+      "url": "https://www.woshipm.com/ai/6516676.html",
+      "author": "邬翔",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-25T01:24:50Z",
+      "discoveredAt": "2026-12-25T02:54:39Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。当AI开始写代码，复杂系统的失控风险陡增。本文从工具底座、产品流水线到工程实战，拆解一套用确定性规则驯服概率模型的架构方法论：划清“数学与语文”的边界、建立L0-L5单向分层、落地六道防失控铁闸，让AI在规矩内高效干活。 在上篇里，我们聊透了带 AI 做复杂系统时最容易踩的五个大坑：改一处崩一片、代码写着写着“精神分裂”、缺数据时偷偷瞎猜默认值、“后端全绿前端白屏”，以及靠嘴叮嘱永远防不住的改错死循环。 先说适用边界：这套重装备不是所有项目都用得着。 按“出错代价”和“系统复杂度”切一刀，对号入座即可： 一句话判据：一旦你的项目到了“改一处心里发虚、算错了真要背锅”的阶段，就该上这套重武器；还在验证想法、三天换一次方向的阶段，越轻越好。 下面这张图，不是第一天拍脑袋画出来的完美蓝图，而是踩完所有大坑后，用一道道",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "当AI开始写代码，复杂系统的失控风险陡增。本文从工具底座、产品流水线到工程实战，拆解一套用确定性规则驯服概率模型的架构方法论：划清“数学与语文”的边界、建立L0-L5单向分层、落地六道防失控铁闸，让AI在规矩内高效干活。 在上篇里，我们聊透了带 AI 做复杂系统时最容易踩的五个大坑：改一处崩一片、代码写着写着“精神分裂”、缺数据时偷偷瞎猜默认值、“后端全绿前端白屏”，以及靠嘴叮嘱永远防不住的改错死循环。 先说适用边界：这套重装备不是所有项目都用得着。 按“出错代价”和“系统复杂度”切一刀，对号入座即可： 一句话判据：一旦你的项目到了“改一处心里发虚、算错了真要背锅”的阶段，就该上这套重武器；还在验证想法、三天换一次方向的阶段，越轻越好。 下面这张图，不是第一天拍脑袋画出来的完美蓝图，而是踩完所有大坑后，用一道道硬规矩逼出来的“生存架构”。左边管 产品怎么跑 ，右边管 AI 怎么改代码 ，顶上先划清 谁干什么活 。 一、工具底座：划一道“黄金切割线”，让合适的人干合适的活 （先分清两条线：这一章和下一章说的“数学 vs 语文课代表”，讲的是 做出来的工具本身自己怎么跑 ；后面第三章的“六板斧”，才是 我们怎么带 AI 把这个工具写出来、管起来 。） 想让 AI 在复杂项目里老实干活，第一步不是把提示词写得多花哨，而是先划清边界—— 绝对不能让同一个“靠感觉猜概率”的模型，既当写手又当裁判。 我们把底层能力一分为二： “数学课代表” 和 “语文课代表” 。 举个最接地气的例子：处理外部五花八门的“野生表格”。 客户发来的表格永远列名乱序、中英文混杂、单位不统一。以前靠程序员硬写几千行兼容代码，改到怀疑人生；现在如果全丢给大模型算，数字又经常算错。最省心的分工方式是： 已知的常见表头直接查词典秒级命中；遇到词典没见过的新表头，先让语文课代表（AI）“翻译”成标准字段，确认后立刻沉淀进对照表，后面单位换算和硬规则检查全交给数学课代表 ——既省掉十倍苦力代码，又守住了 100% 的计算靠谱度。 同样的道理也适用于“画图排版”。大模型只有文字思维，没有真正的二维空间感。让它从零手写复杂的自动连线排版，就像让闭着眼睛的算术生去走迷宫，改好这一根线、另一根线又穿插打架。 正确姿势是把复杂排版、避障绕线直接交给成熟的现成布局工具去算 ，AI 只负责调样式和接数据，十分钟就能彻底收工。 真正的高手，会不断把“语文题”做成“数学题” 很多团队搭完双引擎就以为万事大吉了。但上线半年后会发现：如果边界不动，系统里依然有一堆地方靠大模型“看着办”，哪天模型一升级，结果照样飘。真正能让系统越跑越稳的进化方向，是 不断缩小语文地盘、扩大数学地盘 ： 这里还有两个额外红利： 第一，定规则时也要防 AI 偷懒——能用通用逻辑算明白的，绝不靠死记硬背的关键词硬凑；第二，把经验沉淀在模型之外的规则",
+      "keyIdeas": [
+        "核心信号围绕“当 AI 把写代码的成本打到零（下篇）：用“双引擎切割 + 六板斧门禁”驯服大模型”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "当 AI 把写代码的成本打到零（下篇）：用“双引擎切割 + 六板斧门禁”驯服大模型",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 4.5,
+        "argumentDepth": 4.5,
+        "evidenceQuality": 3.8,
+        "nonConsensusValue": 4.5,
+        "transferability": 4.5,
+        "personalRelevance": 4.5
+      },
+      "finalScore": 87.9,
+      "preRankingScore": 74.85,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
+      "id": "2681d5c6d9d835",
+      "title": "New Inkling Interaction Model",
+      "titleZh": "New Inkling Interaction Model",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "author": "maxall4",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-22T19:03:56Z",
+      "discoveredAt": "2026-12-25T02:54:33Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“New Inkling Interaction Model”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "New Inkling Interaction Model",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.4,
+        "sourceCredibility": 3.8,
+        "novelty": 4.3,
+        "aiProductImpact": 4.0,
+        "personalRelevance": 3.8
+      },
+      "finalScore": 82.4,
+      "preRankingScore": 69.8,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 219,
+        "comments": 43,
+        "hnUrl": "https://news.ycombinator.com/item?id=51011477"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 20,
+      "duplicateSources": []
+    },
+    {
+      "id": "2596881b37d86e",
+      "title": "50万商品库、覆盖200多国，AI Agent盯上出海App的电商生意",
+      "titleZh": "50万商品库、覆盖200多国，AI Agent盯上出海App的电商生意",
+      "url": "https://www.woshipm.com/ai/6516752.html",
+      "author": "扬帆出海",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-25T02:29:28Z",
+      "discoveredAt": "2026-12-25T02:54:39Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。短剧、AI 社交、内容社区里的种草场景，如何从被种草到下单？YCDrop 用 50 万商品库、覆盖 200 多个国家的供应链，推出面向出海 App 的 AI 电商引擎，文章拆解从选品、商城接入到跨境履约的流程。 当海外用户正沉浸在一部短剧中，剧情里的晚宴场景突然出现了一件让人眼前一亮的礼服，或是女主佩戴的一对耳环。对感兴趣的用户来说，剧情带来的情绪刺激还没消退，对同款商品的 购买 需求 可能已经产生。 但从“被种草”到“完成购买”，中间往往还隔着一段距离。用户需要截图、跳出App，再打开购物平台搜索同款、比价、下单。原本由内容端激发的消费需求，就这样 流向了其他平台 。 对于短剧、AI社交、内容社区等拥有稳定用户流量的出海App来说，这意味着一个新的变现空间：能否在内容消费与实物消费之间建立更直接的连接，把用户",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "短剧、AI 社交、内容社区里的种草场景，如何从被种草到下单？YCDrop 用 50 万商品库、覆盖 200 多个国家的供应链，推出面向出海 App 的 AI 电商引擎，文章拆解从选品、商城接入到跨境履约的流程。 当海外用户正沉浸在一部短剧中，剧情里的晚宴场景突然出现了一件让人眼前一亮的礼服，或是女主佩戴的一对耳环。对感兴趣的用户来说，剧情带来的情绪刺激还没消退，对同款商品的 购买 需求 可能已经产生。 但从“被种草”到“完成购买”，中间往往还隔着一段距离。用户需要截图、跳出App，再打开购物平台搜索同款、比价、下单。原本由内容端激发的消费需求，就这样 流向了其他平台 。 对于短剧、AI社交、内容社区等拥有稳定用户流量的出海App来说，这意味着一个新的变现空间：能否在内容消费与实物消费之间建立更直接的连接，把用户在站内产生的兴趣转化为 实际订单 。 YCDrop正在尝试解决这类问题。其推出了面向海外App和网站的 AI电商引擎 ，试图将商品运营与跨境履约整合起来，让原本以内容为核心的产品，也能以相对轻量的方式 尝试站内电商 。 四个环节，AI Agent把，App做电商的流程拆开了 一家App出海团队想做实物电商，面临的首要痛点是 缺乏电商运营经验 。内容团队擅长打磨剧情和产品交互，但在选品、制作商品详情页、处理海外订单及售后方面，往往需要从头搭建能力。 对此，YCDrop给出的方案是“ AI辅助运营+人工复核把关 ”：出海团队保留选品、定价和商品展示位置等核心决策权，AI负责前期的信息处理和日常运营，专业顾问则参与选品复核、报价和供应链协调。 在最前端的选品环节，团队可以提供短剧剧情、社区帖子或AI角色设定等内容，让 AI 尝试从中提取潜在的消费要素，再从 50万+ 商品库 中 匹配 同款或相近款。 YCDrop选品演示 例如，在短剧《The Heiress Returns》第12集的一段晚宴剧情中，女主佩戴了母亲留下的珍珠耳环，身穿香槟色丝质衬衫，手拿一只链条小包。AI从这段剧情描述中识别出三件商品，并在商品库中匹配相应款式。 这意味着，过去传统电商依赖搜索关键词和销售数据寻找商品的模式 已经改变 。如今，可让AI先从内容本身理解用户可能感兴趣的商品，再将商品匹配与内容场景结合起来。 选定商品后， 商品上架与本土化 是第二道门槛。面对不同国家和地区的用户，商品标题、详情介绍、规格说明和常见问题都需要适配当地语言。YCDrop将这一环节交给 AI辅助 完成，减少人工逐项制作多语言商品页的工作量。 商品正式上线后，基础 客服 则接过日常的订单响应工作。面向海外用户的时差和语言障碍， AI助手 能够协助处理常见订单咨询、商品属性解答以及基础售后问答，及时承接用户在下单前后的疑问，减轻内容团队的人力消耗。 而在交易跑起来之后，第四个环节的 销售复盘与运营分析 则帮",
+      "keyIdeas": [
+        "核心信号围绕“50万商品库、覆盖200多国，AI Agent盯上出海App的电商生意”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "50万商品库、覆盖200多国，AI Agent盯上出海App的电商生意",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 3.9,
+        "argumentDepth": 4.1,
+        "evidenceQuality": 4.1,
+        "nonConsensusValue": 3.9,
+        "transferability": 4.0,
+        "personalRelevance": 4.3
+      },
+      "finalScore": 80.9,
+      "preRankingScore": 74.96,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 4,
+      "duplicateSources": []
+    },
+    {
+      "id": "d259095bd86aa2",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "titleZh": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "author": "theanonymousone",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-24T11:33:09Z",
+      "discoveredAt": "2026-12-25T02:54:33Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Jensen Huang says Nvidia will now be a frontier AI model company”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Jensen Huang says Nvidia will now be a frontier ",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 3.7,
+        "novelty": 4.4,
+        "aiProductImpact": 3.6,
+        "personalRelevance": 4.0
+      },
+      "finalScore": 80.6,
+      "preRankingScore": 79.46,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 1104,
+        "comments": 672,
+        "hnUrl": "https://news.ycombinator.com/item?id=51036170"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 6,
+      "duplicateSources": []
+    },
+    {
+      "id": "28d968d7b7b008",
+      "title": "Opening an OpenAI Office in Canada",
+      "titleZh": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "author": "",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "discoveredAt": "2026-12-25T02:54:32Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "keyIdeas": [
+        "核心信号围绕“Opening an OpenAI Office in Canada”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Opening an OpenAI Office in Canada",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.4,
+        "sourceCredibility": 3.8,
+        "novelty": 4.4,
+        "aiProductImpact": 3.6,
+        "personalRelevance": 3.5
+      },
+      "finalScore": 80.6,
+      "preRankingScore": 59.95,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
+      "id": "91e03c4b1a4702",
+      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+      "titleZh": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+      "url": "https://www.qbitai.com/2026/12/519232.html",
+      "author": "田, 晏林",
+      "source": "量子位",
+      "publishedAt": "2026-12-24T06:59:29Z",
+      "discoveredAt": "2026-12-25T02:54:33Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。将大语言模型领域的强化学习方法，用到机器人操作上。",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "将大语言模型领域的强化学习方法，用到机器人操作上。",
+      "keyIdeas": [
+        "核心信号围绕“OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.2,
+        "sourceCredibility": 4.2,
+        "novelty": 4.3,
+        "aiProductImpact": 3.5,
+        "personalRelevance": 3.7
+      },
+      "finalScore": 80.6,
+      "preRankingScore": 68.26,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 4,
+      "duplicateSources": []
+    },
+    {
+      "id": "ec44997c4b82bf",
+      "title": "Getting Started with Open Models",
+      "titleZh": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "author": "abalashov",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-21T14:59:51Z",
+      "discoveredAt": "2026-12-25T02:54:33Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "Author here. This is a tidied-up GiST of a comment thread on another article: https://news.ycombinator.com/item?id=50990354 I apologise for the appearance of self-promotion. I chose a GiST rather than to link back to a company or personal blog to avoid the appearance of advancing one's \"brand\". I'm just trying to get the word out for folks who have heard of open models but haven't taken the leap, and, with the Anthropic news of late, it seemed a good a time as any for this write-up. Suggestions for improvements or clarifications welcome and encouraged.",
+      "keyIdeas": [
+        "核心信号围绕“Getting Started with Open Models”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Getting Started with Open Models",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.0,
+        "sourceCredibility": 4.2,
+        "novelty": 3.8,
+        "aiProductImpact": 4.3,
+        "personalRelevance": 3.5
+      },
+      "finalScore": 80.2,
+      "preRankingScore": 78.19,
+      "readingTier": "signal",
+      "socialSignals": {
+        "points": 761,
+        "comments": 102,
+        "hnUrl": "https://news.ycombinator.com/item?id=50991550"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 22,
+      "duplicateSources": []
+    },
+    {
+      "id": "d23df77e63c000",
+      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "titleZh": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "url": "https://www.qbitai.com/2026/12/519301.html",
+      "author": "思邈",
+      "source": "量子位",
+      "publishedAt": "2026-12-24T09:07:01Z",
+      "discoveredAt": "2026-12-25T02:54:33Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。开源RSI4S-Bench，实测科研Agent递归自我改进",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "开源RSI4S-Bench，实测科研Agent递归自我改进",
+      "keyIdeas": [
+        "核心信号围绕“AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.0,
+        "sourceCredibility": 4.5,
+        "novelty": 3.8,
+        "aiProductImpact": 3.4,
+        "personalRelevance": 3.8
+      },
+      "finalScore": 78.4,
+      "preRankingScore": 68.51,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 4,
+      "duplicateSources": []
+    }
+  ],
+  "errors": []
+}
