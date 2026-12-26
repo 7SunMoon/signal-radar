@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T02:46:58Z",
+  "mode": "metadata",
+  "stats": {
+    "discovered": 234,
+    "afterDeduplication": 232,
+    "deepReviewed": 40,
+    "recommended": 8
+  },
+  "articles": [
+    {
+      "id": "30dc218e5319d8",
+      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+      "titleZh": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+      "url": "https://www.qbitai.com/2026/12/519436.html",
+      "author": "思邈",
+      "source": "量子位",
+      "publishedAt": "2026-12-25T06:04:38Z",
+      "discoveredAt": "2026-12-26T02:46:49Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。模型、MCP、Agent三大网关合一",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "模型、MCP、Agent三大网关合一",
+      "keyIdeas": [
+        "核心信号围绕“腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.5,
+        "sourceCredibility": 4.5,
+        "novelty": 4.1,
+        "aiProductImpact": 4.1,
+        "personalRelevance": 3.7
+      },
+      "finalScore": 85.2,
+      "preRankingScore": 68.11,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
+      "id": "ed76c0b96ecda0",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "titleZh": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "author": "enraged_camel",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-25T19:58:31Z",
+      "discoveredAt": "2026-12-26T02:46:48Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Anthropic employee confirms Opus 5.6's paranoia ",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.2,
+        "sourceCredibility": 4.3,
+        "novelty": 4.1,
+        "aiProductImpact": 4.6,
+        "personalRelevance": 3.9
+      },
+      "finalScore": 85.0,
+      "preRankingScore": 78.57,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 235,
+        "comments": 135,
+        "hnUrl": "https://news.ycombinator.com/item?id=51053188"
+      },
+      "contentAvailability": "partial",
+      "estimatedReadingMinutes": null,
+      "duplicateSources": []
+    },
+    {
+      "id": "4f2ac1f0415820",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "titleZh": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "author": "dmitriisn",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-25T15:34:21Z",
+      "discoveredAt": "2026-12-26T02:46:48Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine? That would explain these subsidized $20/$200 subscriptions.",
+      "keyIdeas": [
+        "核心信号围绕“Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Ask HN: Does Anthropic use opted-out Claude trac",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 4.0,
+        "novelty": 4.1,
+        "aiProductImpact": 4.6,
+        "personalRelevance": 3.7
+      },
+      "finalScore": 84.0,
+      "preRankingScore": 84.75,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 260,
+        "comments": 174,
+        "hnUrl": "https://news.ycombinator.com/item?id=51050528"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 22,
+      "duplicateSources": []
+    },
+    {
+      "id": "8f8255aa3ed9ec",
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "titleZh": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "url": "https://www.qbitai.com/2026/12/519486.html",
+      "author": "听雨",
+      "source": "量子位",
+      "publishedAt": "2026-12-25T07:27:55Z",
+      "discoveredAt": "2026-12-26T02:46:49Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。Adam之父也差点丢饭碗",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "Adam之父也差点丢饭碗",
+      "keyIdeas": [
+        "核心信号围绕“卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 4.5,
+        "novelty": 3.6,
+        "aiProductImpact": 4.1,
+        "personalRelevance": 4.4
+      },
+      "finalScore": 83.4,
+      "preRankingScore": 68.19,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
+      "id": "28d968d7b7b008",
+      "title": "Opening an OpenAI Office in Canada",
+      "titleZh": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "author": "",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "discoveredAt": "2026-12-26T02:46:47Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "keyIdeas": [
+        "核心信号围绕“Opening an OpenAI Office in Canada”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Opening an OpenAI Office in Canada",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.4,
+        "sourceCredibility": 3.8,
+        "novelty": 4.4,
+        "aiProductImpact": 3.6,
+        "personalRelevance": 3.5
+      },
+      "finalScore": 80.6,
+      "preRankingScore": 57.56,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
+      "id": "3590d23df6020f",
+      "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+      "titleZh": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+      "url": "https://www.qbitai.com/2026/12/519467.html",
+      "author": "听雨",
+      "source": "量子位",
+      "publishedAt": "2026-12-25T07:24:56Z",
+      "discoveredAt": "2026-12-26T02:46:49Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。脏数据清洗、网页开发一句话搞定",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "脏数据清洗、网页开发一句话搞定",
+      "keyIdeas": [
+        "核心信号围绕“谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.1,
+        "sourceCredibility": 4.5,
+        "novelty": 3.9,
+        "aiProductImpact": 4.0,
+        "personalRelevance": 4.0
+      },
+      "finalScore": 82.2,
+      "preRankingScore": 68.21,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 4,
+      "duplicateSources": []
+    },
+    {
+      "id": "43919d176085cc",
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "titleZh": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "author": "johnnysilicio",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-25T17:48:18Z",
+      "discoveredAt": "2026-12-26T02:46:48Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Show HN: Rogue – Edit open-weight language models without using a refusal vector”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Show HN: Rogue – Edit open-weight language model",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 3.9,
+        "sourceCredibility": 4.5,
+        "novelty": 4.5,
+        "aiProductImpact": 3.8,
+        "personalRelevance": 3.5
+      },
+      "finalScore": 81.6,
+      "preRankingScore": 65.85,
+      "readingTier": "signal",
+      "socialSignals": {
+        "points": 69,
+        "comments": 9,
+        "hnUrl": "https://news.ycombinator.com/item?id=51051890"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 8,
+      "duplicateSources": []
+    },
+    {
+      "id": "a63f6d43c1a795",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "titleZh": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "url": "https://www.qbitai.com/2026/12/519501.html",
+      "author": "量子位的朋友们",
+      "source": "量子位",
+      "publishedAt": "2026-12-25T07:33:54Z",
+      "discoveredAt": "2026-12-26T02:46:49Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。12月25日，腾讯云通过官方公众号介绍与MiniMax在大模型研发领域的最新合作进展。 过去一年，随着MiniMax从M2.5一路迭代至M4，其在腾讯云上单日创建的沙箱峰值已超千万个。围绕多代大模型的研发需求，腾讯云重构了沙箱底层的调度、网络和存储架构，将多个资源交付环节的耗时从秒级缩短至毫秒级。 在大模型的“后训练”阶段（即模型完成基础学习后，通过实战进一步提升复杂任务能力的阶段），强化学习是核心手段。为了让模型在真实场景中反复试错，研发团队需要为其提供“沙箱”。每个沙箱都相当于一台独立的虚拟计算机，大模型可以在里面编写代码、运行程序、操作浏览器，并根据执行结果不断调整自身策略。 在强化学习中，模型的推理和参数更新依赖GPU，但代码执行、环境交互等沙箱任务大量消耗CPU资源。如果沙箱准备太慢，昂贵的GPU就只",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 3.6,
+        "sourceCredibility": 4.5,
+        "novelty": 4.4,
+        "aiProductImpact": 3.6,
+        "personalRelevance": 3.4
+      },
+      "finalScore": 78.4,
+      "preRankingScore": 68.08,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    }
+  ],
+  "errors": []
+}
