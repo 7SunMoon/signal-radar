@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T02:46:58Z",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T02:17:16Z",
   "mode": "metadata",
   "stats": {
     "discovered": 234,
@@ -11,55 +11,97 @@
   },
   "articles": [
     {
-      "id": "30dc218e5319d8",
-      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
-      "titleZh": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
-      "url": "https://www.qbitai.com/2026/12/519436.html",
-      "author": "思邈",
-      "source": "量子位",
-      "publishedAt": "2026-12-25T06:04:38Z",
-      "discoveredAt": "2026-12-26T02:46:49Z",
+      "id": "e67be5393d5e4b",
+      "title": "实测 Seedance 2.6：字节为什么拒绝打视频模型的价格战？",
+      "titleZh": "实测 Seedance 2.6：字节为什么拒绝打视频模型的价格战？",
+      "url": "https://www.woshipm.com/ai/6517604.html",
+      "author": "Z Finance",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-26T09:39:19Z",
+      "discoveredAt": "2026-12-27T02:17:09Z",
       "language": "zh-CN",
-      "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。模型、MCP、Agent三大网关合一",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。Seedance 2.6 旗舰版没去凑超长时长的热闹，生成上限停在 30 秒，标准 API 报价与 2.5 分毫不差，还砍掉了 480p 与 Draft 模式。文章用 5 组测试对比 2.6、2.6 Flash 与 HappyWan、MAGI-2，拆解字节为何拒绝打价格战。 12 月中旬的视频模型圈，气氛活像一场年末清仓大促。多款模型接连下场，单次生成时长从 30 秒一路飙到 45 秒甚至 60 秒，1080p 的单价也被硬生生压进了五六毛钱的区间。 而且，这轮追赶并不只是价格上的热闹。行业内部人士在实测后也认为， HappyWan 的综合水准已与 Seedance 2.5 不相上下、处于同一梯队；Sand.ai 的 MAGI-2 则接近 2.5 的水平，且具备开源和低价优势 。 在对手已经逼近甚至追平上一代主",
       "translationZh": "",
       "translationStatus": "not-needed",
-      "sourceSnippet": "模型、MCP、Agent三大网关合一",
+      "sourceSnippet": "Seedance 2.6 旗舰版没去凑超长时长的热闹，生成上限停在 30 秒，标准 API 报价与 2.5 分毫不差，还砍掉了 480p 与 Draft 模式。文章用 5 组测试对比 2.6、2.6 Flash 与 HappyWan、MAGI-2，拆解字节为何拒绝打价格战。 12 月中旬的视频模型圈，气氛活像一场年末清仓大促。多款模型接连下场，单次生成时长从 30 秒一路飙到 45 秒甚至 60 秒，1080p 的单价也被硬生生压进了五六毛钱的区间。 而且，这轮追赶并不只是价格上的热闹。行业内部人士在实测后也认为， HappyWan 的综合水准已与 Seedance 2.5 不相上下、处于同一梯队；Sand.ai 的 MAGI-2 则接近 2.5 的水平，且具备开源和低价优势 。 在对手已经逼近甚至追平上一代主力的局面下，轮到字节出牌时，风格却显得颇为克制。12 月 16 日上海火山引擎 FORCE 冬季大会上，字节预发布 Seedance 2.6 与 2.6 Flash。 Seedance 2.6 旗舰版没去凑超长时长的热闹，上限依然停在 30 秒，标准 API 报价与上一代 2.5 分毫不差，甚至砍掉了 480p 分辨率和低成本试错用的 Draft 样片模式。 而就在刚刚，字节刚完成一轮密集的大模型组织重组：集团 CEO 梁汝波亲自兼任 Seed Model 部门负责人，AI 一号位吴永辉离职，而 Seedance 研发负责人曾妍则在统领视频模型的同时，把即梦的模型算法团队也收编了进来。 把研发和产品攥得更紧之后，字节却交出了一份看起来最不讨好价格敏感用户的定价表。Seedance 2.6 凭什么不跟着降价？对比 2.5，它的真实提升值不值这个价差？便宜一半多的 Flash 又够不够用？我们直接进实测找答案。 01 Seedance 2.6 实测记录 先来测试电商广告。我只提了一个初步想法，让 Seedream 5.5 生成一款运动鞋的四种配色素材。这套流程很顺利，只要先定好一个样板，后续更换配色非常稳定。 后面的分镜提示词，我是直接和即梦的 Agent 多轮对话一起打磨出来的。 目前即梦这套产品形态对不同阶段的用户分得很清楚：新手可以一路和 Agent 对话，把参考资产、分镜和提示词慢慢磨出来；熟悉工作流的高手，则可以直接进画布自己排布操作。 这一轮拿 2.6 旗舰版和 2.6 Flash 跑同一套提示词。正常情况下，两者的积分消耗差得还是很大的。 单次直出的成片如下： Seedance 2.6： Seedance 2.6 Flash： 两条片子的画面质量其实不分伯仲，提示词遵循和整体剪辑节奏都拿捏得很稳。如果只是常规的电商展示类广告，2.6 Flash 的性价比优势已经很明显。 再往上加一点复杂度，我挑了产品口播这个更考验综合能力的场景，测试 2.6",
       "keyIdeas": [
-        "核心信号围绕“腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“实测 Seedance 2.6：字节为什么拒绝打视频模型的价格战？”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+        "实测 Seedance 2.6：字节为什么拒绝打视频模型的价格战？",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 4.1,
+        "argumentDepth": 4.3,
+        "evidenceQuality": 4.5,
+        "nonConsensusValue": 4.1,
+        "transferability": 4.5,
+        "personalRelevance": 4.5
+      },
+      "finalScore": 86.4,
+      "preRankingScore": 73.34,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 7,
+      "duplicateSources": []
+    },
+    {
+      "id": "229848f6663e24",
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "titleZh": "千次才5元！DeepSeek开放图片搜索API",
+      "url": "https://www.qbitai.com/2026/12/519626.html",
+      "author": "梦瑶",
+      "source": "量子位",
+      "publishedAt": "2026-12-26T06:14:29Z",
+      "discoveredAt": "2026-12-27T02:17:09Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。支持以文搜图、以图搜图及局部区域搜索。",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "支持以文搜图、以图搜图及局部区域搜索。",
+      "keyIdeas": [
+        "核心信号围绕“千次才5元！DeepSeek开放图片搜索API”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "千次才5元！DeepSeek开放图片搜索API",
         "ai-news"
       ],
       "importantTerms": [],
       "scores": {
-        "eventImpact": 4.5,
-        "sourceCredibility": 4.5,
-        "novelty": 4.1,
-        "aiProductImpact": 4.1,
-        "personalRelevance": 3.7
+        "eventImpact": 4.3,
+        "sourceCredibility": 4.4,
+        "novelty": 4.4,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 3.9
       },
-      "finalScore": 85.2,
-      "preRankingScore": 68.11,
+      "finalScore": 86.4,
+      "preRankingScore": 68.19,
       "readingTier": "worth-reading",
       "socialSignals": {},
       "contentAvailability": "full",
-      "estimatedReadingMinutes": 3,
+      "estimatedReadingMinutes": 2,
       "duplicateSources": []
     },
     {
-      "id": "ed76c0b96ecda0",
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "titleZh": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "author": "enraged_camel",
+      "id": "ca76c4c363a986",
+      "title": "US bill would require identity checks to download certain AI models",
+      "titleZh": "US bill would require identity checks to download certain AI models",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "author": "rasengan0",
       "source": "Hacker News",
-      "publishedAt": "2026-12-25T19:58:31Z",
-      "discoveredAt": "2026-12-26T02:46:48Z",
+      "publishedAt": "2026-12-26T23:38:35Z",
+      "discoveredAt": "2026-12-27T02:17:08Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
@@ -67,13 +109,13 @@
       "translationStatus": "pending",
       "sourceSnippet": "",
       "keyIdeas": [
-        "核心信号围绕“Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“US bill would require identity checks to download certain AI models”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "Anthropic employee confirms Opus 5.6's paranoia ",
+        "US bill would require identity checks to downloa",
         "ai-news"
       ],
       "importantTerms": [
@@ -83,47 +125,47 @@
         }
       ],
       "scores": {
-        "eventImpact": 4.2,
-        "sourceCredibility": 4.3,
-        "novelty": 4.1,
-        "aiProductImpact": 4.6,
-        "personalRelevance": 3.9
+        "eventImpact": 4.5,
+        "sourceCredibility": 4.2,
+        "novelty": 3.6,
+        "aiProductImpact": 4.0,
+        "personalRelevance": 4.5
       },
-      "finalScore": 85.0,
-      "preRankingScore": 78.57,
+      "finalScore": 83.2,
+      "preRankingScore": 68.49,
       "readingTier": "worth-reading",
       "socialSignals": {
-        "points": 235,
-        "comments": 135,
-        "hnUrl": "https://news.ycombinator.com/item?id=51053188"
+        "points": 93,
+        "comments": 33,
+        "hnUrl": "https://news.ycombinator.com/item?id=51068225"
       },
-      "contentAvailability": "partial",
-      "estimatedReadingMinutes": null,
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 13,
       "duplicateSources": []
     },
     {
-      "id": "4f2ac1f0415820",
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "titleZh": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "author": "dmitriisn",
+      "id": "76ae0a6247fe05",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "titleZh": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "author": "thelamer",
       "source": "Hacker News",
-      "publishedAt": "2026-12-25T15:34:21Z",
-      "discoveredAt": "2026-12-26T02:46:48Z",
+      "publishedAt": "2026-12-26T15:10:46Z",
+      "discoveredAt": "2026-12-27T02:17:08Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
       "translationZh": "",
       "translationStatus": "pending",
-      "sourceSnippet": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine? That would explain these subsidized $20/$200 subscriptions.",
+      "sourceSnippet": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try because they are all building their own things. All this code needs direction we are drowning in it and no one is acting as any kind of ringleader, many of these agents would be better off giving people a multiple choice list of things they want their tokens going to and letting larger scale orgs define the tasks so we could at least get something of value out on the other side.",
       "keyIdeas": [
-        "核心信号围绕“Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“Tell HN: Everyone is building something and no one is using anything”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "Ask HN: Does Anthropic use opted-out Claude trac",
+        "Tell HN: Everyone is building something and no o",
         "ai-news"
       ],
       "importantTerms": [
@@ -133,63 +175,22 @@
         }
       ],
       "scores": {
-        "eventImpact": 4.3,
-        "sourceCredibility": 4.0,
-        "novelty": 4.1,
-        "aiProductImpact": 4.6,
-        "personalRelevance": 3.7
+        "eventImpact": 3.7,
+        "sourceCredibility": 4.5,
+        "novelty": 3.8,
+        "aiProductImpact": 4.7,
+        "personalRelevance": 4.3
       },
-      "finalScore": 84.0,
-      "preRankingScore": 84.75,
+      "finalScore": 82.8,
+      "preRankingScore": 87.66,
       "readingTier": "worth-reading",
       "socialSignals": {
-        "points": 260,
-        "comments": 174,
-        "hnUrl": "https://news.ycombinator.com/item?id=51050528"
+        "points": 1341,
+        "comments": 969,
+        "hnUrl": "https://news.ycombinator.com/item?id=51061881"
       },
       "contentAvailability": "full",
       "estimatedReadingMinutes": 22,
-      "duplicateSources": []
-    },
-    {
-      "id": "8f8255aa3ed9ec",
-      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
-      "titleZh": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
-      "url": "https://www.qbitai.com/2026/12/519486.html",
-      "author": "听雨",
-      "source": "量子位",
-      "publishedAt": "2026-12-25T07:27:55Z",
-      "discoveredAt": "2026-12-26T02:46:49Z",
-      "language": "zh-CN",
-      "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。Adam之父也差点丢饭碗",
-      "translationZh": "",
-      "translationStatus": "not-needed",
-      "sourceSnippet": "Adam之父也差点丢饭碗",
-      "keyIdeas": [
-        "核心信号围绕“卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
-        "ai-news"
-      ],
-      "importantTerms": [],
-      "scores": {
-        "eventImpact": 4.3,
-        "sourceCredibility": 4.5,
-        "novelty": 3.6,
-        "aiProductImpact": 4.1,
-        "personalRelevance": 4.4
-      },
-      "finalScore": 83.4,
-      "preRankingScore": 68.19,
-      "readingTier": "worth-reading",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 3,
       "duplicateSources": []
     },
     {
@@ -200,7 +201,7 @@
       "author": "",
       "source": "OpenAI News",
       "publishedAt": "2026-12-22T00:00:00Z",
-      "discoveredAt": "2026-12-26T02:46:47Z",
+      "discoveredAt": "2026-12-27T02:17:07Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
@@ -231,7 +232,7 @@
         "personalRelevance": 3.5
       },
       "finalScore": 80.6,
-      "preRankingScore": 57.56,
+      "preRankingScore": 55.21,
       "readingTier": "worth-reading",
       "socialSignals": {},
       "contentAvailability": "full",
@@ -239,55 +240,14 @@
       "duplicateSources": []
     },
     {
-      "id": "3590d23df6020f",
-      "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
-      "titleZh": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
-      "url": "https://www.qbitai.com/2026/12/519467.html",
-      "author": "听雨",
-      "source": "量子位",
-      "publishedAt": "2026-12-25T07:24:56Z",
-      "discoveredAt": "2026-12-26T02:46:49Z",
-      "language": "zh-CN",
-      "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。脏数据清洗、网页开发一句话搞定",
-      "translationZh": "",
-      "translationStatus": "not-needed",
-      "sourceSnippet": "脏数据清洗、网页开发一句话搞定",
-      "keyIdeas": [
-        "核心信号围绕“谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
-        "ai-news"
-      ],
-      "importantTerms": [],
-      "scores": {
-        "eventImpact": 4.1,
-        "sourceCredibility": 4.5,
-        "novelty": 3.9,
-        "aiProductImpact": 4.0,
-        "personalRelevance": 4.0
-      },
-      "finalScore": 82.2,
-      "preRankingScore": 68.21,
-      "readingTier": "signal",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 4,
-      "duplicateSources": []
-    },
-    {
-      "id": "43919d176085cc",
-      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "titleZh": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "url": "https://github.com/italianconcerto/roguelm",
-      "author": "johnnysilicio",
+      "id": "1cb23b769cfbd9",
+      "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+      "titleZh": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+      "url": "https://github.com/MuhammadSadiyev/zllm",
+      "author": "xabarquti",
       "source": "Hacker News",
-      "publishedAt": "2026-12-25T17:48:18Z",
-      "discoveredAt": "2026-12-26T02:46:48Z",
+      "publishedAt": "2026-12-26T20:11:08Z",
+      "discoveredAt": "2026-12-27T02:17:08Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
@@ -295,13 +255,13 @@
       "translationStatus": "pending",
       "sourceSnippet": "",
       "keyIdeas": [
-        "核心信号围绕“Show HN: Rogue – Edit open-weight language models without using a refusal vector”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "Show HN: Rogue – Edit open-weight language model",
+        "zLLM: CPU, GPU and NVMe acceleration primitives ",
         "ai-news"
       ],
       "importantTerms": [
@@ -311,63 +271,104 @@
         }
       ],
       "scores": {
-        "eventImpact": 3.9,
-        "sourceCredibility": 4.5,
-        "novelty": 4.5,
-        "aiProductImpact": 3.8,
-        "personalRelevance": 3.5
+        "eventImpact": 4.4,
+        "sourceCredibility": 4.4,
+        "novelty": 4.2,
+        "aiProductImpact": 3.5,
+        "personalRelevance": 3.9
       },
-      "finalScore": 81.6,
-      "preRankingScore": 65.85,
+      "finalScore": 82.6,
+      "preRankingScore": 63.09,
       "readingTier": "signal",
       "socialSignals": {
-        "points": 69,
-        "comments": 9,
-        "hnUrl": "https://news.ycombinator.com/item?id=51051890"
+        "points": 14,
+        "comments": 0,
+        "hnUrl": "https://news.ycombinator.com/item?id=51066020"
       },
       "contentAvailability": "full",
-      "estimatedReadingMinutes": 8,
+      "estimatedReadingMinutes": 5,
       "duplicateSources": []
     },
     {
-      "id": "a63f6d43c1a795",
-      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "titleZh": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "url": "https://www.qbitai.com/2026/12/519501.html",
-      "author": "量子位的朋友们",
+      "id": "d13780cf3d14e6",
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "titleZh": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "url": "https://www.qbitai.com/2026/12/519541.html",
+      "author": "梦瑶",
       "source": "量子位",
-      "publishedAt": "2026-12-25T07:33:54Z",
-      "discoveredAt": "2026-12-26T02:46:49Z",
+      "publishedAt": "2026-12-26T01:53:26Z",
+      "discoveredAt": "2026-12-27T02:17:09Z",
       "language": "zh-CN",
       "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。12月25日，腾讯云通过官方公众号介绍与MiniMax在大模型研发领域的最新合作进展。 过去一年，随着MiniMax从M2.5一路迭代至M4，其在腾讯云上单日创建的沙箱峰值已超千万个。围绕多代大模型的研发需求，腾讯云重构了沙箱底层的调度、网络和存储架构，将多个资源交付环节的耗时从秒级缩短至毫秒级。 在大模型的“后训练”阶段（即模型完成基础学习后，通过实战进一步提升复杂任务能力的阶段），强化学习是核心手段。为了让模型在真实场景中反复试错，研发团队需要为其提供“沙箱”。每个沙箱都相当于一台独立的虚拟计算机，大模型可以在里面编写代码、运行程序、操作浏览器，并根据执行结果不断调整自身策略。 在强化学习中，模型的推理和参数更新依赖GPU，但代码执行、环境交互等沙箱任务大量消耗CPU资源。如果沙箱准备太慢，昂贵的GPU就只",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。6.3 Astra薅羊毛，薅了个寂寞",
       "translationZh": "",
       "translationStatus": "not-needed",
-      "sourceSnippet": "",
+      "sourceSnippet": "6.3 Astra薅羊毛，薅了个寂寞",
       "keyIdeas": [
-        "核心信号围绕“腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“GPT-6.3 Astra视频压缩算法，被逆向了！”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+        "GPT-6.3 Astra视频压缩算法，被逆向了！",
         "ai-news"
       ],
       "importantTerms": [],
       "scores": {
-        "eventImpact": 3.6,
-        "sourceCredibility": 4.5,
-        "novelty": 4.4,
-        "aiProductImpact": 3.6,
-        "personalRelevance": 3.4
+        "eventImpact": 4.5,
+        "sourceCredibility": 3.9,
+        "novelty": 3.6,
+        "aiProductImpact": 4.3,
+        "personalRelevance": 3.6
       },
-      "finalScore": 78.4,
-      "preRankingScore": 68.08,
+      "finalScore": 81.4,
+      "preRankingScore": 67.74,
       "readingTier": "signal",
       "socialSignals": {},
       "contentAvailability": "full",
       "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    },
+    {
+      "id": "4e7bf332ff97cf",
+      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+      "titleZh": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+      "url": "https://www.qbitai.com/2026/12/519664.html",
+      "author": "henry",
+      "source": "量子位",
+      "publishedAt": "2026-12-26T06:31:51Z",
+      "discoveredAt": "2026-12-27T02:17:09Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。从精准归因到能力演进",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "从精准归因到能力演进",
+      "keyIdeas": [
+        "核心信号围绕“让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 3.4,
+        "sourceCredibility": 4.2,
+        "novelty": 4.4,
+        "aiProductImpact": 4.0,
+        "personalRelevance": 3.6
+      },
+      "finalScore": 78.0,
+      "preRankingScore": 68.12,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 5,
       "duplicateSources": []
     }
   ],
