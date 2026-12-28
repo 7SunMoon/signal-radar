@@ -1,0 +1,373 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T02:41:44Z",
+  "mode": "metadata",
+  "stats": {
+    "discovered": 235,
+    "afterDeduplication": 233,
+    "deepReviewed": 40,
+    "recommended": 8
+  },
+  "articles": [
+    {
+      "id": "c925bd0f32229b",
+      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+      "titleZh": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+      "url": "https://www.qbitai.com/2026/12/519715.html",
+      "author": "量子位的朋友们",
+      "source": "量子位",
+      "publishedAt": "2026-12-26T11:41:30Z",
+      "discoveredAt": "2026-12-28T02:41:36Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
+      "keyIdeas": [
+        "核心信号围绕“蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.4,
+        "sourceCredibility": 4.4,
+        "novelty": 4.2,
+        "aiProductImpact": 3.8,
+        "personalRelevance": 4.5
+      },
+      "finalScore": 85.0,
+      "preRankingScore": 66.55,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 1,
+      "duplicateSources": []
+    },
+    {
+      "id": "9715a9f88bb045",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "titleZh": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "author": "sebastian_z",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-27T15:05:27Z",
+      "discoveredAt": "2026-12-28T02:41:35Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Model_Citizens: 40th Chaos Communication Congress”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Model_Citizens: 40th Chaos Communication Congres",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.4,
+        "sourceCredibility": 3.8,
+        "novelty": 4.6,
+        "aiProductImpact": 4.0,
+        "personalRelevance": 4.3
+      },
+      "finalScore": 84.6,
+      "preRankingScore": 76.57,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 224,
+        "comments": 106,
+        "hnUrl": "https://news.ycombinator.com/item?id=51074580"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 1,
+      "duplicateSources": []
+    },
+    {
+      "id": "4d278b61b2917f",
+      "title": "WorkBuddy 从入门到精通万字长文",
+      "titleZh": "WorkBuddy 从入门到精通万字长文",
+      "url": "https://www.woshipm.com/ai/6514043.html",
+      "author": "数字生命king",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-28T01:05:16Z",
+      "discoveredAt": "2026-12-28T02:41:36Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。手机里装着豆包、DeepSeek、元宝，却还是问一句答一句？作者用三道坎串起 WorkBuddy 从入门到精通：从聊天到干活、从会装到会用、从自己用到顶一支团队，附新手最常翻车的 10 个地方与 7 天上手计划。 你身边肯定有这样的人：手机里装了好几个 AI，豆包、DeepSeek、元宝都有。 但用来用去，还是问一句、答一句。查个资料，写段文案，然后复制、粘贴，自己再改半天。 说实话，这样用 AI，跟用一个聪明点的搜索框没什么区别。 如果 AI 还没替你把一件活从头干到尾，那你其实还没真正开始用 AI。 怎么判断自己用没用对？给你一条很简单的标准： 这一周里，有没有一件真实的工作，是 AI 从头做到尾，最后直接交给你一个能用的文件？ 有，说明你已经上路了。没有，这篇文章就是写给你的。 先说清楚：为什么是 Wor",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "手机里装着豆包、DeepSeek、元宝，却还是问一句答一句？作者用三道坎串起 WorkBuddy 从入门到精通：从聊天到干活、从会装到会用、从自己用到顶一支团队，附新手最常翻车的 10 个地方与 7 天上手计划。 你身边肯定有这样的人：手机里装了好几个 AI，豆包、DeepSeek、元宝都有。 但用来用去，还是问一句、答一句。查个资料，写段文案，然后复制、粘贴，自己再改半天。 说实话，这样用 AI，跟用一个聪明点的搜索框没什么区别。 如果 AI 还没替你把一件活从头干到尾，那你其实还没真正开始用 AI。 怎么判断自己用没用对？给你一条很简单的标准： 这一周里，有没有一件真实的工作，是 AI 从头做到尾，最后直接交给你一个能用的文件？ 有，说明你已经上路了。没有，这篇文章就是写给你的。 先说清楚：为什么是 WorkBuddy 很多人会问：Claude Code、Codex 这类工具名气更大，为什么我讲的是 WorkBuddy？ 坦诚地讲，那些工具确实很强。但对大部分普通人和小老板，我更推荐先从 WorkBuddy 开始，原因有三个。 在国内用起来更顺手。 下载就能用，微信、企业微信、腾讯文档、飞书、钉钉，都能直接连上。 普通办公需求，它已经够用。 整理文件、写文档、做表格、做 PPT 都能完成。有进阶需求，再换工具也不迟。 门槛低、跑得稳。 一个工具再强，只有你一个人会用，生意也变不了多少。人人都能上手，才能把整个团队的下限抬起来。 做生意，稳定比强大更重要。 第一道坎 从「聊天」到「干活」 这一节你会知道 AI 为什么会忘事、会编、会跑偏 WorkBuddy 擅长的三件事，和它能接的 8 类活 界面上都有什么，它会不会乱动你的文件 很多人对 AI 的理解，停留在“一个更会说话的聊天机器人”。问它问题，它回答你，你再自己去干活。 但 WorkBuddy 不一样。它是装在你电脑上的“智能体”，不只告诉你怎么做，而是直接把活干完。 举个例子。一个奶茶店老板，想把这个月的进货单整理成一张表： 交给谁 会发生什么 普通聊天 AI 教你先建表格，第一列写日期，第二列写品名……然后你还得自己动手 WorkBuddy 自己打开文件夹，把单据一张张读完，生成 Excel 放回你的文件夹 这就是“聊天”和“干活”的区别。 先懂一点原理，你才知道它为什么会犯错 不懂原理也能用。但懂一点，你就知道它为什么会出错，也知道该怎么应对。下面 8 个概念，每个都配了一句“所以你要”。 ① 大模型：一个很会“接话”的程序 它是一个字一个字地猜“下一个字最可能是什么”，不是在查资料，所以会一本正经地编。 所以你要： 重要的数字、人名、日期、条款，一定自己核对。 ② 智能体：会动手的大模型 它会“想一步、做一步、看结果”，中间调用工具，比如打开文件、打开浏览器。步骤越多越容易走偏。 所以你要： ",
+      "keyIdeas": [
+        "核心信号围绕“WorkBuddy 从入门到精通万字长文”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "WorkBuddy 从入门到精通万字长文",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 4.4,
+        "argumentDepth": 3.7,
+        "evidenceQuality": 4.4,
+        "nonConsensusValue": 4.2,
+        "transferability": 4.5,
+        "personalRelevance": 3.9
+      },
+      "finalScore": 83.4,
+      "preRankingScore": 74.84,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 5,
+      "duplicateSources": []
+    },
+    {
+      "id": "a9af9ae6594c0b",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "titleZh": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "author": "ksec",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-26T16:19:19Z",
+      "discoveredAt": "2026-12-28T02:41:35Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Frontier AI arrives in laptop-sized open models approximately 11 months later”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Frontier AI arrives in laptop-sized open models ",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 3.7,
+        "sourceCredibility": 4.3,
+        "novelty": 4.2,
+        "aiProductImpact": 4.1,
+        "personalRelevance": 4.4
+      },
+      "finalScore": 81.4,
+      "preRankingScore": 77.56,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 1171,
+        "comments": 465,
+        "hnUrl": "https://news.ycombinator.com/item?id=51062875"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 13,
+      "duplicateSources": []
+    },
+    {
+      "id": "e970f9968cbe44",
+      "title": "2027 – The Year of the Product Model",
+      "titleZh": "2027 – The Year of the Product Model",
+      "url": "https://www.svpg.com/year-of-the-product-model/",
+      "author": "Marty Cagan",
+      "source": "Silicon Valley Product Group",
+      "publishedAt": "2026-12-26T18:48:05Z",
+      "discoveredAt": "2026-12-28T02:41:35Z",
+      "language": "en",
+      "category": "product-insight",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "In this article, I’m going to make a big prediction for 2027. But let me admit this up front: my prediction may just be wishful thinking. And further, it’s not the first year I’ve made this prediction. Yet even with those caveats, I do think there are some very meaningful signals in the market that... The post 2027 – The Year of the Product Model appeared first on Silicon Valley Product Group .",
+      "keyIdeas": [
+        "核心信号围绕“2027 – The Year of the Product Model”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "2027 – The Year of the Product Model",
+        "product-insight"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "insightDensity": 3.4,
+        "argumentDepth": 4.5,
+        "evidenceQuality": 4.4,
+        "nonConsensusValue": 3.9,
+        "transferability": 3.7,
+        "personalRelevance": 3.8
+      },
+      "finalScore": 79.0,
+      "preRankingScore": 70.78,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 7,
+      "duplicateSources": []
+    },
+    {
+      "id": "0bd361b8b5eaa4",
+      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+      "titleZh": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+      "url": "https://www.qbitai.com/2026/12/519778.html",
+      "author": "衡宇",
+      "source": "量子位",
+      "publishedAt": "2026-12-27T04:32:38Z",
+      "discoveredAt": "2026-12-28T02:41:36Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。神经网络只是通向AGI的「脚手架」吗？",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "神经网络只是通向AGI的「脚手架」吗？",
+      "keyIdeas": [
+        "核心信号围绕“237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 3.7,
+        "sourceCredibility": 4.5,
+        "novelty": 4.4,
+        "aiProductImpact": 4.1,
+        "personalRelevance": 4.5
+      },
+      "finalScore": 83.2,
+      "preRankingScore": 67.97,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 5,
+      "duplicateSources": []
+    },
+    {
+      "id": "ddf377e7c25dd9",
+      "title": "原来OpenAI找到了数学猜想的万能钥匙！",
+      "titleZh": "原来OpenAI找到了数学猜想的万能钥匙！",
+      "url": "https://www.qbitai.com/2026/12/519757.html",
+      "author": "衡宇",
+      "source": "量子位",
+      "publishedAt": "2026-12-27T02:15:14Z",
+      "discoveredAt": "2026-12-28T02:41:36Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。张量的欧几里得几何",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "张量的欧几里得几何",
+      "keyIdeas": [
+        "核心信号围绕“原来OpenAI找到了数学猜想的万能钥匙！”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "原来OpenAI找到了数学猜想的万能钥匙！",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.1,
+        "sourceCredibility": 4.4,
+        "novelty": 3.8,
+        "aiProductImpact": 3.7,
+        "personalRelevance": 4.4
+      },
+      "finalScore": 81.0,
+      "preRankingScore": 67.65,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 5,
+      "duplicateSources": []
+    },
+    {
+      "id": "28d968d7b7b008",
+      "title": "Opening an OpenAI Office in Canada",
+      "titleZh": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "author": "",
+      "source": "OpenAI News",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "discoveredAt": "2026-12-28T02:41:34Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "keyIdeas": [
+        "核心信号围绕“Opening an OpenAI Office in Canada”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Opening an OpenAI Office in Canada",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 3.7,
+        "novelty": 4.3,
+        "aiProductImpact": 3.5,
+        "personalRelevance": 3.4
+      },
+      "finalScore": 78.6,
+      "preRankingScore": 52.77,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    }
+  ],
+  "errors": []
+}
