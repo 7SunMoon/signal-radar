@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T04:34:23Z",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T03:16:02Z",
   "mode": "metadata",
   "stats": {
     "discovered": 235,
@@ -11,45 +11,135 @@
   },
   "articles": [
     {
-      "id": "bc274f8a1c164a",
-      "title": "有人把初高中人教版课本做成了可操作的3D活页，甚至能走进清明上河图",
-      "titleZh": "有人把初高中人教版课本做成了可操作的3D活页，甚至能走进清明上河图",
-      "url": "https://www.woshipm.com/ai/6518849.html",
-      "author": "AI李子",
-      "source": "人人都是产品经理",
-      "publishedAt": "2026-12-29T03:54:53Z",
-      "discoveredAt": "2026-12-29T04:34:14Z",
-      "language": "zh-CN",
-      "category": "product-insight",
-      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。开源项目 Livebook 把人教版教材做成浏览器里可动手操作的 3D 活页，覆盖 5 大学科、33 册、300+ 互动内容，还能走进清明上河图，也支持导入本地 PDF 对照学习。 为什么课本需要“活”起来 中学课本里总有些难懂的知识点。 那些难懂的抽象瞬间 物理： 分子热运动看不见、摸不着 天文： 天体空间关系很难凭空构建 数学： 几何辅助线落在纸面上常常让人发懵 很多时候学生学得吃力，卡点在静态纸张受限于二维载体，难以呈现真实世界的 动态规律 。 最近开源社区出现了一个让人眼前一亮的项目： Livebook（活页课本） ，把教材里的抽象知识点做成了浏览器里能直接动手操作的“活页”。 GITHUB 项目地址 https://github.com/derekfuture/livebook ▪GitHub 仓库首",
+      "id": "c1761349393f06",
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "titleZh": "Small, quirky, needy: building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "author": "freelaptops",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-29T16:30:26Z",
+      "discoveredAt": "2026-12-30T03:15:53Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
       "translationZh": "",
-      "translationStatus": "not-needed",
-      "sourceSnippet": "开源项目 Livebook 把人教版教材做成浏览器里可动手操作的 3D 活页，覆盖 5 大学科、33 册、300+ 互动内容，还能走进清明上河图，也支持导入本地 PDF 对照学习。 为什么课本需要“活”起来 中学课本里总有些难懂的知识点。 那些难懂的抽象瞬间 物理： 分子热运动看不见、摸不着 天文： 天体空间关系很难凭空构建 数学： 几何辅助线落在纸面上常常让人发懵 很多时候学生学得吃力，卡点在静态纸张受限于二维载体，难以呈现真实世界的 动态规律 。 最近开源社区出现了一个让人眼前一亮的项目： Livebook（活页课本） ，把教材里的抽象知识点做成了浏览器里能直接动手操作的“活页”。 GITHUB 项目地址 https://github.com/derekfuture/livebook ▪GitHub 仓库首页：代码与文档全部公开 01 纸上得来，不再浅 这句巧思化用了陆游的诗句。开发者把人教版教材里的经典知识点，做成了一张张可以在浏览器里直接操作的动态“活页”。打开网页，迎面是一张静置着课本与地球仪的书桌，翻开带有微光的书页，就能开启一段可拖拽、可试错的探究之旅。 ▪首页书桌上摆着各科教材 目前已覆盖物理、化学、地理、数学、英语 5 个学科的 33 册人教版教材，上线了 300 多张互动活页， 数量还在快速增加 。 物理 化学 地理 数学 英语… 02 翻开书页：知识立起来 五大学科各有专属交互，不用通用模板 Livebook 的高明之处，在于顺着不同学科的核心认知门槛设计交互方式，让每一科都有贴合自身规律的动手体验，没有拿一套千篇一律的 3D 模板去硬套所有学科。 地理：把二维地形图交给三维视角 以地理学科为例，点击封面进入目录后，左侧可以根据年级和单元清晰筛选核心知识模块。 ▪地理世界目录：左侧按年级和单元筛选模块，右侧是带晨昏线与轨道标注的三维地球 纸质书上的等高线地形图、板块漂移或洋流流向，过去全靠空间想象力。而在活页里，学生可以 自由旋转 观察视角，实时切换高程截面或调整光照角度参数。 电子课本同步：本地导入 PDF 想对照课本原版排版学习，Livebook 还提供了一个实用的功能：本地导入电子课本 PDF。 ▪经纬网定位页右上角弹出「导入 PDF」窗口，提示数据在本地浏览器解析 所有 PDF 数据仅在用户 本地解析 ，既兼顾了版权规范，又让交互实验能够与教材页码完全同步对应。 ▪电子课本原页与互动活页并排显示：左侧是教材页面，右侧同步列出各章节对应实验 其他理科学科同样精彩 物理 · 桌面实验室 从双缝干涉到阿基米德浮力，参数滑块拉动的瞬间，物理现象即时反馈。 化学 · 反应微观化 原电池中的电子定向移动、电解池离子的放电顺序，化作清晰可视的微观粒子运动。 数学 · 几何与函数动起来 把几何定理与函数曲线放回真实空间，拖动顶点就能观察不变量。",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
       "keyIdeas": [
-        "核心信号围绕“有人把初高中人教版课本做成了可操作的3D活页，甚至能走进清明上河图”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“Small, quirky, needy: building language models from scratch [video]”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "有人把初高中人教版课本做成了可操作的3D活页，甚至能走进清明上河图",
-        "product-insight"
+        "Small, quirky, needy: building language models f",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 4.0,
+        "novelty": 4.3,
+        "aiProductImpact": 4.3,
+        "personalRelevance": 4.6
+      },
+      "finalScore": 85.4,
+      "preRankingScore": 75.12,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 246,
+        "comments": 27,
+        "hnUrl": "https://news.ycombinator.com/item?id=51106023"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    },
+    {
+      "id": "1cccb1e64b28e5",
+      "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+      "titleZh": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+      "url": "https://www.qbitai.com/2026/12/519988.html",
+      "author": "一水",
+      "source": "量子位",
+      "publishedAt": "2026-12-29T02:51:21Z",
+      "discoveredAt": "2026-12-30T03:15:54Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。“Agent一天，地上一年”",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "“Agent一天，地上一年”",
+      "keyIdeas": [
+        "核心信号围绕“DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+        "ai-news"
       ],
       "importantTerms": [],
       "scores": {
-        "insightDensity": 4.5,
-        "argumentDepth": 4.3,
-        "evidenceQuality": 4.3,
-        "nonConsensusValue": 4.2,
-        "transferability": 4.5,
-        "personalRelevance": 4.2
+        "eventImpact": 4.3,
+        "sourceCredibility": 4.0,
+        "novelty": 4.2,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 4.3
       },
-      "finalScore": 86.8,
-      "preRankingScore": 74.93,
+      "finalScore": 84.8,
+      "preRankingScore": 67.7,
       "readingTier": "worth-reading",
       "socialSignals": {},
       "contentAvailability": "full",
       "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
+      "id": "f221a9abf2e2e5",
+      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "titleZh": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "url": "https://www.qbitai.com/2026/12/520025.html",
+      "author": "衡宇",
+      "source": "量子位",
+      "publishedAt": "2026-12-29T06:47:36Z",
+      "discoveredAt": "2026-12-30T03:15:54Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。国产算力快速适配",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "国产算力快速适配",
+      "keyIdeas": [
+        "核心信号围绕“视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.4,
+        "sourceCredibility": 4.4,
+        "novelty": 4.3,
+        "aiProductImpact": 4.0,
+        "personalRelevance": 3.5
+      },
+      "finalScore": 84.2,
+      "preRankingScore": 68.03,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 5,
       "duplicateSources": []
     },
     {
@@ -60,7 +150,7 @@
       "author": "Claire Vo",
       "source": "Lenny's Newsletter",
       "publishedAt": "2026-12-28T13:02:52Z",
-      "discoveredAt": "2026-12-29T04:34:12Z",
+      "discoveredAt": "2026-12-30T03:15:52Z",
       "language": "en",
       "category": "product-insight",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
@@ -92,7 +182,7 @@
         "personalRelevance": 4.2
       },
       "finalScore": 83.4,
-      "preRankingScore": 62.76,
+      "preRankingScore": 60.49,
       "readingTier": "worth-reading",
       "socialSignals": {},
       "contentAvailability": "full",
@@ -100,70 +190,28 @@
       "duplicateSources": []
     },
     {
-      "id": "1f936015ee43b2",
-      "title": "企业并不需要 Agent，这不可思议，但现实如此",
-      "titleZh": "企业并不需要 Agent，这不可思议，但现实如此",
-      "url": "https://www.woshipm.com/ai/6518787.html",
-      "author": "叶小钗",
-      "source": "人人都是产品经理",
-      "publishedAt": "2026-12-29T03:09:54Z",
-      "discoveredAt": "2026-12-29T04:34:14Z",
-      "language": "zh-CN",
-      "category": "product-insight",
-      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。除了AI编程，作者在今年持续线上训练营、线下深度陪跑与各公司交流后得出一个反常识结论：Agent 在真实企业里几乎没进生产环境。企业真正需要的，是能稳定交付结果的 AI 与工作流。 按理说，我们对 Agent 应该很熟悉，然后很重视，但在今年持续与各公司深度 AI 交流后，我这边乃至我们团队小伙伴这边得出了一个奇怪的结论： Agent 这东西嘛，对于企业可能是没用的… 为什么我们会有这种结论呢，原因是： 我们其他三个模块在企业场景已经取得了很不错的应用，拿到了实际的结果，但 Agent 这块几乎没看到企业用到生产环境 ，进一步来说就是： 跑在生产环境的全部是 Workflow、不会有 Agent（ReAct）架构什么事 这跟我们之前所说的，一个企业会有两套系统，一套 SaaS 系统用于做数据记录、一套 AI A",
-      "translationZh": "",
-      "translationStatus": "not-needed",
-      "sourceSnippet": "除了AI编程，作者在今年持续线上训练营、线下深度陪跑与各公司交流后得出一个反常识结论：Agent 在真实企业里几乎没进生产环境。企业真正需要的，是能稳定交付结果的 AI 与工作流。 按理说，我们对 Agent 应该很熟悉，然后很重视，但在今年持续与各公司深度 AI 交流后，我这边乃至我们团队小伙伴这边得出了一个奇怪的结论： Agent 这东西嘛，对于企业可能是没用的… 为什么我们会有这种结论呢，原因是： 我们其他三个模块在企业场景已经取得了很不错的应用，拿到了实际的结果，但 Agent 这块几乎没看到企业用到生产环境 ，进一步来说就是： 跑在生产环境的全部是 Workflow、不会有 Agent（ReAct）架构什么事 这跟我们之前所说的，一个企业会有两套系统，一套 SaaS 系统用于做数据记录、一套 AI Agent 系统用于做分析推荐是一致的： 企业不需要 Agent 很多同学可能会不认可这个小标题，正如我近来经常在说： 当前大模型是个偏科大模型一样 。 就当前来说，真正 几乎 完成行业蒸馏、最经典的案例是 AI 编程，往有效性上说 AI 编程是能够让人满意的 Agent； 往持续性上说，对于这个产品，用户付费意愿强、验证链路明确（能跑测试/能上 CI）、替代的是高成本人力。 而整个 AI 编程能够在 Agent 领域一枝独秀，很大程度上是源于程序员对自己的 KnowHow 最清晰，然后 GitHub 上有大量优秀代码语料，这个优势是其他行业不具备的。 除了 AI 编程外，还有几款潜力不错的 Agent，首先是 Lovart，设计师的 Agent、然后就是 OpenEvidence，循证医学的“证据供给链 Agent”…… 他们能成功的核心原因还是由于其本身工作已经做到了高度 SOP 化。 对于 Lovart，图像相关语料也是数不胜数；对于 OpenEvidence，医疗侧的信息如临床指南、教材等数字化、标准化程度非常高。 而就是这些已经被证明实际有用、好用、有价值的 Agent 产品，他们都有一个特点，大家会发现他们更多是 2B 的，也就是我们所谓的 协同型 AI 产品 ，什么是协同型 AI 产品呢？ 也就是： 使用者本身具备对 AI 产出结果的专业判断能力，能够识别结果中的问题，并且能够持续地给 AI 提供调整建议，最终通过多轮人机协作，获得一份自己满意的结果。 比如我们使用 Codex 进行编程的时候，发现他的技术方案有问题，可以让他重新设计；发现他写的代码有问题，可以指出来让他修改；甚至他在执行过程中走偏了，我们也可以随时将其打断，重新调整方向。 这里大家也发现了，这些 AI 产品的使用者，本身就是相应领域的专业人士，他们具备评价 AI 产出结果好坏的能力，甚至具备指导 AI 如何将事情做得更好的能力。 与之相对应的，另外一类我们将其称为 业务型",
-      "keyIdeas": [
-        "核心信号围绕“企业并不需要 Agent，这不可思议，但现实如此”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "企业并不需要 Agent，这不可思议，但现实如此",
-        "product-insight"
-      ],
-      "importantTerms": [],
-      "scores": {
-        "insightDensity": 4.3,
-        "argumentDepth": 3.5,
-        "evidenceQuality": 4.0,
-        "nonConsensusValue": 4.5,
-        "transferability": 4.2,
-        "personalRelevance": 4.1
-      },
-      "finalScore": 81.6,
-      "preRankingScore": 74.86,
-      "readingTier": "worth-reading",
-      "socialSignals": {},
-      "contentAvailability": "full",
-      "estimatedReadingMinutes": 7,
-      "duplicateSources": []
-    },
-    {
-      "id": "0ee1ce9f9388b8",
-      "title": "Fraude – Anthropic Wall of Shame",
-      "titleZh": "Fraude – Anthropic Wall of Shame",
-      "url": "https://edison-land.github.io/fraude/?lang=en",
-      "author": "hdjY28",
+      "id": "84d3c944d6fb9d",
+      "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+      "titleZh": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+      "url": "https://github.com/Kaiyao-Ge/vg-api",
+      "author": "virtualkyrie",
       "source": "Hacker News",
-      "publishedAt": "2026-12-28T20:39:57Z",
-      "discoveredAt": "2026-12-29T04:34:13Z",
+      "publishedAt": "2026-12-30T02:00:08Z",
+      "discoveredAt": "2026-12-30T03:15:53Z",
       "language": "en",
       "category": "ai-news",
       "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
       "translationZh": "",
       "translationStatus": "pending",
-      "sourceSnippet": "",
+      "sourceSnippet": "Hi HN, I'm developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes. At very begining I was just tormented by CG homework, because I really don't like the way GL pass data between CPU and GPU. I want a language which can pass data by argument, and easily enough to use, at least easier than vulkan. I really think exiting GPU programming model always ask users to determine something they don't need. VG is tring to make programmer just focus on algorithms, other questions like where needs sync and which datas should keep in VRAM, are more naturally to be answered by the complier. So VG attempt to clearly define parallel semantics to make complier knows what is the best way to organize data storage and execution process. Changing how a matrix is accessed, the compiler can re-evaluate its physical layout; breaking a single function into multiple functions, the compiler can re-combine the underlying computations; using computation results for rendering, the compiler can manage resource binding and sync; repeatedly calling the same function each loop, the compiler can determine which results can be reused. Writing CPU/GPU c",
       "keyIdeas": [
-        "核心信号围绕“Fraude – Anthropic Wall of Shame”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“Show HN: VG – A heterogeneous parallel language for CPUs and GPUs”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "Fraude – Anthropic Wall of Shame",
+        "Show HN: VG – A heterogeneous parallel language ",
         "ai-news"
       ],
       "importantTerms": [
@@ -173,204 +221,154 @@
         }
       ],
       "scores": {
-        "eventImpact": 4.2,
+        "eventImpact": 3.6,
         "sourceCredibility": 4.5,
-        "novelty": 3.9,
-        "aiProductImpact": 3.5,
-        "personalRelevance": 3.7
+        "novelty": 4.6,
+        "aiProductImpact": 4.5,
+        "personalRelevance": 3.5
       },
-      "finalScore": 80.2,
-      "preRankingScore": 80.21,
+      "finalScore": 83.0,
+      "preRankingScore": 75.12,
       "readingTier": "worth-reading",
       "socialSignals": {
-        "points": 460,
-        "comments": 93,
-        "hnUrl": "https://news.ycombinator.com/item?id=51093899"
-      },
-      "contentAvailability": "partial",
-      "estimatedReadingMinutes": null,
-      "duplicateSources": []
-    },
-    {
-      "id": "b5ded3646b579c",
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "titleZh": "Anthropic is stealing researchers' work and banning their accounts?",
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "author": "helsinkiandrew",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-28T12:36:17Z",
-      "discoveredAt": "2026-12-29T04:34:13Z",
-      "language": "en",
-      "category": "ai-news",
-      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
-      "translationZh": "",
-      "translationStatus": "pending",
-      "sourceSnippet": "",
-      "keyIdeas": [
-        "核心信号围绕“Anthropic is stealing researchers' work and banning their accounts?”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "Anthropic is stealing researchers' work and bann",
-        "ai-news"
-      ],
-      "importantTerms": [
-        {
-          "term": "signal",
-          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
-        }
-      ],
-      "scores": {
-        "eventImpact": 4.0,
-        "sourceCredibility": 4.4,
-        "novelty": 3.6,
-        "aiProductImpact": 3.9,
-        "personalRelevance": 4.2
-      },
-      "finalScore": 80.0,
-      "preRankingScore": 79.4,
-      "readingTier": "worth-reading",
-      "socialSignals": {
-        "points": 1914,
-        "comments": 554,
-        "hnUrl": "https://news.ycombinator.com/item?id=51086611"
-      },
-      "contentAvailability": "partial",
-      "estimatedReadingMinutes": null,
-      "duplicateSources": []
-    },
-    {
-      "id": "3118ce61d624d9",
-      "title": "OpenRouter for Uncensored Models",
-      "titleZh": "OpenRouter for Uncensored Models",
-      "url": "https://openuncensored.com",
-      "author": "mmh0000",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-29T01:30:04Z",
-      "discoveredAt": "2026-12-29T04:34:13Z",
-      "language": "en",
-      "category": "ai-news",
-      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
-      "translationZh": "",
-      "translationStatus": "pending",
-      "sourceSnippet": "",
-      "keyIdeas": [
-        "核心信号围绕“OpenRouter for Uncensored Models”展开，需要结合原文确认其实际影响范围。",
-        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
-      ],
-      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
-      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
-      "topics": [
-        "OpenRouter for Uncensored Models",
-        "ai-news"
-      ],
-      "importantTerms": [
-        {
-          "term": "signal",
-          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
-        }
-      ],
-      "scores": {
-        "eventImpact": 4.5,
-        "sourceCredibility": 3.8,
-        "novelty": 3.7,
-        "aiProductImpact": 3.6,
-        "personalRelevance": 4.3
-      },
-      "finalScore": 80.0,
-      "preRankingScore": 65.94,
-      "readingTier": "signal",
-      "socialSignals": {
-        "points": 45,
-        "comments": 30,
-        "hnUrl": "https://news.ycombinator.com/item?id=51097527"
+        "points": 5,
+        "comments": 0,
+        "hnUrl": "https://news.ycombinator.com/item?id=51113247"
       },
       "contentAvailability": "full",
       "estimatedReadingMinutes": 6,
       "duplicateSources": []
     },
     {
-      "id": "44d61201e92710",
-      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
-      "titleZh": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
-      "url": "https://www.qbitai.com/2026/12/519945.html",
-      "author": "听雨",
+      "id": "a30b0b6778d415",
+      "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+      "titleZh": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+      "url": "https://www.qbitai.com/2026/12/519999.html",
+      "author": "一水",
       "source": "量子位",
-      "publishedAt": "2026-12-28T07:32:44Z",
-      "discoveredAt": "2026-12-29T04:34:14Z",
+      "publishedAt": "2026-12-29T03:17:30Z",
+      "discoveredAt": "2026-12-30T03:15:54Z",
       "language": "zh-CN",
       "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。巨头集体拉闸",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。教机器人新本领，只需三步",
       "translationZh": "",
       "translationStatus": "not-needed",
-      "sourceSnippet": "巨头集体拉闸",
+      "sourceSnippet": "教机器人新本领，只需三步",
       "keyIdeas": [
-        "核心信号围绕“突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+        "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
         "ai-news"
       ],
       "importantTerms": [],
       "scores": {
-        "eventImpact": 4.0,
-        "sourceCredibility": 4.1,
-        "novelty": 3.6,
+        "eventImpact": 4.4,
+        "sourceCredibility": 4.3,
+        "novelty": 3.9,
         "aiProductImpact": 4.0,
-        "personalRelevance": 3.6
+        "personalRelevance": 3.5
       },
-      "finalScore": 78.0,
-      "preRankingScore": 67.96,
+      "finalScore": 82.2,
+      "preRankingScore": 67.72,
       "readingTier": "signal",
       "socialSignals": {},
       "contentAvailability": "full",
-      "estimatedReadingMinutes": 3,
+      "estimatedReadingMinutes": 1,
       "duplicateSources": []
     },
     {
-      "id": "ed6f12299513f9",
-      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
-      "titleZh": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
-      "url": "https://www.qbitai.com/2026/12/519915.html",
-      "author": "思邈",
-      "source": "量子位",
-      "publishedAt": "2026-12-28T07:02:16Z",
-      "discoveredAt": "2026-12-29T04:34:14Z",
-      "language": "zh-CN",
+      "id": "ba1488b8e8197d",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "titleZh": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "author": "CostasSarantino",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-29T15:45:09Z",
+      "discoveredAt": "2026-12-30T03:15:53Z",
+      "language": "en",
       "category": "ai-news",
-      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。成本节省率最高达66.5%",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
       "translationZh": "",
-      "translationStatus": "not-needed",
-      "sourceSnippet": "成本节省率最高达66.5%",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
       "keyIdeas": [
-        "核心信号围绕“openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本”展开，需要结合原文确认其实际影响范围。",
+        "核心信号围绕“Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s”展开，需要结合原文确认其实际影响范围。",
         "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
       ],
       "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
       "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
       "topics": [
-        "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降",
+        "Marlin-4B, 2.6 GB model beating Mistral 24B and ",
         "ai-news"
       ],
-      "importantTerms": [],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
       "scores": {
-        "eventImpact": 3.4,
-        "sourceCredibility": 3.5,
-        "novelty": 4.2,
-        "aiProductImpact": 4.4,
+        "eventImpact": 3.9,
+        "sourceCredibility": 4.0,
+        "novelty": 4.5,
+        "aiProductImpact": 3.5,
         "personalRelevance": 4.0
       },
-      "finalScore": 76.8,
-      "preRankingScore": 67.98,
+      "finalScore": 79.4,
+      "preRankingScore": 79.85,
+      "readingTier": "signal",
+      "socialSignals": {
+        "points": 462,
+        "comments": 118,
+        "hnUrl": "https://news.ycombinator.com/item?id=51105330"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 5,
+      "duplicateSources": []
+    },
+    {
+      "id": "fdf9cdf7f8e390",
+      "title": "刚刚，中国第一家年销百万的新势力诞生了",
+      "titleZh": "刚刚，中国第一家年销百万的新势力诞生了",
+      "url": "https://www.qbitai.com/2026/12/519965.html",
+      "author": "杰西卡",
+      "source": "量子位",
+      "publishedAt": "2026-12-28T11:49:55Z",
+      "discoveredAt": "2026-12-30T03:15:54Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。在慢行业里做确定的事",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "在慢行业里做确定的事",
+      "keyIdeas": [
+        "核心信号围绕“刚刚，中国第一家年销百万的新势力诞生了”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "刚刚，中国第一家年销百万的新势力诞生了",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 3.5,
+        "sourceCredibility": 4.0,
+        "novelty": 4.2,
+        "aiProductImpact": 3.7,
+        "personalRelevance": 3.4
+      },
+      "finalScore": 75.4,
+      "preRankingScore": 66.16,
       "readingTier": "signal",
       "socialSignals": {},
       "contentAvailability": "full",
-      "estimatedReadingMinutes": 6,
+      "estimatedReadingMinutes": 5,
       "duplicateSources": []
     }
   ],

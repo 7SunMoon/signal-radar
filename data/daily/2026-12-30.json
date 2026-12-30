@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T03:16:02Z",
+  "mode": "metadata",
+  "stats": {
+    "discovered": 235,
+    "afterDeduplication": 233,
+    "deepReviewed": 40,
+    "recommended": 8
+  },
+  "articles": [
+    {
+      "id": "c1761349393f06",
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "titleZh": "Small, quirky, needy: building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "author": "freelaptops",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-29T16:30:26Z",
+      "discoveredAt": "2026-12-30T03:15:53Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Small, quirky, needy: building language models from scratch [video]”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Small, quirky, needy: building language models f",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 4.0,
+        "novelty": 4.3,
+        "aiProductImpact": 4.3,
+        "personalRelevance": 4.6
+      },
+      "finalScore": 85.4,
+      "preRankingScore": 75.12,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 246,
+        "comments": 27,
+        "hnUrl": "https://news.ycombinator.com/item?id=51106023"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    },
+    {
+      "id": "1cccb1e64b28e5",
+      "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+      "titleZh": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+      "url": "https://www.qbitai.com/2026/12/519988.html",
+      "author": "一水",
+      "source": "量子位",
+      "publishedAt": "2026-12-29T02:51:21Z",
+      "discoveredAt": "2026-12-30T03:15:54Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。“Agent一天，地上一年”",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "“Agent一天，地上一年”",
+      "keyIdeas": [
+        "核心信号围绕“DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.3,
+        "sourceCredibility": 4.0,
+        "novelty": 4.2,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 4.3
+      },
+      "finalScore": 84.8,
+      "preRankingScore": 67.7,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 3,
+      "duplicateSources": []
+    },
+    {
+      "id": "f221a9abf2e2e5",
+      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "titleZh": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "url": "https://www.qbitai.com/2026/12/520025.html",
+      "author": "衡宇",
+      "source": "量子位",
+      "publishedAt": "2026-12-29T06:47:36Z",
+      "discoveredAt": "2026-12-30T03:15:54Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。国产算力快速适配",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "国产算力快速适配",
+      "keyIdeas": [
+        "核心信号围绕“视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.4,
+        "sourceCredibility": 4.4,
+        "novelty": 4.3,
+        "aiProductImpact": 4.0,
+        "personalRelevance": 3.5
+      },
+      "finalScore": 84.2,
+      "preRankingScore": 68.03,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 5,
+      "duplicateSources": []
+    },
+    {
+      "id": "47c0defb2d5035",
+      "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+      "titleZh": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+      "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+      "author": "Claire Vo",
+      "source": "Lenny's Newsletter",
+      "publishedAt": "2026-12-28T13:02:52Z",
+      "discoveredAt": "2026-12-30T03:15:52Z",
+      "language": "en",
+      "category": "product-insight",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "Watch now (27 mins) | 🎙️ Loom’s Zach Waugh and Rick Messer show how they rebuilt the Loom Mac app from scratch with AI in six weeks",
+      "keyIdeas": [
+        "核心信号围绕“Inside Loom’s AI playbook: Codex, Cursor, and tiny teams”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Inside Loom’s AI playbook: Codex, Cursor, and ti",
+        "product-insight"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "insightDensity": 4.4,
+        "argumentDepth": 4.3,
+        "evidenceQuality": 4.1,
+        "nonConsensusValue": 3.8,
+        "transferability": 4.1,
+        "personalRelevance": 4.2
+      },
+      "finalScore": 83.4,
+      "preRankingScore": 60.49,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    },
+    {
+      "id": "84d3c944d6fb9d",
+      "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+      "titleZh": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+      "url": "https://github.com/Kaiyao-Ge/vg-api",
+      "author": "virtualkyrie",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T02:00:08Z",
+      "discoveredAt": "2026-12-30T03:15:53Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "Hi HN, I'm developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes. At very begining I was just tormented by CG homework, because I really don't like the way GL pass data between CPU and GPU. I want a language which can pass data by argument, and easily enough to use, at least easier than vulkan. I really think exiting GPU programming model always ask users to determine something they don't need. VG is tring to make programmer just focus on algorithms, other questions like where needs sync and which datas should keep in VRAM, are more naturally to be answered by the complier. So VG attempt to clearly define parallel semantics to make complier knows what is the best way to organize data storage and execution process. Changing how a matrix is accessed, the compiler can re-evaluate its physical layout; breaking a single function into multiple functions, the compiler can re-combine the underlying computations; using computation results for rendering, the compiler can manage resource binding and sync; repeatedly calling the same function each loop, the compiler can determine which results can be reused. Writing CPU/GPU c",
+      "keyIdeas": [
+        "核心信号围绕“Show HN: VG – A heterogeneous parallel language for CPUs and GPUs”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Show HN: VG – A heterogeneous parallel language ",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 3.6,
+        "sourceCredibility": 4.5,
+        "novelty": 4.6,
+        "aiProductImpact": 4.5,
+        "personalRelevance": 3.5
+      },
+      "finalScore": 83.0,
+      "preRankingScore": 75.12,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 5,
+        "comments": 0,
+        "hnUrl": "https://news.ycombinator.com/item?id=51113247"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 6,
+      "duplicateSources": []
+    },
+    {
+      "id": "a30b0b6778d415",
+      "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+      "titleZh": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+      "url": "https://www.qbitai.com/2026/12/519999.html",
+      "author": "一水",
+      "source": "量子位",
+      "publishedAt": "2026-12-29T03:17:30Z",
+      "discoveredAt": "2026-12-30T03:15:54Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。教机器人新本领，只需三步",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "教机器人新本领，只需三步",
+      "keyIdeas": [
+        "核心信号围绕“RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.4,
+        "sourceCredibility": 4.3,
+        "novelty": 3.9,
+        "aiProductImpact": 4.0,
+        "personalRelevance": 3.5
+      },
+      "finalScore": 82.2,
+      "preRankingScore": 67.72,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 1,
+      "duplicateSources": []
+    },
+    {
+      "id": "ba1488b8e8197d",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "titleZh": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "author": "CostasSarantino",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-29T15:45:09Z",
+      "discoveredAt": "2026-12-30T03:15:53Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Marlin-4B, 2.6 GB model beating Mistral 24B and ",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 3.9,
+        "sourceCredibility": 4.0,
+        "novelty": 4.5,
+        "aiProductImpact": 3.5,
+        "personalRelevance": 4.0
+      },
+      "finalScore": 79.4,
+      "preRankingScore": 79.85,
+      "readingTier": "signal",
+      "socialSignals": {
+        "points": 462,
+        "comments": 118,
+        "hnUrl": "https://news.ycombinator.com/item?id=51105330"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 5,
+      "duplicateSources": []
+    },
+    {
+      "id": "fdf9cdf7f8e390",
+      "title": "刚刚，中国第一家年销百万的新势力诞生了",
+      "titleZh": "刚刚，中国第一家年销百万的新势力诞生了",
+      "url": "https://www.qbitai.com/2026/12/519965.html",
+      "author": "杰西卡",
+      "source": "量子位",
+      "publishedAt": "2026-12-28T11:49:55Z",
+      "discoveredAt": "2026-12-30T03:15:54Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。在慢行业里做确定的事",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "在慢行业里做确定的事",
+      "keyIdeas": [
+        "核心信号围绕“刚刚，中国第一家年销百万的新势力诞生了”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "刚刚，中国第一家年销百万的新势力诞生了",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 3.5,
+        "sourceCredibility": 4.0,
+        "novelty": 4.2,
+        "aiProductImpact": 3.7,
+        "personalRelevance": 3.4
+      },
+      "finalScore": 75.4,
+      "preRankingScore": 66.16,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 5,
+      "duplicateSources": []
+    }
+  ],
+  "errors": []
+}
