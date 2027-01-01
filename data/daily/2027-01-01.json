@@ -1,0 +1,378 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T03:32:44Z",
+  "mode": "metadata",
+  "stats": {
+    "discovered": 235,
+    "afterDeduplication": 233,
+    "deepReviewed": 40,
+    "recommended": 8
+  },
+  "articles": [
+    {
+      "id": "4c6ab9431c9c4c",
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "titleZh": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "author": "matt3210",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T22:33:02Z",
+      "discoveredAt": "2027-01-01T03:32:36Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6 Pretty much untrustable now... Maybe I'll switch to codex.",
+      "keyIdeas": [
+        "核心信号围绕“Tattle HN: Opus 5.5 is aggressivly checking licenses”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Tattle HN: Opus 5.5 is aggressivly checking lice",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.1,
+        "sourceCredibility": 4.2,
+        "novelty": 4.5,
+        "aiProductImpact": 4.7,
+        "personalRelevance": 3.9
+      },
+      "finalScore": 86.0,
+      "preRankingScore": 86.16,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 331,
+        "comments": 252,
+        "hnUrl": "https://news.ycombinator.com/item?id=51139671"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 22,
+      "duplicateSources": []
+    },
+    {
+      "id": "5f88af557c530d",
+      "title": "从一只龙虾开始：2026年，AI 到底走到了哪一步？",
+      "titleZh": "从一只龙虾开始：2026年，AI 到底走到了哪一步？",
+      "url": "https://www.woshipm.com/ai/6520618.html",
+      "author": "张艾拉",
+      "source": "人人都是产品经理",
+      "publishedAt": "2026-12-31T09:36:24Z",
+      "discoveredAt": "2027-01-01T03:32:37Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。又一年年末，用一篇年终回顾记录2026年的AI：如果要选一个画面代表这一年的AI，应该是一只龙虾。年初，一个叫OpenClaw的开源项目突然火了，全世界的人争先恐后把这只龙虾装进自己的电脑。 如果要选一个画面代表2026年的 AI，我想应该是一只龙虾。 年初，一个叫 OpenClaw 的开源项目突然火了，全世界的人们争先恐后的把这只龙虾装进自己的电脑。 这一年，我们还看到了 AI 编程工具的快速普及，AI 视频开始进入专业创作，国产模型连续推出新一代产品，AI Agent 开始尝试彼此协作和交易，甚至有研究团队开始让 AI 参与科学发现。 这些事情发生在不同的领域，却有一些共同的变化。 我挑了八件自己认为的“大事件”，试着回顾一下2026年，也试着去探究 AI 究竟走到了哪一步。 01 一只龙虾，让普通人第一次",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "又一年年末，用一篇年终回顾记录2026年的AI：如果要选一个画面代表这一年的AI，应该是一只龙虾。年初，一个叫OpenClaw的开源项目突然火了，全世界的人争先恐后把这只龙虾装进自己的电脑。 如果要选一个画面代表2026年的 AI，我想应该是一只龙虾。 年初，一个叫 OpenClaw 的开源项目突然火了，全世界的人们争先恐后的把这只龙虾装进自己的电脑。 这一年，我们还看到了 AI 编程工具的快速普及，AI 视频开始进入专业创作，国产模型连续推出新一代产品，AI Agent 开始尝试彼此协作和交易，甚至有研究团队开始让 AI 参与科学发现。 这些事情发生在不同的领域，却有一些共同的变化。 我挑了八件自己认为的“大事件”，试着回顾一下2026年，也试着去探究 AI 究竟走到了哪一步。 01 一只龙虾，让普通人第一次认真考虑把电脑交给 AI 2026年初，OpenClaw 突然出圈。 它最初叫 Clawdbot，后来改名 Moltbot，最终成为现在的 OpenClaw。 创始人 Peter Steinberger 是一位奥地利软件开发者，此前创办的 PSPDFKit 已经是一家相当成熟的软件公司。 OpenClaw 和我们熟悉的 ChatGPT 们有一个很大的区别： 它不是只在聊天窗口里回答问题，而是可以部署在用户自己的设备上，接入Telegram、WhatsApp 等通讯工具，再通过不同的技能和工具调用电脑上的应用。 比如，你可以让它帮你整理一批文件、查找邮件中的信息、管理日历，或者执行一项需要调用多个软件才能完成的任务。 它不需要你每一步都告诉它应该点哪里、输入什么，而是尝试理解目标，再自己决定接下来怎么做。 这件事很快引起了大量关注。 2月，OpenClaw 已经突破 10万颗 GitHub Star，一周吸引了约200万次访问。到了8月底，GitHub 公布的数据已经达到约 38.8万颗Star。 更有意思的是，OpenClaw 的创始人 Peter Steinberger 在2月宣布加入 OpenAI，继续推动个人 Agent 的发展，而 OpenClaw 本身则转入基金会，继续作为开源项目运营。 我觉得，这件事最值得关注的不是 OpenClaw 本身有多好用，而是它让普通人开始理解 AI Agent 究竟意味着什么。 过去我们使用 AI，通常是自己先有一个问题，然后去问 AI。AI 给出答案，我们再去完成后面的操作。 但 OpenClaw 展示的是另一种关系：你只需要提出一个目标，AI 就可以在一定权限范围内，自己寻找工具、执行步骤，并把结果交给你。 这看起来只是多了一个执行环节，但对产品形态的影响很大。 以前，一个 App 通常对应一个明确的功能。你需要订机票，就打开订票软件；需要整理文件，就打开文件管理工具。 如果未来一个个人 Agent 能够理",
+      "keyIdeas": [
+        "核心信号围绕“从一只龙虾开始：2026年，AI 到底走到了哪一步？”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "从一只龙虾开始：2026年，AI 到底走到了哪一步？",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 4.5,
+        "argumentDepth": 4.2,
+        "evidenceQuality": 4.0,
+        "nonConsensusValue": 3.6,
+        "transferability": 4.3,
+        "personalRelevance": 4.3
+      },
+      "finalScore": 83.4,
+      "preRankingScore": 73.21,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 8,
+      "duplicateSources": []
+    },
+    {
+      "id": "47c0defb2d5035",
+      "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+      "titleZh": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+      "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+      "author": "Claire Vo",
+      "source": "Lenny's Newsletter",
+      "publishedAt": "2026-12-28T13:02:52Z",
+      "discoveredAt": "2027-01-01T03:32:35Z",
+      "language": "en",
+      "category": "product-insight",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "Watch now (27 mins) | 🎙️ Loom’s Zach Waugh and Rick Messer show how they rebuilt the Loom Mac app from scratch with AI in six weeks",
+      "keyIdeas": [
+        "核心信号围绕“Inside Loom’s AI playbook: Codex, Cursor, and tiny teams”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Inside Loom’s AI playbook: Codex, Cursor, and ti",
+        "product-insight"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "insightDensity": 4.4,
+        "argumentDepth": 4.3,
+        "evidenceQuality": 4.1,
+        "nonConsensusValue": 3.8,
+        "transferability": 4.1,
+        "personalRelevance": 4.2
+      },
+      "finalScore": 83.4,
+      "preRankingScore": 55.66,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 2,
+      "duplicateSources": []
+    },
+    {
+      "id": "ba74a8e8f40814",
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "titleZh": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "author": "babelfish",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T21:12:35Z",
+      "discoveredAt": "2027-01-01T03:32:36Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "",
+      "keyIdeas": [
+        "核心信号围绕“Opus 5.6 refuses to engage in jokes about Anthropic or Dario”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Opus 5.6 refuses to engage in jokes about Anthro",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.1,
+        "sourceCredibility": 4.3,
+        "novelty": 4.4,
+        "aiProductImpact": 3.9,
+        "personalRelevance": 4.1
+      },
+      "finalScore": 83.2,
+      "preRankingScore": 80.37,
+      "readingTier": "worth-reading",
+      "socialSignals": {
+        "points": 361,
+        "comments": 143,
+        "hnUrl": "https://news.ycombinator.com/item?id=51138850"
+      },
+      "contentAvailability": "partial",
+      "estimatedReadingMinutes": null,
+      "duplicateSources": []
+    },
+    {
+      "id": "cd2b854c6ed361",
+      "title": "AI的转折之年：资本重估、入口重构与人的价值",
+      "titleZh": "AI的转折之年：资本重估、入口重构与人的价值",
+      "url": "https://www.woshipm.com/ai/6520399.html",
+      "author": "吴怼怼",
+      "source": "人人都是产品经理",
+      "publishedAt": "2027-01-01T01:01:53Z",
+      "discoveredAt": "2027-01-01T03:32:37Z",
+      "language": "zh-CN",
+      "category": "product-insight",
+      "summaryZh": "文章提供了可以迁移到 AI 产品判断与设计中的分析框架。2026年末回望AI，技术浪漫主义正在退潮。Anthropic万亿美元上市、英伟达变身“算力央行”、大厂集体收缩入口，资本、组织与商业模式的全面校准已经开始。本文从资本定价、变现悖论、入口之争等十大维度，拆解AI产业从信仰走向现实的关键转折。 站在2026年年末回望AI发展，如果还在重复“Agent元年”“开源追平闭源”“多模态爆发”，多少有些拿上半年的发布会PPT解释下半年的真实世界。 真正值得放在一起审视的，是岁末几件看似互不相干的事：Anthropic以万亿美元级估值登陆纳斯达克，英伟达从芯片生意深入算力融资的腹地，OpenAI推出网络安全专用模型，Google DeepMind开始为Gemini筑起防范密码破解的安全屏障。与此同时，中国互联网巨头重新审视AI时代的入口形态。 把这些信号拼接在一起，202",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "2026年末回望AI，技术浪漫主义正在退潮。Anthropic万亿美元上市、英伟达变身“算力央行”、大厂集体收缩入口，资本、组织与商业模式的全面校准已经开始。本文从资本定价、变现悖论、入口之争等十大维度，拆解AI产业从信仰走向现实的关键转折。 站在2026年年末回望AI发展，如果还在重复“Agent元年”“开源追平闭源”“多模态爆发”，多少有些拿上半年的发布会PPT解释下半年的真实世界。 真正值得放在一起审视的，是岁末几件看似互不相干的事：Anthropic以万亿美元级估值登陆纳斯达克，英伟达从芯片生意深入算力融资的腹地，OpenAI推出网络安全专用模型，Google DeepMind开始为Gemini筑起防范密码破解的安全屏障。与此同时，中国互联网巨头重新审视AI时代的入口形态。 把这些信号拼接在一起，2026年的历史坐标逐渐清晰：这一年，AI开始褪去技术浪漫主义的外衣，接受资本回报率、商业模式、组织惯性、社会信任与地缘博弈的全面校准。 对中国AI产业而言，2026年同样是一个转折点：模型之争远未结束，围绕工作与生活的入口竞争已拉开序幕。上一代互联网巨头积累的生态资源、用户关系与商业基础设施，也将在新的竞争维度下被重新估量。 以下是站在2026年末，纵横资本、技术、产业与人性的十大核心观察。 01 资本定价切换：“信仰定价”终结，巨头步入重资产金融化 2026年最大的叙事裂痕，在于资产负债表和华尔街的定价权交接。 过去三年，大模型估值很大程度上依赖AGI信仰与一级市场的想象力。1月，智谱、MiniMax相继登陆港股；11月，Anthropic登陆纳斯达克，首日收盘市值约1.27万亿美元，随后回撤至1.08万亿美元附近，12月末又重新突破2万亿美元。至此，全球头部大模型公司有了更具代表性的公开市场实时估值锚。 二级市场的显微镜也逐渐照出了这门生意的底层结构：需求确实在狂飙，但资本开支同样惊人。摩根大通资产管理预计，2026年超大规模云厂商的资本开支将接近8000亿美元，约为2023年的五倍，五大云厂商的资本开支将消耗几乎全部经营现金流。 英伟达已经从“卖铲人”蜕变为某种意义上的“算力央行”——截至10月25日，其生态股权投资高达1140亿美元，另有200亿美元股权投资承诺，以及最高达1180亿美元的融资担保风险敞口。通过股权投资、信用担保与租赁安排，英伟达联合金融机构，为下游客户购买自身产品提供融资支持。 这种“循环融资”机制在加速算力产业扩张的同时，也将技术、商业与金融风险更紧密地捆绑在一起。 过去的互联网革命，以不断降低的边际成本创造利润；这一轮AI革命，却要求企业用持续增长的现金流消化不断累积的资本开支。一向以财务稳健著称的腾讯，也在2026年交出了中国互联网史上颇具决断力的一次财务转向。从一季度末拥有1469亿元净现金，到三季度末转为137亿元净负债",
+      "keyIdeas": [
+        "核心信号围绕“AI的转折之年：资本重估、入口重构与人的价值”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "AI的转折之年：资本重估、入口重构与人的价值",
+        "product-insight"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "insightDensity": 4.1,
+        "argumentDepth": 4.3,
+        "evidenceQuality": 4.5,
+        "nonConsensusValue": 3.9,
+        "transferability": 4.1,
+        "personalRelevance": 3.8
+      },
+      "finalScore": 82.5,
+      "preRankingScore": 74.75,
+      "readingTier": "worth-reading",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 8,
+      "duplicateSources": []
+    },
+    {
+      "id": "f894c1a36456bd",
+      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "titleZh": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "url": "https://www.qbitai.com/2026/12/520116.html",
+      "author": "量子位的朋友们",
+      "source": "量子位",
+      "publishedAt": "2026-12-30T10:13:28Z",
+      "discoveredAt": "2027-01-01T03:32:36Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+      "keyIdeas": [
+        "核心信号围绕“元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 4.2,
+        "sourceCredibility": 3.8,
+        "novelty": 4.4,
+        "aiProductImpact": 4.2,
+        "personalRelevance": 3.8
+      },
+      "finalScore": 82.4,
+      "preRankingScore": 66.33,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 4,
+      "duplicateSources": []
+    },
+    {
+      "id": "289ee55cfadf77",
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "titleZh": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "author": "george_max",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T23:58:38Z",
+      "discoveredAt": "2027-01-01T03:32:36Z",
+      "language": "en",
+      "category": "ai-news",
+      "summaryZh": "当前为 Metadata Review。真实原文已经采集；配置 OpenAI 后将生成中文详细摘要与核心译文。",
+      "translationZh": "",
+      "translationStatus": "pending",
+      "sourceSnippet": "Over the past month, many Anthropic decisions have completely changed how I see the company: - An Anthropic RL researcher wrote in a since-deleted personal post that \"Claude should be allowed to kill in some circumstances,\" and later that \"The elite who are in control do not need to be human\" ( https://x.com/mgrczyk/status/2136614860826067238 ). Anthropic's communications head said the first post was not OK ( https://x.com/edwinarbus/status/2137292865768436062 ). - Anthropic ran an undisclosed test in Claude Desktop ( https://support.claude.com/en/articles/19289096-removing-a-f... ) that collected device and system information from some personal accounts. It almost appears like spyware. After users found it ( https://x.com/WildVariable01/status/2137028909870858703 ), Anthropic ended the test, said it is deleting the data, and admitted the code was broader than necessary. - Anthropic expanded its safeguards ( https://www.anthropic.com/news/claude-opus-5-6 ). This blocks legitimate work ( https://news.ycombinator.com/item?id=50968353 ), and a preprint ( https://arxiv.org/abs/2612.42575 ) found Opus 5.6 refused 50 of 200 sensitive research questions, compared with 11 for Opus 5.5. - S",
+      "keyIdeas": [
+        "核心信号围绕“Ask HN: What explains Anthropic's recent string of unpopular decisions?”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "Ask HN: What explains Anthropic's recent string ",
+        "ai-news"
+      ],
+      "importantTerms": [
+        {
+          "term": "signal",
+          "explanationZh": "尚未成为共识、但可能影响后续判断的早期迹象。"
+        }
+      ],
+      "scores": {
+        "eventImpact": 4.6,
+        "sourceCredibility": 4.1,
+        "novelty": 3.7,
+        "aiProductImpact": 4.0,
+        "personalRelevance": 3.6
+      },
+      "finalScore": 82.0,
+      "preRankingScore": 82.74,
+      "readingTier": "signal",
+      "socialSignals": {
+        "points": 92,
+        "comments": 105,
+        "hnUrl": "https://news.ycombinator.com/item?id=51140488"
+      },
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 22,
+      "duplicateSources": []
+    },
+    {
+      "id": "0a42cc02acf1a1",
+      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+      "titleZh": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+      "url": "https://www.qbitai.com/2026/12/520260.html",
+      "author": "量子位的朋友们",
+      "source": "量子位",
+      "publishedAt": "2026-12-31T03:16:53Z",
+      "discoveredAt": "2027-01-01T03:32:36Z",
+      "language": "zh-CN",
+      "category": "ai-news",
+      "summaryZh": "这项进展可能改变 AI 产品的能力边界、成本结构或交互方式。让前沿模型真正服务于生产",
+      "translationZh": "",
+      "translationStatus": "not-needed",
+      "sourceSnippet": "让前沿模型真正服务于生产",
+      "keyIdeas": [
+        "核心信号围绕“威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地”展开，需要结合原文确认其实际影响范围。",
+        "判断价值时应同时关注一手证据、可迁移的方法和作者未明说的前提。"
+      ],
+      "counterPoint": "现有信息可能夸大短期变化，且缺少足够的长期使用数据或反例；阅读时应区分事实、预测与作者立场。",
+      "whyForMe": "它可用于训练你对 AI 产品机会的判断，并沉淀为面试中的行业观点或项目决策依据。",
+      "topics": [
+        "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+        "ai-news"
+      ],
+      "importantTerms": [],
+      "scores": {
+        "eventImpact": 3.5,
+        "sourceCredibility": 3.8,
+        "novelty": 4.1,
+        "aiProductImpact": 4.4,
+        "personalRelevance": 4.1
+      },
+      "finalScore": 78.4,
+      "preRankingScore": 67.69,
+      "readingTier": "signal",
+      "socialSignals": {},
+      "contentAvailability": "full",
+      "estimatedReadingMinutes": 1,
+      "duplicateSources": []
+    }
+  ],
+  "errors": []
+}
